@@ -1,0 +1,16 @@
+/* Progressive enhancement: resting content is never hidden by these styles. */
+.reveal308-heading,.reveal308-image{animation:none!important}
+.reveal308-active{transition:none!important}
+.equipment-gallery-heading[data-reveal308-owner="gallery-heading"]{animation:none!important;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal308-active{transition:none!important}}
+
+/* JavaScript arms only below-fold content; without JavaScript everything remains readable. */
+.reveal308-word { display:inline-block;white-space:nowrap; }
+.reveal308-word.reveal308-cjk { display:inline;white-space:normal; }
+.reveal308-char { display:inline-block;color:inherit;font:inherit;letter-spacing:inherit; }
+html[data-site-reveal308="ready"] [data-reveal308-state="pending"] { opacity:0!important; }
+html[data-site-reveal308="ready"] body.motion-passive [data-reveal308-state="pending"],
+html[data-site-reveal308="ready"] body.page-is-hidden [data-reveal308-state="pending"] { opacity:1!important; }
+@media(prefers-reduced-motion:reduce) {
+ html[data-site-reveal308="ready"] [data-reveal308-state="pending"] { opacity:1!important; }
+}

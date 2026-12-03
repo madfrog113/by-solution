@@ -1,0 +1,9 @@
+/* Default state is the final readable typography. Masks exist only during short native entrances. */
+.type304-line{display:block;line-height:inherit}
+.type304-piece{display:inline-block;max-width:100%;vertical-align:top;line-height:inherit}
+.type304-mask{overflow:visible;padding-bottom:.09em;margin-bottom:-.09em}
+.type304-mask.type304-active-mask{overflow:clip}
+.type304-managed .motion-line{overflow:visible}
+.type304-managed .motion-text{will-change:auto}
+html body .type304-static-parent{animation:none!important;opacity:1!important;transform:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){.type304-piece{filter:none!important;transform:none!important;opacity:1!important;clip-path:none!important}.type304-mask{overflow:visible}}

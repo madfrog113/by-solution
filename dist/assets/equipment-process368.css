@@ -1,0 +1,43 @@
+/* Four concise process cards, staggered like the supplied CI reference. */
+html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home .equipment-category-list {
+ display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;width:100%;max-width:1184px;margin-inline:auto;
+ border:0!important;background:transparent!important;align-items:start;backdrop-filter:none;
+}
+html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category {
+ box-sizing:border-box;display:flex;align-items:center;justify-content:center;flex-direction:column;
+ min-width:0;min-height:384px;padding:40px 22px!important;margin:0;border:1px solid #2c687d!important;
+ border-radius:24px;background:transparent!important;text-align:center;box-shadow:none;
+ transition:background .35s,border-color .35s,color .35s;
+}
+html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category:nth-child(even) { margin-top:72px; }
+html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category::after { content:none!important; }
+html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category .process368-icon {
+ width:72px;height:72px;flex:none;margin:0 0 48px;color:#8cdee6!important;
+}
+html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category strong {
+ display:block;margin:0;font-size:22px;line-height:1.4;letter-spacing:-.025em;font-weight:600;color:#f0f8fb!important;text-wrap:balance;
+}
+html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category span {
+ display:block;margin:20px 0 0;max-width:26ch;font-size:14px;line-height:1.8;letter-spacing:-.01em;color:#b7d7e1!important;text-wrap:balance;
+}
+html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category:is(:hover,:focus-visible),
+html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home .equipment-category-list:not(:has(a:is(:hover,:focus-visible))) a.equipment-category:last-child {
+ background:#007f92!important;border-color:#4bc9d7!important;
+}
+html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category:is(:hover,:focus-visible) :is(strong,span,.process368-icon),
+html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home .equipment-category-list:not(:has(a:is(:hover,:focus-visible))) a.equipment-category:last-child :is(strong,span,.process368-icon) { color:#fff!important; }
+@media(max-width:1050px) {
+ html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home .equipment-category-list { grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;max-width:720px; }
+ html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category { min-height:328px; }
+ html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category:nth-child(even) { margin-top:40px; }
+}
+@media(max-width:600px) {
+ html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home .equipment-category-list { gap:16px; }
+ html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category { min-height:270px;padding:28px 14px!important;border-radius:18px; }
+ html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category:nth-child(even) { margin-top:28px; }
+ html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category .process368-icon { width:52px;height:52px;margin-bottom:30px; }
+ html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category strong { font-size:18px; }
+ html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category span { margin-top:14px;font-size:13px; }
+ html[lang="en"] body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category { min-height:320px; }
+}
+@media(prefers-reduced-motion:reduce) { html body:is(.equipment-dark367,.equipment-white369).page-equipment.equipment-gallery-page main#home a.equipment-category { transition:none; } }

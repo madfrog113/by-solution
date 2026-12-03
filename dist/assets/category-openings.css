@@ -1,0 +1,25 @@
+/* Photo-free category openings: precise structures, light and material layers. */
+.fresh-site.category-opening .interior-hero{background:#0e2349;color:#fff;border-radius:0 0 52px 52px}
+.fresh-site.category-opening .interior-hero:before{background:radial-gradient(ellipse at 86% 70%,#2a65ac55,transparent 55%),linear-gradient(112deg,#0c1f3e,#163a6a)}
+.fresh-site.category-opening.page-thermal .interior-hero:before{background:radial-gradient(ellipse at 84% 60%,#368eae50,transparent 55%),linear-gradient(112deg,#0d253c,#164760)}
+.fresh-site.category-opening.page-materials .interior-hero:before{background:radial-gradient(ellipse at 84% 65%,#6c6bad40,transparent 55%),linear-gradient(112deg,#192641,#34436c)}
+.fresh-site.category-opening .interior-hero:after{background:linear-gradient(90deg,transparent calc(100% - 1px),#c5e5ff 1px);opacity:.055;background-size:25% 100%;mask-image:linear-gradient(90deg,transparent,#000)}
+.category-opening .interior-hero-layout{min-height:570px;padding-block:68px 72px;grid-template-columns:1.05fr 1fr;gap:3%}
+.category-opening .interior-hero-copy{position:relative;z-index:2;padding-block:5px;max-width:590px}
+.fresh-site.category-opening .interior-breadcrumb{color:#a8bfdc;font-size:12px;margin-bottom:38px!important}
+.fresh-site.category-opening .interior-hero h1{color:#fff;font-size:clamp(40px,4.3vw,66px);font-weight:650;letter-spacing:-.055em;margin-bottom:28px!important;line-height:1.24}
+.fresh-site.category-opening .interior-hero h1 span{color:inherit}
+.fresh-site.category-opening .interior-lead{font-size:clamp(21px,2.1vw,29px);line-height:1.65;font-weight:500;color:#d3e7ff;letter-spacing:-.035em;margin-bottom:19px!important}
+.fresh-site.category-opening .interior-description{color:#a8bfd8;line-height:1.95;font-size:14px;max-width:440px}
+.category-sculpture{height:420px;min-width:0;position:relative;display:grid;place-items:center;pointer-events:none;isolation:isolate}
+.category-sculpture svg{width:112%;max-width:590px;height:115%;overflow:visible;filter:drop-shadow(0 22px 22px #04112740)}
+.sculpture-piece{transform-box:fill-box;transform-origin:center;animation:layer-assemble 2.3s cubic-bezier(.16,.75,.23,1) both}
+.piece-back{--layer-y:25px;animation-delay:.08s}.piece-mid{--layer-y:-15px;animation-delay:.22s}.piece-front{--layer-y:-40px;animation-delay:.36s}
+.sculpture-trace,.sculpture-trace path{stroke-dasharray:1;stroke-dashoffset:0;animation:trace-connect 3.4s cubic-bezier(.3,.1,.3,1) .9s both}
+.sculpture-trace:has(path){stroke-dasharray:none;animation:none}
+@keyframes layer-assemble{from{opacity:0;translate:0 var(--layer-y);scale:.96}to{opacity:1;translate:0 0;scale:1}}
+@keyframes trace-connect{from{stroke-dashoffset:1;opacity:0}12%{opacity:1}to{stroke-dashoffset:0;opacity:1}}
+@media(min-width:1600px){.category-opening .interior-hero-layout{min-height:650px}.category-sculpture{height:470px}}
+@media(max-width:1000px) and (min-width:751px){.category-opening .interior-hero-layout{gap:0;padding-block:55px;min-height:530px}.category-sculpture{height:340px}.fresh-site.category-opening .interior-description{max-width:370px}}
+@media(max-width:750px){.category-opening .interior-hero-layout{display:grid;grid-template-columns:1fr;padding-block:38px 20px;min-height:0;gap:5px}.fresh-site.category-opening .interior-hero{border-radius:0 0 32px 32px}.fresh-site.category-opening .interior-breadcrumb{margin-bottom:25px!important}.fresh-site.category-opening .interior-hero h1{font-size:40px;margin-bottom:22px!important}.fresh-site.category-opening .interior-lead{font-size:22px}.fresh-site.category-opening .interior-description{font-size:13px;max-width:430px}.category-sculpture{height:260px;margin:0 auto;max-width:430px;width:100%}.category-sculpture svg{width:100%;height:110%}.category-opening .interior-hero-copy{max-width:100%}}
+@media(prefers-reduced-motion:reduce){.category-sculpture *{animation:none!important;opacity:1;translate:none;scale:1;stroke-dashoffset:0}}

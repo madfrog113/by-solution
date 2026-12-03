@@ -1,0 +1,10 @@
+/* The first visible scene and the running scene use one background and one renderer. */
+.page-home .hero.export-hero,
+.page-home .hero.export-hero.earth-ready {
+  background:radial-gradient(ellipse at 72% 47%,#102d51,#061426 38%,#040d1b 73%)!important;
+}
+.page-home .hero.export-hero .sourcing-earth {
+  opacity:1;
+  transition:none;
+}
+

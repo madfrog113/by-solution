@@ -1,0 +1,8 @@
+/* Equipment surfaces only; the homepage retains its original background cascade. */
+@layer bySurface424{
+ html body.page-equipment main#home>.hero387-restored{background:radial-gradient(ellipse at 76% 42%,#103246 0%,#0b2132 39%,#05121e 80%)!important}
+ html body.page-equipment.equipment-white369 main#home{background:#f6f8f9!important}
+ html body.page-equipment main#home.body-atmosphere315-main>.equipment-lower-flow390{opacity:1!important;mix-blend-mode:normal!important;background:#f6f8f9!important}
+ html body.page-equipment main#home>.hero295-category-shell{padding-top:clamp(192px,14vw,224px)!important}
+ @media(max-width:760px){html body.page-equipment main#home>.hero295-category-shell{padding-top:144px!important}}
+}

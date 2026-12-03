@@ -1,0 +1,27 @@
+/* Navigation and products share a baseline after search removal. */
+html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 #catalog.catalog-section { padding-top:0!important;padding-bottom:clamp(80px,8vw,120px)!important; }
+html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 #catalog .catalog-sidebar { padding-top:0!important;margin-top:0!important; }
+html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 #catalog .catalog-toolbar301 { display:block;width:0;height:0;margin:0!important;padding:0; }
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog.catalog-section .catalog-grid { gap:24px!important; }
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog.catalog-section .material-tile {
+  background:linear-gradient(145deg,#e4edf1f7,#ccdfe7f5)!important;
+  border:1px solid #c4e1ed70!important;border-radius:18px!important;min-height:344px;padding:28px 24px 30px!important;
+  box-shadow:inset 0 1px #ffffff7a!important;transition:background-color .24s ease,border-color .24s ease;
+}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog.catalog-section .material-tile:hover { background:linear-gradient(145deg,#ecf4f7,#daeaf0)!important;border-color:#e8f8ff!important; }
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog.catalog-section .browse-picture { margin-bottom:24px!important; }
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog.catalog-section .browse-picture img { mix-blend-mode:multiply; }
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog.catalog-section .browse-label { color:#122b3d!important; }
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog.catalog-section .material-summary301 { color:#405b6b!important;margin-top:16px!important; }
+@media(min-width:801px) {
+  html body.materials301.materials303.editorial-site.page-materials.material-library254 .materials-stage313,
+  html body.materials301.materials303.editorial-site.page-materials.material-library254 .materials-stage313 .material-category-hero { min-height:440px!important; }
+  html body.materials301.materials303.editorial-site.page-materials.material-library254 .materials-stage313 .material-category-hero { padding:156px 0 64px!important; }
+}
+@media(max-width:800px) {
+  html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 #catalog.catalog-section { padding-top:20px!important; }
+  html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 #catalog .catalog-sidebar { margin-bottom:28px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog.catalog-section .material-tile { transition:none; }
+}

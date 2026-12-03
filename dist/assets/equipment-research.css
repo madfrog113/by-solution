@@ -1,0 +1,32 @@
+/* Detailed equipment information appears only after selecting a product. */
+.page-detail .detail-section-body{min-width:0}
+.page-detail .research-block{margin-top:42px;min-width:0}
+.page-detail .research-block>h3{margin:0 0 23px;color:#294f6c;font-size:21px;letter-spacing:-.025em}
+.page-detail .research-block>h3:not(:first-child){margin-top:36px}
+.page-detail .research-directions{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.page-detail .research-directions article{padding:26px;border:1px solid #dbe7ef;border-radius:22px;background:linear-gradient(135deg,#f0f6fc,#fff)}
+.page-detail .research-block h4{font-size:16px;font-weight:650;line-height:1.6;letter-spacing:-.02em;color:#284a63;margin:0 0 12px}
+.page-detail .research-block article p{margin:0;font-size:14px;line-height:1.95;color:#5b7488}
+.page-detail .reference-models{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin:24px 0 36px}
+.page-detail .reference-model{padding:26px;background:#f5f9fd;border:1px solid #dbe7f0;border-radius:22px;min-width:0}
+.page-detail .reference-model h4{font-size:18px;margin-bottom:20px;color:#234865}
+.page-detail .reference-model .spec-table{width:100%;table-layout:fixed;margin-bottom:16px;font-size:13px}
+.page-detail .reference-model .spec-table th,.page-detail .reference-model .spec-table td{padding:13px 14px;overflow-wrap:anywhere;vertical-align:top;word-break:normal}
+.page-detail .reference-model .spec-table th{width:48%;font-weight:500;background:#eaf2f9}
+.page-detail .reference-model .spec-table td{font-variant-numeric:tabular-nums}
+.page-detail .research-note{border-left:2px solid #9bbfd8;padding-left:18px;font-size:13px!important;line-height:1.9!important;color:#617c91!important;margin-bottom:18px}
+.research-source-link{display:flex;align-items:center;justify-content:space-between;gap:18px;color:#3d6f92;font-size:12px;padding:5px 0;text-decoration:underline;text-underline-offset:4px}
+.page-detail .research-criteria article,.page-detail .research-components article{padding:21px 0;border-top:1px solid #dde7ef;display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px}
+.page-detail .research-criteria h4,.page-detail .research-components h4{margin:0}
+.research-questions details,.research-references{border-top:1px solid #cadde9}
+.research-questions summary,.research-references>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:22px;font-size:15px;font-weight:600;color:#355d7b;padding:21px 0;line-height:1.6}
+.research-questions summary::-webkit-details-marker,.research-references>summary::-webkit-details-marker{display:none}
+.research-questions summary span,.research-references>summary span{font-weight:350;font-size:23px;transition:transform .2s;flex:none}
+.research-questions details[open] summary span,.research-references[open]>summary span{transform:rotate(45deg)}
+.research-questions details p{margin:0 0 24px}
+.research-references{margin-top:28px}.research-references ul{padding:0;list-style:none;margin:10px 0 24px}
+.research-references li a{font-size:13px;display:flex;justify-content:space-between;gap:20px;padding:10px 0;color:#3e6e92;text-decoration:underline;text-underline-offset:4px}
+.research-block a:focus-visible,.research-block summary:focus-visible{outline:2px solid #297fc0;outline-offset:4px}
+@media(max-width:1000px){.page-detail .research-directions{grid-template-columns:1fr}.page-detail .research-criteria article,.page-detail .research-components article{grid-template-columns:1fr;gap:9px}}
+@media(max-width:700px){.page-detail .research-block{margin-top:30px}.page-detail .research-block>h3{font-size:19px;margin-bottom:20px}.page-detail .research-directions article,.page-detail .reference-model{padding:21px;border-radius:18px}.page-detail .research-block h4{font-size:16px}.page-detail .research-block article p{font-size:13px}.page-detail .reference-model .spec-table{font-size:12px}.page-detail .reference-model .spec-table th,.page-detail .reference-model .spec-table td{padding:12px 10px}.research-questions summary,.research-references>summary{font-size:14px}.page-detail .research-note{font-size:12px!important}}
+@media(prefers-reduced-motion:reduce){.research-block *{transition:none!important}}

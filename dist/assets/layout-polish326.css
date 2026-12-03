@@ -1,0 +1,10 @@
+/* Motion remains autonomous; the floating pause controls are hidden as requested. */
+button:is(.hero295-pause,.workshop-motion-toggle,.intro-motion-toggle,.material-art-toggle,.body-atmosphere315-toggle,[data-footer315-control]) { display:none!important; visibility:hidden!important; }
+body.page-equipment [data-hero295="equipment"] .hero295-glass { display:none!important; }
+@media(min-width:801px){
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 .materials-stage313,
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 .materials-stage313 .material-category-hero { min-height:520px!important; }
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 .materials-stage313 .material-category-hero { padding:168px 0 72px!important; }
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 .materials-stage313 .interior-hero-copy { width:calc((100% - clamp(64px,6vw,96px))/2)!important; max-width:560px!important; }
+ .materials-stage-scene313 { mask-image:linear-gradient(90deg,transparent 0%,#000 45%,#000 100%); }
+}

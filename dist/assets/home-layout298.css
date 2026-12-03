@@ -1,0 +1,14 @@
+/* Keep the approved glass material; give its copy a quiet, deliberate reading area. */
+.hero298-home .hero295-glass{left:18%;right:-6%;mask-image:linear-gradient(90deg,transparent 0%,#000 22%)}
+.hero298-home .hero295-inner{padding:136px 7% 112px}
+.hero298-home .hero295-copy{width:min(580px,54%);padding-bottom:48px}
+.hero298-home .hero295-copy h1{font-size:clamp(72px,7vw,96px);letter-spacing:-.025em;font-weight:640}
+.hero298-home .hero295-country{font-weight:420;letter-spacing:.025em;margin-bottom:10px}
+.hero298-home .hero295-intro{font-size:22px;line-height:1.6;margin-top:32px;letter-spacing:-.025em}
+.hero298-home .hero295-intro br{display:initial}
+.hero298-home .hero295-description{max-width:480px;margin-top:22px}
+.hero298-home .hero295-description p{font-size:16px;line-height:1.85;color:#c3d7e1}
+@media(max-width:1150px) and (min-width:801px){.hero298-home .hero295-inner{padding-inline:5%}.hero298-home .hero295-copy{width:58%}.hero298-home .hero295-copy h1{font-size:clamp(64px,7.1vw,82px)}.hero298-home .hero295-intro{font-size:20px}}
+@media(max-width:800px){.hero298-home .hero295-glass{left:-10%;right:-26%;bottom:25%;mask-image:linear-gradient(180deg,#000 0%,#000 48%,transparent 92%)}.hero298-home .hero295-inner{padding:300px 24px 80px;align-items:flex-start}.hero298-home .hero295-copy{width:100%;padding-bottom:0}.hero298-home .hero295-copy h1{font-size:clamp(64px,10.5vw,82px)}.hero298-home .hero295-intro{font-size:20px;margin-top:28px}.hero298-home .hero295-description{margin-top:18px}}
+@media(max-width:550px){.hero298-home .hero295-inner{padding:280px 24px 72px}.hero298-home .hero295-copy h1{font-size:clamp(46px,13.9vw,58px)}.hero298-home .hero295-intro{font-size:18px;line-height:1.65;margin-top:24px}.hero298-home .hero295-description{margin-top:16px}.hero298-home .hero295-description p{font-size:15px}.hero298-home .hero295-glass{bottom:36%}}
+@media(max-width:360px){.hero298-home .hero295-inner{padding-top:232px;padding-bottom:64px}}

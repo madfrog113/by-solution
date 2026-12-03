@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "by-solution",
+      "runtimeExecutable": "C:\\Program Files\\nodejs\\node.exe",
+      "runtimeArgs": ["preview.cjs"],
+      "port": 4198,
+      "url": "http://127.0.0.1:4198"
+    }
+  ]
+}

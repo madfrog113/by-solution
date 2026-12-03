@@ -1,0 +1,48 @@
+/* One blue environment for the map, process and engineering portraits. */
+.journey-home.network-theme main#home{background:radial-gradient(ellipse at 90% 42%,#376b9b38,transparent 52%),linear-gradient(145deg,#10273f,#112e4d 65%,#163a60)}
+.journey-home.network-theme #about,.journey-home.network-theme #sourcing.engineering-services.service-portrait{background:transparent;color:#edf7ff}
+.journey-home.network-theme #about{padding:104px 0 62px}
+.journey-home.network-theme #about>.wrap{width:min(1740px,100%);padding-inline:clamp(28px,3vw,64px)}
+.journey-home.network-theme .sourcing-experience{grid-template-columns:minmax(0,2.5fr) minmax(0,1fr);gap:4%;align-items:center}
+.journey-home.network-theme .sourcing-context{width:100%;max-width:none}
+.journey-home.network-theme #about .section-title{font-size:clamp(34px,3.2vw,53px);line-height:1.38}
+.journey-home.network-theme #about .section-title span{color:#9bcfff}
+.journey-home.network-theme .china-sourcing-field{width:100%;max-width:none;margin-top:24px}
+.journey-home.network-theme .china-map-scene.china-equipment-map{width:120%;max-width:1320px;margin:0 -11% 0 -9%;aspect-ratio:1.5}
+.journey-home.network-theme .glass-orbit-column{width:100%;max-width:370px;transform:none;align-self:center;justify-self:end;margin:28px 0 0;z-index:4}
+.journey-home.network-theme .process-flow.glass-process{width:100%;max-width:none;padding:0}
+.journey-home.network-theme .dock-word{font-size:clamp(24px,2.65vw,42px);letter-spacing:-.045em}
+.journey-home.network-theme .sourcing-reservoir{background:radial-gradient(ellipse at 26% 17%,#c9eeff40,transparent 45%),radial-gradient(ellipse at 77% 84%,#3b7bbb38,transparent 55%),linear-gradient(145deg,#315b863d,#142f4eaa);border-color:#a0c9ee8a;box-shadow:inset 5px 7px 16px #d5efff35,inset -11px -18px 26px #071a35aa,inset 0 -2px 3px #a0d7ff66,0 15px 36px #05142730}
+.journey-home.network-theme .reservoir-fill{background:radial-gradient(ellipse at 30% 22%,#b9e5ff52,transparent 55%),radial-gradient(ellipse at 72% 88%,#438ed88a,transparent 58%),linear-gradient(150deg,#528fbd80,#285d91b3 58%,#173e6daa)}
+.journey-home.network-theme .reservoir-caustic{background:radial-gradient(ellipse,#b0dfff65,transparent 73%)}
+.journey-home.network-theme .process-flow.glass-process .process-step{width:26%;height:26%;padding:8px 5px;gap:1px;border-color:#9dcdf383;background:radial-gradient(ellipse at 25% 12%,#bddfff45,transparent 48%),linear-gradient(145deg,#345d85e6,#153a61f2);box-shadow:inset 1px 2px 3px #d3edff66,inset -4px -7px 10px #061e3b66,0 8px 22px #05162c45}
+.journey-home.network-theme .process-flow.glass-process .process-step:before{opacity:.35;height:22%;background:linear-gradient(155deg,#e2f5ffb3,transparent 85%)}
+.journey-home.network-theme .process-flow.glass-process .process-step:after{opacity:.24}
+.journey-home.network-theme .process-flow.glass-process .process-step.is-active{border-color:#bfe9ff;background:radial-gradient(ellipse at 25% 12%,#cdeeff55,transparent 48%),linear-gradient(145deg,#397aafe6,#21578e);box-shadow:inset 1px 2px 3px #e4f7ff85,inset -4px -7px 10px #0c2a4b55,0 0 18px #86caff25,0 8px 22px #05162c45}
+.journey-home.network-theme .process-flow.glass-process .process-name,.journey-home.network-theme .process-flow.glass-process .is-active .process-name{font-size:clamp(12px,1.02vw,16px);line-height:1.35;color:#e5f4ff;font-weight:550;letter-spacing:-.025em}
+.journey-home.network-theme .process-flow.glass-process .process-figure{height:64%;width:100%;max-width:120px;perspective:400px}
+.journey-home.network-theme .process-art.process-depth251{stroke-width:1.15;transform:rotateX(5deg) rotateY(-6deg);transform-origin:center;overflow:visible}
+.process-depth251 .process-depth-object{transform-origin:50% 65%}
+.sourcing-experience.is-running .is-active .process-depth-object{animation:process-depth-breathe251 5.4s ease-in-out infinite}
+.process-depth251 .process-depth-led{fill:#a3ecff}
+.process-flow.is-running .is-active .process-depth-led{animation:process-depth-led251 3s ease-in-out infinite}
+.journey-home.network-theme #about .network-summary{gap:7%;margin-top:34px;padding-top:30px;border-top-color:#b7d5ef26}
+.journey-home.network-theme #about .network-summary p{color:#b6cee2;font-size:14px;line-height:1.95}
+.journey-home.network-theme #sourcing.engineering-services.service-portrait{padding:62px 0 100px}
+.journey-home.network-theme #sourcing.service-portrait .workshop-inner{background:transparent;border-color:transparent;box-shadow:none;border-radius:0;padding-top:34px;padding-bottom:30px}
+.journey-home.network-theme #sourcing.service-portrait .workshop-inner:before,.journey-home.network-theme #sourcing.service-portrait .workshop-inner:after{display:none}
+/* Both maps use the same clean geographic face and dimensional blue product frames. */
+.network-theme .china-equipment-map .china-sourcing-map{filter:none!important}
+.network-theme .china-equipment-map[data-network240] .equipment-photo{border-color:#a9d4f3bb;background:radial-gradient(ellipse at 26% 14%,#fff,#e7f4ffeb 45%,transparent 72%),radial-gradient(ellipse at 79% 87%,#78ace0d9,transparent 60%),linear-gradient(145deg,#cfe6fa,#8ebce3);box-shadow:inset 2px 3px 4px #fff,inset -4px -7px 11px #3b6f9a50,0 7px 17px #0417294d}
+.network-theme .china-equipment-map[data-network240] .equipment-connector path{stroke:#a1cffa;stroke-opacity:.68}
+.network-theme .china-equipment-map[data-network240] .equipment-connector circle{fill:#d1eeff;stroke:#f1fbff;filter:none}
+.journey-home.network-theme .china-equipment-map[data-network240] .equipment-product-crop img{filter:grayscale(.18) sepia(.38) hue-rotate(165deg) saturate(.85) contrast(1.08)!important}
+.network-theme.equipment-gallery-page .equipment-sourcing-intro{background:radial-gradient(ellipse at 90% 4%,#376b9b38,transparent 52%),linear-gradient(145deg,#10273f,#112e4d 65%,#163a60)}
+@keyframes process-depth-breathe251{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes process-depth-led251{0%,100%{opacity:.45}45%,65%{opacity:1}}
+@media(min-width:1600px){.journey-home.network-theme .sourcing-experience{grid-template-columns:minmax(0,2.7fr) minmax(0,1fr);gap:3.5%}.journey-home.network-theme .china-map-scene.china-equipment-map{width:115%;margin-inline:-7.5%}.journey-home.network-theme .glass-orbit-column{max-width:410px}}
+@media(max-width:1050px) and (min-width:851px){.journey-home.network-theme #about>.wrap{padding-inline:28px}.journey-home.network-theme .sourcing-experience{grid-template-columns:minmax(0,2.2fr) minmax(260px,1fr);gap:3%}.journey-home.network-theme #about .section-title{font-size:33px}.journey-home.network-theme .dock-word{font-size:25px}.journey-home.network-theme .process-flow.glass-process .process-name{font-size:12px}}
+@media(max-width:850px){.journey-home.network-theme #about{padding:88px 0 42px}.journey-home.network-theme #about>.wrap{padding-inline:28px}.journey-home.network-theme .sourcing-experience{grid-template-columns:minmax(0,1fr);gap:26px}.journey-home.network-theme .sourcing-context{max-width:760px;margin:auto}.journey-home.network-theme .china-map-scene.china-equipment-map{width:112%;margin-inline:-6%;max-width:none}.journey-home.network-theme .glass-orbit-column{width:min(100%,370px);max-width:370px;margin:0 auto;justify-self:center}.journey-home.network-theme #about .section-title{font-size:clamp(32px,5vw,42px)}.journey-home.network-theme .dock-word{font-size:clamp(26px,5.5vw,37px)}.journey-home.network-theme .process-flow.glass-process .process-name{font-size:14px}.journey-home.network-theme #about .network-summary{margin-top:40px}.journey-home.network-theme #sourcing.engineering-services.service-portrait{padding:48px 0 70px}}
+@media(max-width:550px){.journey-home.network-theme #about{padding:74px 0 34px}.journey-home.network-theme #about>.wrap{padding-inline:22px}.journey-home.network-theme .china-sourcing-field{margin-top:18px}.journey-home.network-theme .sourcing-experience{gap:24px}.journey-home.network-theme #about .section-title{font-size:31px}.journey-home.network-theme .glass-orbit-column{max-width:350px}.journey-home.network-theme .dock-word{font-size:clamp(23px,7.2vw,32px)}.journey-home.network-theme .process-flow.glass-process .process-step{padding:7px 4px}.journey-home.network-theme .process-flow.glass-process .process-name{font-size:12px}.journey-home.network-theme #about .network-summary{gap:18px;margin-top:30px;padding-top:25px}.journey-home.network-theme #about .network-summary p{font-size:13px}.journey-home.network-theme #sourcing.engineering-services.service-portrait{padding:34px 0 60px}.journey-home.network-theme #sourcing.service-portrait .workshop-inner{width:calc(100% - 36px);padding:30px 4px 20px}.journey-home.network-theme #sourcing .workshop-heading{padding-inline:8px}.journey-home.network-theme #sourcing.service-portrait .workshop-grid{gap:26px}.journey-home.network-theme #sourcing.service-portrait .workshop-card{max-width:380px}}
+@media(max-width:550px){html[lang=en] .journey-home.network-theme .process-flow.glass-process .process-name{font-size:10.5px}html[lang=en] .journey-home.network-theme .process-flow.glass-process .process-figure{height:58%}}
+@media(prefers-reduced-motion:reduce){.process-depth251,.process-depth251 *{animation:none!important;transform:none!important}}

@@ -1,0 +1,68 @@
+/* Five material stories: one clear selection changes the copy and its living drawing. */
+body.page-materials.product-interior .interior-hero.material-category-hero{--material-accent:#54c8df;background-color:#102b46;margin-bottom:0;border-radius:0 0 44px 44px;padding-top:calc(var(--interior-header-height) + 34px)!important;padding-bottom:35px!important;min-height:0!important;overflow:hidden;transition:background-color .65s ease}
+.page-materials .material-category-hero:before{background:radial-gradient(ellipse at 82% 49%,color-mix(in srgb,var(--material-accent) 22%,transparent),transparent 55%),linear-gradient(115deg,#0e233e,#183a5b)!important;transition:background .65s ease}
+body.page-materials.product-interior .material-category-hero[data-category=thermal]{--material-accent:#79cfde;background-color:#153447}body.page-materials.product-interior .material-category-hero[data-category=emi]{--material-accent:#a59aef;background-color:#253553}body.page-materials.product-interior .material-category-hero[data-category=film]{--material-accent:#9eafea;background-color:#253a57}body.page-materials.product-interior .material-category-hero[data-category=cushion]{--material-accent:#89c8e7;background-color:#12364c}
+.page-materials .material-category-hero .interior-hero-layout{display:grid;width:min(1440px,100%);margin-inline:auto;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:4%!important;min-height:320px!important;padding:0 var(--gutter);align-items:center}
+.page-materials .material-category-hero .interior-hero-copy{max-width:570px;padding:0;min-width:0}
+.page-materials .material-family{font-size:13px;line-height:1.5;font-weight:500;letter-spacing:0;color:#9dbad1;margin:0 0 19px}
+.page-materials .material-category-hero .interior-hero-copy h1{font-size:clamp(31px,3.45vw,49px)!important;line-height:1.3;font-weight:650;letter-spacing:-.05em;margin:0 0 20px!important;color:#f0faff;text-wrap:balance}
+.page-materials .material-category-hero .interior-lead{font-size:clamp(19px,1.85vw,26px)!important;line-height:1.6!important;color:#d6f0ff;margin:0!important;max-width:520px;text-wrap:balance}
+.page-materials .material-opening-description{font-size:14px;line-height:1.9;color:#adc6da;margin:22px 0 0;max-width:520px;text-wrap:pretty}
+.page-materials .material-category-hero .material-opening-description br{display:initial}
+.page-materials .material-hero-art{position:relative;display:grid;place-items:center;min-width:0;width:100%;height:330px;isolation:isolate}
+.page-materials .material-hero-art-drawing{position:absolute;inset:0;display:grid;place-items:center;min-width:0}
+.page-materials .material-blueprint{display:block;width:112%;max-width:650px;height:112%;overflow:visible;filter:drop-shadow(0 20px 25px #0003);transform:perspective(1000px) rotateY(-5deg) rotateX(4deg);transform-origin:50% 55%}
+.material-blueprint .mat-body{animation:mat-diagram-float 8s ease-in-out infinite;animation-play-state:paused}
+.material-blueprint .mat-outline{stroke-dasharray:1;animation:mat-outline-build 1.8s cubic-bezier(.2,.65,.3,1) both;animation-play-state:paused}
+.material-blueprint .mat-flow{stroke-dasharray:.09 .91;animation:mat-energy-flow 4.2s linear infinite;animation-play-state:paused;filter:drop-shadow(0 0 3px #9ce8ff99)}
+.material-blueprint .mat-cooling-cover{animation:mat-cover-breathe 7s ease-in-out infinite;animation-play-state:paused}
+.material-blueprint .mat-pad-layer{animation:mat-pad-contact 6s ease-in-out infinite;animation-play-state:paused}
+.material-blueprint .mat-spreader{animation:mat-spreader-contact 6s ease-in-out infinite;animation-play-state:paused}
+.material-blueprint .mat-heat{animation:mat-heat-transfer 3.4s ease-in-out infinite;animation-play-state:paused}
+.material-blueprint .mat-field-waves{animation:mat-wave-absorb 4s ease-in-out infinite;animation-play-state:paused}
+.material-blueprint .mat-shield-glint{animation:mat-shield-light 4s ease-in-out infinite;animation-play-state:paused;filter:drop-shadow(0 0 4px #a4eaff)}
+.material-blueprint .mat-film-peel{animation:mat-film-lift 7s ease-in-out infinite;animation-play-state:paused;transform-origin:165px 220px}
+.material-blueprint .mat-compression-cap{animation:mat-cushion-compress 6s ease-in-out infinite;animation-play-state:paused}
+.material-category-hero.material-art-running .material-blueprint *{animation-play-state:running}
+.material-category-hero .material-art-toggle{position:absolute;right:0;bottom:4px;display:grid;place-items:center;width:38px;height:38px;padding:0;border:1px solid #b3dff84d;border-radius:50%;background:#b8d9ff08;color:#d4f2ff;backdrop-filter:blur(12px);cursor:pointer;z-index:3}
+.material-art-toggle svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.material-art-toggle[hidden]{display:none!important}.material-art-toggle:hover{background:#b8d9ff16}.material-art-toggle:focus-visible{outline:2px solid #b1f3ff;outline-offset:5px}
+.page-materials .material-category-bar{position:sticky;top:var(--interior-header-height);z-index:20;background:#ffffffed;border-bottom:1px solid #dbe8f1;backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);padding:18px 0}
+.page-materials .material-category-bar .filter-list{max-width:1240px;width:100%;padding:0 5%;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap!important;overflow:visible!important}
+.page-materials .material-category-bar .filter-list button{flex:1 1 auto;min-height:43px;padding:11px 16px!important;font-size:14px!important;font-weight:550;line-height:1.5;color:#5d7891;background:transparent;border:1px solid transparent;border-radius:15px!important;white-space:normal;transition:background .25s,color .25s,border-color .25s,box-shadow .25s}
+.page-materials .material-category-bar .filter-list button:hover{background:#f0f7fc;color:#255876}.page-materials .material-category-bar .filter-list button[aria-pressed=true]{background:linear-gradient(125deg,#d7edf7,#edf4ff);border-color:#bfdbe9;color:#204d6d;box-shadow:inset 0 1px #fff,0 4px 12px #3c668b0a}
+.page-materials .material-category-bar .filter-list button:focus-visible{outline:2px solid #3a88b5;outline-offset:3px}
+.page-materials .catalog-section{display:block!important;padding-top:42px!important;max-width:1400px}
+.page-materials .catalog-results{width:100%;min-width:0}.page-materials .catalog-search-bar{margin-bottom:18px}.page-materials .catalog-grid{padding-top:20px!important}.page-materials .catalog-card .browse-picture{height:265px;padding:25px}.page-materials .catalog-group-heading{padding-top:17px;margin-top:0}
+@keyframes mat-diagram-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes mat-outline-build{from{stroke-dashoffset:1;opacity:.25}to{stroke-dashoffset:0;opacity:1}}
+@keyframes mat-energy-flow{to{stroke-dashoffset:-1}}
+@keyframes mat-cover-breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes mat-pad-contact{0%,15%,85%,100%{transform:translateY(0)}42%,60%{transform:translateY(8px)}}
+@keyframes mat-spreader-contact{0%,15%,85%,100%{transform:translateY(0)}42%,60%{transform:translateY(18px)}}
+@keyframes mat-heat-transfer{0%,100%{opacity:.25;transform:translateY(5px)}45%{opacity:1;transform:translateY(-5px)}}
+@keyframes mat-wave-absorb{0%,100%{opacity:.3;transform:translateX(-6px)}45%{opacity:.95;transform:translateX(8px)}}
+@keyframes mat-shield-light{0%,100%{opacity:.2;transform:translateY(-22px)}50%{opacity:.9;transform:translateY(22px)}}
+@keyframes mat-film-lift{0%,100%{transform:rotate(-1deg) translateY(0)}50%{transform:rotate(-4deg) translateY(-6px)}}
+@keyframes mat-cushion-compress{0%,15%,85%,100%{transform:translateY(0)}42%,60%{transform:translateY(24px)}}
+@media(min-width:1600px){.page-materials .material-category-hero .interior-hero-layout{min-height:365px!important}.page-materials .material-hero-art{height:365px}}
+@media(max-width:1000px) and (min-width:751px){.page-materials .material-category-hero .interior-hero-layout{gap:2%!important;grid-template-columns:1.05fr 1fr}.page-materials .material-hero-art{height:290px}.page-materials .material-category-bar .filter-list{padding-inline:4%;gap:5px}.page-materials .material-category-bar .filter-list button{padding-inline:10px!important;font-size:12px!important}}
+@media(max-width:750px){body.page-materials.product-interior .interior-hero.material-category-hero{padding-top:calc(var(--interior-header-height) + 26px)!important;padding-bottom:22px!important;border-radius:0 0 30px 30px}.page-materials .material-category-hero .interior-hero-layout{grid-template-columns:1fr;min-height:0!important;gap:5px!important}.page-materials .material-family{font-size:12px;margin-bottom:13px}.page-materials .material-category-hero .interior-hero-copy h1{font-size:32px!important;margin-bottom:16px!important}.page-materials .material-category-hero .interior-lead{font-size:20px!important;line-height:1.55!important}.page-materials .material-opening-description{font-size:13px;line-height:1.85;margin-top:17px}.page-materials .material-hero-art{height:235px;max-width:440px;margin:3px auto 0}.page-materials .material-blueprint{width:108%;height:112%}.page-materials .material-art-toggle{width:34px;height:34px;bottom:1px}.page-materials .material-category-bar{padding:12px 0}.page-materials .material-category-bar .filter-list{padding-inline:5%;justify-content:flex-start;gap:6px}.page-materials .material-category-bar .filter-list button{flex:1 1 auto;min-height:39px;padding:9px 11px!important;font-size:12px!important;border-radius:12px!important}.page-materials .catalog-section{padding-top:29px!important}.page-materials .catalog-card .browse-picture{height:255px}}
+@media(max-width:380px){.page-materials .material-category-hero .interior-hero-copy h1{font-size:29px!important}.page-materials .material-category-hero .interior-lead{font-size:18px!important}.page-materials .material-hero-art{height:215px}.page-materials .material-category-bar .filter-list button{font-size:11px!important;padding-inline:9px!important}}
+@media(prefers-reduced-motion:reduce){.material-blueprint,.material-blueprint *{animation:none!important;transition:none!important;stroke-dashoffset:0!important}.page-materials .material-category-hero,.page-materials .filter-list button{transition:none!important}}
+
+/* One reading line for the selected product family and its search. */
+.page-materials .material-category-bar .filter-list{max-width:1400px;padding-inline:var(--gutter)}
+.page-materials .catalog-section{padding:44px var(--gutter) 84px!important}
+.page-materials .catalog-results-toolbar{display:flex;align-items:center;justify-content:space-between;gap:32px;padding-bottom:23px;margin-bottom:28px;border-bottom:1px solid #dbe7f1}
+.page-materials .catalog-heading-stack{min-width:0;flex:1}
+.page-materials .catalog-results-toolbar .catalog-group-heading{display:block;border:0;padding:0!important;margin:0!important}
+.page-materials .catalog-results-toolbar .catalog-group-heading[hidden]{display:none!important}
+.page-materials .catalog-results-toolbar h2{margin:0;font-size:28px;line-height:1.4;font-weight:600;letter-spacing:-.04em;color:#284e6e;text-wrap:balance}
+.page-materials .catalog-results-toolbar .catalog-search-bar{flex:0 1 300px;min-width:230px;margin:0}
+.page-materials .catalog-results-toolbar .search-box{display:flex;align-items:center;gap:10px;width:100%;max-width:none;min-height:48px;padding:0 18px;border-radius:24px;background:#f8fbff;border:1px solid #ccdfed}
+.page-materials .catalog-results-toolbar .search-box>span{flex:none;font-size:24px;line-height:1;color:#7d9fb9}
+.page-materials .catalog-results-toolbar input{flex:1;width:0;min-width:0;height:46px;line-height:1.5;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;outline:0!important;font-size:13px;color:#284e6e}
+.page-materials .catalog-results-toolbar input::placeholder{color:#7696b0;opacity:1}
+.page-materials .catalog-results-toolbar .search-box:focus-within{border-color:#5e99bc;box-shadow:0 0 0 3px #b4d9ee4d}
+.page-materials .catalog-grid{padding-top:0!important;gap:28px!important}
+@media(max-width:750px){.page-materials .catalog-section{padding-top:30px!important;padding-bottom:56px!important}.page-materials .catalog-results-toolbar{align-items:stretch;flex-direction:column;gap:18px;padding-bottom:22px;margin-bottom:24px}.page-materials .catalog-results-toolbar h2{font-size:25px}.page-materials .catalog-results-toolbar .catalog-search-bar{flex:auto;min-width:0;width:100%}.page-materials .catalog-grid{gap:24px!important}}

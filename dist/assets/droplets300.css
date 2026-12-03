@@ -1,0 +1,12 @@
+/* Smaller equipment, held in blue water lenses, anchored to the existing map. */
+.hero300-equipment .hero296-depth{mix-blend-mode:normal}
+.hero300-equipment .hero296-network.china-equipment-map .geo299-contact .equipment-map-item{width:84px;height:98px;filter:drop-shadow(0 7px 6px #02101b4d)}
+html body.network-theme.equipment-gallery-page .hero300-equipment .hero296-network.china-equipment-map[data-network240] .equipment-photo.water300-photo{width:84px;height:98px;clip-path:url(#water300-clip)!important;background:radial-gradient(ellipse at 34% 58%,#9cc9cf,#6babb9 43%,#367389 79%,#25546b)!important;isolation:isolate;overflow:hidden;transform:scaleX(var(--water-width,1)) scaleY(var(--water-height,1))!important;transform-origin:50% 100%}
+.hero300-equipment .hero296-network .equipment-photo.water300-photo .equipment-product-crop{inset:31% 12% 13%;filter:none;mix-blend-mode:multiply;opacity:1;z-index:2}
+.hero300-equipment .hero296-network .equipment-photo.water300-photo[data-alpha=true] .equipment-product-crop{filter:none;mix-blend-mode:normal}
+.hero300-equipment .hero296-network .equipment-photo.water300-photo .equipment-product-crop img{filter:contrast(1.16) saturate(1.08) brightness(1.04)!important}
+.water300-rim{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+.hero300-equipment .hero296-network .water300-rim{opacity:1!important;filter:none!important;transform:none}
+.hero300-equipment .geo299-equipment-name{font-size:12px;color:#d9eff1;max-width:155px}
+@media(max-width:850px){.hero300-equipment .hero296-network.china-equipment-map .geo299-contact .equipment-map-item,html body.network-theme.equipment-gallery-page .hero300-equipment .hero296-network.china-equipment-map[data-network240] .equipment-photo.water300-photo{width:74px;height:86px}}
+@media(max-width:550px){.hero300-equipment .hero296-network.china-equipment-map .geo299-contact .equipment-map-item,html body.network-theme.equipment-gallery-page .hero300-equipment .hero296-network.china-equipment-map[data-network240] .equipment-photo.water300-photo{width:54px;height:63px}.hero300-equipment .geo299-equipment-name{font-size:10.5px;max-width:104px}}

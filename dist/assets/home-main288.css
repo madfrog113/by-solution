@@ -1,0 +1,32 @@
+/* A quiet canvas for the enlarged sourcing map. */
+html body.editorial-site.page-home{background:#0a1013;--regional-base:#0a1013}
+html body.editorial-site.page-home>header,
+html body.editorial-site.page-home>header.scrolled{background:#0a1013ed!important;border-bottom-color:#ffffff0b!important}
+.regional-hero287{--regional-base:#0a1013;--regional-accent:#86dacf;--regional-rgb:134,218,207;background:#0a1013;min-height:800px;min-height:100svh;padding:125px 0 88px;display:flex;align-items:center}
+.regional-background287{background:linear-gradient(90deg,#b9d9d207 1px,transparent 1px),linear-gradient(#b9d9d204 1px,transparent 1px);background-size:100px 100px;transition:none}
+.regional-inner287{width:min(1720px,100%);grid-template-columns:minmax(0,.88fr) minmax(0,1.6fr);min-height:580px;gap:0;padding-inline:var(--gutter,6%)}
+.regional-message287{padding-bottom:0}
+.regional-copy287{animation:none;opacity:1;transform:none}
+html body.journey-home .regional-hero287 h1{font-size:clamp(36px,3.25vw,58px);font-weight:600;line-height:1.28;letter-spacing:-.055em}
+.regional-eyebrow287{color:#96c5bc;font-weight:500;letter-spacing:.06em;margin-bottom:28px}
+.regional-description287{color:#aab7b7;font-size:15px;line-height:1.95;margin-bottom:34px}
+.regional-cta287{background:transparent;color:#e7f5f1!important;border-color:#8ac9bf75;min-width:210px;padding:17px 20px}
+.regional-cta287:hover{background:#86dacf;color:#0a2421!important;filter:none}
+.regional-visual287{width:118%;margin-left:-4%;aspect-ratio:860/600}
+.asia-land287{fill:#8dbab804;stroke:#8bb6b536;stroke-width:.7}
+.asia-land287.asia-context287{opacity:.22}
+.asia-land287.asia-china287{fill:#86dacf0d;stroke:#86dacfbf;stroke-width:1.1}
+.asia-land287.asia-destination287{fill:#86dacf07;stroke:#86dacf62;stroke-width:.9}
+.asia-china-label287{fill:#9ae2d8;opacity:.9;font-size:17px;letter-spacing:5px}
+.asia-route-line287{stroke:#86dacf;stroke-opacity:.5;stroke-width:.85}
+.asia-label287{fill:#dbeae6;font-size:12px;font-weight:500}
+.asia-origin287{filter:none;r:4.5px}
+.asia-end287{r:3.2px;stroke-width:1.4}
+.regional-map-caption287{right:6%;bottom:8px;color:#859995;font-size:8px;letter-spacing:.13em}
+.regional-scroll287{color:#93a29f;left:var(--gutter,6%);bottom:28px}
+.regional-pause287{position:absolute;right:var(--gutter,6%);bottom:22px;margin:0;border-color:#8ac9bf35;width:34px;height:34px}
+@media(min-width:1600px){.regional-hero287{min-height:900px;min-height:100svh;padding-top:145px}.regional-inner287{min-height:650px}.regional-visual287{width:118%;margin-left:-4%}}
+@media(max-width:1100px) and (min-width:761px){.regional-hero287{min-height:730px}.regional-inner287{grid-template-columns:.95fr 1.3fr;min-height:540px}.regional-visual287{width:122%;margin-left:-9%}html body.journey-home .regional-hero287 h1{font-size:34px}.regional-description287{font-size:13px}.regional-map-caption287{right:10%;font-size:6px}}
+@media(max-width:760px){.regional-hero287{display:block;min-height:0;padding:118px 0 70px}.regional-inner287{display:flex;min-height:0;gap:18px;padding-inline:24px}.regional-copy287{min-height:0}.regional-eyebrow287{font-size:10px;margin-bottom:22px}html body.journey-home .regional-hero287 h1{font-size:clamp(31px,7.6vw,48px);margin-bottom:22px}.regional-description287{font-size:13px;margin-bottom:26px}.regional-cta287{min-width:195px;padding:14px 17px}.regional-visual287{width:116%;max-width:710px;margin:0 -8%;aspect-ratio:860/600}.asia-label287{font-size:18px}.regional-map-caption287{bottom:-3px;right:8%;font-size:5.5px;letter-spacing:.06em}.regional-scroll287{left:24px;bottom:23px;font-size:7px}.regional-pause287{right:24px;bottom:16px}.asia-china-label287{font-size:20px}}
+@media(max-width:380px){html body.journey-home .regional-hero287 h1{font-size:29px}.regional-description287{font-size:12px}}
+@media(max-width:760px){html[lang=en] body.journey-home .regional-hero287 h1{font-size:clamp(26px,6.5vw,40px)}}

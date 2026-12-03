@@ -1,0 +1,34 @@
+/* Wellang reference: Red Hat Display for Latin, Pretendard for Korean. */
+@font-face{font-family:'Red Hat Display';src:url('/assets/RedHatDisplay-Latin.woff2') format('woff2');font-style:normal;font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Pretendard';src:url('/assets/PretendardVariable.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
+:root{--by-font:'Red Hat Display','Pretendard','Apple SD Gothic Neo','Microsoft YaHei',sans-serif;--by-type-body:400;--by-type-heading:700;--by-type-label:500}
+/* An explicit layer lets the shared type roles win over historic per-page selectors. */
+@layer byTypography427{
+ html body{font-family:var(--by-font)!important;font-size:1rem;font-weight:var(--by-type-body);font-synthesis:none;text-rendering:optimizeLegibility}
+ html body :where(*):not(svg,svg *,code,pre,kbd,samp){font-family:var(--by-font)!important}
+ html body svg text{font-family:var(--by-font)!important}
+ html body :is(a,span,li,dt,dd,td,th,label,summary,small,address,figcaption){font-family:var(--by-font)!important}
+ html body main :is(h1,h2,h3,h4,h5,h6,p,li,button,select,input,textarea,strong,figcaption,blockquote){font-family:var(--by-font)!important}
+ html body main :is(h1,h2){font-weight:var(--by-type-heading)!important;line-height:1.28!important;letter-spacing:-.025em!important;text-wrap:balance}
+ html body main :is(h3,h4,h5,h6){font-weight:var(--by-type-heading)!important;line-height:1.4!important;letter-spacing:-.02em!important;text-wrap:balance}
+ html body main p{font-weight:var(--by-type-body)!important;line-height:1.85!important;letter-spacing:-.01em!important;text-wrap:pretty}
+ html body main :is(button,input,select,textarea){font-weight:var(--by-type-label)!important;letter-spacing:-.01em!important}
+ html body main strong{font-weight:700!important}
+ html body main :is(.browse-label,.material-summary301,.filter-list button){font-family:var(--by-font)!important;letter-spacing:-.015em!important}
+ html body main .browse-label{font-weight:600!important}
+ html body main .material-summary301{font-weight:400!important}
+ html body main .filter-list button[aria-pressed="true"]{font-weight:700!important}
+ html body footer :is(p,address,a:not(.logo),.contact-label){font-family:var(--by-font)!important;font-weight:400!important;letter-spacing:-.005em!important}
+ html body [data-site-header411] :is(.nav,.desktop-nav)>a{font-family:var(--by-font)!important;font-size:.9375rem!important;font-weight:500!important;letter-spacing:-.015em!important}
+ html body.page-home main [data-hero295="home"] :is(h1,h1 .hero320-primary){font-family:var(--by-font)!important;font-weight:700!important;font-size:clamp(36px,4.8vw,68px)!important;line-height:1.24!important;letter-spacing:-.025em!important;white-space:normal!important;max-width:770px!important}
+ html body.page-home main [data-hero295="home"] .hero404-line{display:block!important;font:inherit!important;letter-spacing:inherit!important;color:inherit!important;white-space:nowrap}
+ html body.page-home main [data-hero295="home"] .hero404-accent{font:inherit!important;color:#75dbe2!important;letter-spacing:inherit!important;text-decoration:underline;text-decoration-color:#75dbe266;text-decoration-thickness:1px;text-underline-offset:.12em}
+ html body.page-home main [data-hero295="home"] .hero295-intro{font-family:var(--by-font)!important;font-size:clamp(14px,1.3vw,18px)!important;font-weight:400!important;line-height:1.85!important;letter-spacing:-.005em!important;max-width:680px!important;margin-top:28px!important}
+ html body.page-home main [data-hero295="home"] .hero295-intro .hero316-keyword{color:inherit!important;font-weight:inherit!important}
+ @media(max-width:420px){html body.page-home main [data-hero295="home"] :is(h1,h1 .hero320-primary){font-size:clamp(28px,9vw,36px)!important}}
+ /* Keep the approved letter motion while sharing the reference's Latin face. */
+ html body .source-crystal366 :is(.workflow-name277,.workflow-name277 .workflow387-glyph){font-family:var(--by-font)!important;font-weight:700!important;letter-spacing:-.025em!important}
+ html body .source-crystal366 :is(.workflow-country277,.workflow-country277 .workflow387-glyph){font-family:var(--by-font)!important;font-weight:500!important;letter-spacing:.045em!important}
+ html[lang="en"] body main :is(h1,h2,h3,h4){letter-spacing:-.015em!important}
+ html[lang="zh"] body main :is(h1,h2,h3,h4,p,li,button){letter-spacing:0!important}
+}

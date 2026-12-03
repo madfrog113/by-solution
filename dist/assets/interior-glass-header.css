@@ -1,0 +1,18 @@
+/* The same clear opening and acrylic scroll treatment as the main page. */
+body.editorial-site.product-interior{--interior-header-height:88px}
+body.editorial-site.product-interior>header{background:transparent!important;color:#203b60!important;border-bottom:1px solid transparent!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;transition:background .4s ease,color .35s ease,border-color .4s ease,box-shadow .4s ease}
+body.editorial-site.product-interior>header.scrolled{background:linear-gradient(115deg,#ffffff6b,#ddecfc40)!important;border-bottom-color:#ffffff9c!important;box-shadow:inset 0 1px #ffffffb3,0 5px 25px #264c7012!important;backdrop-filter:blur(30px) saturate(165%)!important;-webkit-backdrop-filter:blur(30px) saturate(165%)!important}
+body.editorial-site.product-interior>header.is-on-dark{color:#f0f5f8!important}
+body.editorial-site.product-interior>header.is-on-dark.scrolled{background:linear-gradient(115deg,#e8f5ff24,#18395732)!important;border-bottom-color:#e6f5ff40!important;box-shadow:inset 0 1px #ffffff35,0 6px 24px #07182710!important}
+body.editorial-site.product-interior>header :is(.logo,.brand,.nav a,.desktop-nav a,.language-select,#language,.menu-toggle,#menu-toggle){color:inherit!important}
+body.editorial-site.product-interior>header :is(.logo,.brand)>span{color:#2878b4!important;text-shadow:none;transition:color .65s ease,text-shadow .65s ease}
+body.editorial-site.product-interior>header.scrolled :is(.logo,.brand)>span{color:#246bad!important}
+body.editorial-site.product-interior>header.is-on-dark :is(.logo,.brand)>span{color:#91ddff!important;text-shadow:0 0 20px #6ecbff30}
+body.editorial-site.product-interior>header.is-on-dark.scrolled :is(.logo,.brand)>span{color:#c5edff!important;text-shadow:0 0 16px #b5eaff2b}
+body.editorial-site.product-interior>header :is(.site-menu,#catalog-menu){background:#f1f7ffe8!important;color:#203b60!important;border-color:#ffffff9c!important;box-shadow:inset 0 1px #ffffffb3,0 16px 32px #12385a14;backdrop-filter:blur(30px) saturate(165%);-webkit-backdrop-filter:blur(30px) saturate(165%)}
+body.editorial-site.product-interior>header.is-on-dark :is(.site-menu,#catalog-menu){background:#0a1c30e8!important;color:#f0f5f8!important;border-color:#e6f5ff40!important;box-shadow:inset 0 1px #ffffff35,0 16px 32px #020b1426}
+body.editorial-site.product-interior>header :is(.site-menu,#catalog-menu) a{color:inherit!important}
+/* Fill the former white header strip without shifting the material hero contents. */
+body.page-materials.product-interior .interior-hero{margin-top:calc(-1*var(--interior-header-height));padding-top:calc(34px + var(--interior-header-height))!important;min-height:calc(320px + var(--interior-header-height))!important}
+@media(max-width:600px){body.page-materials.product-interior .interior-hero{min-height:calc(260px + var(--interior-header-height))!important}}
+@media(prefers-reduced-motion:reduce){body.editorial-site.product-interior>header,body.editorial-site.product-interior>header :is(.logo,.brand)>span{transition:none!important}}

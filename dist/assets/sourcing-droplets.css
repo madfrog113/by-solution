@@ -1,0 +1,62 @@
+/* A centred word, then four refracting water pearls in process order. */
+.journey-home .sourcing-experience{align-items:start}
+.journey-home .glass-orbit-column{margin:0 auto}
+.journey-home .sourcing-dock{inset:50% 0 auto;display:flex;justify-content:center;align-items:center;transform:translateY(-50%);line-height:1}
+.journey-home .process-status{position:absolute;top:100%;left:50%;transform:translateX(-50%);width:58%;max-width:230px;min-height:0;margin:20px 0 0;line-height:1.85}
+.journey-home .sourcing-dock:after{width:68%;left:16%;top:50%;translate:0 -50%}
+.journey-home .process-flow.glass-process .process-step{overflow:hidden;isolation:isolate;border:1px solid #b5d6f0aa;background:radial-gradient(ellipse at 26% 16%,#ffffffed 0,#ffffff55 25%,transparent 49%),radial-gradient(ellipse at 78% 83%,#72b4e15c,transparent 54%),linear-gradient(140deg,#edfaff85,#d6e9fa24 56%,#c9e6ff70);box-shadow:inset 3px 5px 9px #fff,inset -8px -13px 20px #6ea5cf45,inset 0 -2px 3px #b8d9fa,0 13px 21px #5b87b523,0 3px 5px #608bb020;backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);will-change:transform,opacity}
+.journey-home .process-flow.glass-process .process-step:before{content:'';position:absolute;left:14%;top:7%;width:58%;height:30%;border-radius:50%;background:linear-gradient(155deg,#fff 3%,#ffffff80 42%,transparent 83%);transform:rotate(-28deg);opacity:.9;z-index:-1;pointer-events:none}
+.journey-home .process-flow.glass-process .process-step:after{content:'';display:block!important;position:absolute;inset:auto 21% 8%;width:auto;height:13%;border-radius:50%;background:linear-gradient(0deg,#ffffffc2,transparent);border-bottom:1px solid #ffffffd9;z-index:-1;pointer-events:none;transform:rotate(-20deg)}
+.journey-home .process-flow.glass-process .process-step.is-active{border-color:#83b9e2;background:radial-gradient(ellipse at 24% 16%,#fff,#ffffff6b 28%,transparent 51%),radial-gradient(ellipse at 78% 83%,#7ebde17d,transparent 55%),linear-gradient(145deg,#f2fbffb0,#c8e4ff55);box-shadow:inset 3px 5px 9px #fff,inset -8px -13px 20px #5f9fc84d,0 0 0 4px #dcedfc55,0 15px 28px #4e8fb22b}
+.journey-home .process-flow.glass-process .process-name{color:#315f84}
+.journey-home .glass-process .process-step:nth-child(1){--spring-x:35px;--spring-y:35px}
+.journey-home .glass-process .process-step:nth-child(2){--spring-x:-35px;--spring-y:35px}
+.journey-home .glass-process .process-step:nth-child(3){--spring-x:-35px;--spring-y:-35px}
+.journey-home .glass-process .process-step:nth-child(4){--spring-x:35px;--spring-y:-35px}
+.journey-home.scroll-flight-enabled .sourcing-experience.is-docked .process-step{animation:water-pearl-arrive 1s cubic-bezier(.23,.68,.32,1) calc(var(--step-order)*.24s) both}
+@keyframes water-pearl-arrive{0%{opacity:0;transform:translate(var(--spring-x),var(--spring-y)) scale(.16,.2)}16%{opacity:.8}40%{opacity:1;transform:translate(-3px,-4px) scale(1.12,.89)}61%{transform:translate(1px,3px) scale(.93,1.07)}79%{transform:translate(0,-1px) scale(1.035,.97)}100%{opacity:1;transform:translate(0,0) scale(1)}}
+/* A single clockwise light sweep shares the pearls'0/.24/.48/.72s arrival clock. */
+.process-flow.glass-process .process-orbit-draw{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible;z-index:1;pointer-events:none}
+.process-orbit-trace{fill:none;stroke:#75b5e8;stroke-width:1.4;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-dasharray:1 1;stroke-dashoffset:1;opacity:0}
+.process-orbit-runner{transform-origin:500px 500px;transform-box:view-box}
+.process-orbit-light{opacity:0}
+.scroll-flight-enabled .sourcing-experience.is-docked .process-orbit-trace{animation:process-orbit-draw .96s linear both,process-orbit-settle 1.2s ease-out .96s forwards}
+.scroll-flight-enabled .sourcing-experience.is-docked .process-orbit-runner{animation:process-orbit-turn .96s linear both}
+.scroll-flight-enabled .sourcing-experience.is-docked .process-orbit-light{animation:process-orbit-light 1.4s linear both}
+@keyframes process-orbit-draw{from{stroke-dashoffset:1;opacity:.85}to{stroke-dashoffset:0;opacity:.85}}
+@keyframes process-orbit-turn{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes process-orbit-light{0%{opacity:1}68%{opacity:1}100%{opacity:0}}
+@keyframes process-orbit-settle{from{opacity:.85}to{opacity:.35}}
+@media(max-width:550px){.process-orbit-trace{r:330px}.process-orbit-light circle{cx:830px}}
+@media(prefers-reduced-motion:reduce){.process-flow.glass-process .process-orbit-draw{display:none}}
+/* Small, sourced equipment examples travel between four spacious callout positions. */
+.journey-home .china-map-scene.china-equipment-map{width:120%;max-width:690px;margin-left:-10%;margin-right:-10%;aspect-ratio:1.5;overflow:visible}
+.journey-home .china-equipment-map .china-sourcing-map path{fill:#dae9fa;stroke:#86acd1;stroke-width:1.15}
+.journey-home .china-equipment-map .china-sourcing-map path[fill="url(#china-points)"]{fill:url(#china-points);stroke:none}
+.equipment-map-connections{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.equipment-connector{opacity:0}
+.equipment-connector path{fill:none;stroke:#87acd1;stroke-width:1;stroke-dasharray:3 5}
+.equipment-connector circle{fill:#609cc8;stroke:#fff;stroke-width:2;filter:drop-shadow(0 0 4px #71a9cf88)}
+.equipment-map-item{position:absolute;z-index:3;display:flex;flex-direction:column;align-items:center;width:118px;transform:translate(-50%,-50%);opacity:0;visibility:hidden;text-decoration:none;color:#446b92;outline-offset:4px;border-radius:30px}
+.equipment-photo{position:relative;display:grid;place-items:center;width:70px;height:70px;border-radius:50%;background:radial-gradient(ellipse at 25% 15%,#fff,#fff9 35%,#deedfcbd);border:1px solid #bcd4eb;box-shadow:inset 0 2px 3px #fff,0 9px 22px #3f709a20;backdrop-filter:blur(10px);overflow:hidden}
+.equipment-photo img{display:block;width:57px;height:57px;object-fit:contain;mix-blend-mode:multiply;border-radius:8px}
+.equipment-photo:after{content:'';position:absolute;inset:4% 14% auto;height:18%;border-radius:50%;background:linear-gradient(#fff9,transparent);pointer-events:none}
+.equipment-map-label{max-width:100%;font-size:11px;line-height:1.5;text-align:center;margin-top:7px;white-space:normal;padding:2px 7px;background:#f8fbffde;border:1px solid #dbe7f380;border-radius:12px;color:#446784}
+.map-enhanced .equipment-map-item{animation:map-item-arrive 21.6s linear var(--map-delay) infinite both;animation-play-state:paused}
+.map-enhanced .equipment-photo{animation:map-photo-spring 21.6s linear var(--map-delay) infinite both;animation-play-state:paused}
+.map-enhanced .equipment-connector{animation:map-link-arrive 21.6s linear var(--map-delay) infinite both;animation-play-state:paused}
+.map-enhanced.map-is-running .equipment-map-item,.map-enhanced.map-is-running .equipment-photo,.map-enhanced.map-is-running .equipment-connector{animation-play-state:running}
+.china-equipment-map:not(.map-enhanced) [data-static]{visibility:visible;opacity:1}
+.journey-home .map-source-note{font-size:11px;color:#5e7e9c;text-align:center;letter-spacing:.025em;margin:12px 0 0}
+.journey-home .china-map-caption{margin-top:12px}
+.journey-home .dock-word{font-size:clamp(28px,3.6vw,47px)}
+.equipment-city-point{fill:#78a4ca;stroke:#f5faff;stroke-width:1;opacity:.8}
+@media(min-width:851px){.journey-home .sourcing-experience{grid-template-columns:1.2fr 1fr;gap:5%}.journey-home .sourcing-context{order:-1}.journey-home .glass-orbit-column{align-self:center}.journey-home .china-map-scene.china-equipment-map{width:150%;max-width:930px;margin-left:-21%;margin-right:-29%}}
+@keyframes map-item-arrive{0%{opacity:0;visibility:hidden}1.8%{opacity:1;visibility:visible}17%{opacity:1;visibility:visible}21.5%,100%{opacity:0;visibility:hidden}}
+@keyframes map-photo-spring{0%{transform:translateY(13px) scale(.32)}2.4%{transform:translateY(-3px) scale(1.07,.95)}4.5%{transform:translateY(0) scale(1)}16.8%{transform:translateY(-2px) scale(1)}21.5%,100%{transform:translateY(12px) scale(.32)}}
+@keyframes map-link-arrive{0%{opacity:0}2.5%,17%{opacity:.8}21.5%,100%{opacity:0}}
+@media(max-width:850px){.journey-home .china-map-scene.china-equipment-map{width:125%;margin-inline:-12.5%;max-width:720px}.journey-home .sourcing-experience{align-items:start}}
+@media(max-width:550px){.journey-home .process-status{width:59%;font-size:11px;margin-top:17px}.journey-home .china-map-scene.china-equipment-map{width:100%;margin-inline:0}.equipment-map-item{width:95px}.equipment-photo{width:55px;height:55px}.equipment-photo img{width:44px;height:44px}.equipment-map-label{font-size:9px;margin-top:5px;padding:2px 5px}.journey-home .map-source-note{font-size:10px;margin-top:14px}.journey-home .china-map-caption{font-size:14px}.journey-home .process-flow.glass-process .process-step{--spring-x:0px;--spring-y:15px}}
+@media(min-width:551px) and (max-width:850px){.journey-home .dock-word{font-size:44px}}
+@media(max-width:550px){.journey-home .dock-word{font-size:clamp(26px,7.6vw,39px)}.journey-home .china-map-scene.china-equipment-map{width:120%;margin-inline:-10%}.equipment-map-item{width:64px}.equipment-photo{width:48px;height:48px}.equipment-photo img{width:39px;height:39px}}
+@media(prefers-reduced-motion:reduce){.journey-home.scroll-flight-enabled .sourcing-experience.is-docked .process-step{animation:none!important;opacity:1;transform:none}.map-enhanced .equipment-map-item,.map-enhanced .equipment-photo,.map-enhanced .equipment-connector{animation:none!important}.map-enhanced [data-static]{opacity:1;visibility:visible}.map-enhanced .equipment-photo{transform:none}}

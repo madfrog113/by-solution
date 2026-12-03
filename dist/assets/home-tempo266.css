@@ -1,0 +1,26 @@
+/* Same choreography, fifteen percent faster. Only canonical homepages load this. */
+body.page-home{--home-tempo266:1.15}
+html body.page-home .workflow-icon-scan261,html body.page-home .workflow-icon-lens261{animation-duration:calc(2.2s / var(--home-tempo266))}
+html body.page-home .workflow-icon-check261,html body.page-home .workflow-icon-shipment261{animation-duration:calc(3s / var(--home-tempo266))}
+html body.page-home .workflow-icon-tool261{animation-duration:calc(2.4s / var(--home-tempo266))}
+html body.page-home .workflow-enhanced252.workflow-running252 .source-flow-detail252:not([hidden]){animation-duration:calc(.5s / var(--home-tempo266))}
+html body.page-home .source-flow-step252{transition-duration:calc(.4s / var(--home-tempo266))}
+html body.page-home .service-portrait .service-depth-art{animation-duration:calc(16s / var(--home-tempo266))}
+html body.page-home .service-portrait :is(.depth-object,.depth-shadow){animation-duration:calc(6s / var(--home-tempo266))}
+html body.page-home .service-portrait .depth-orbit-runner{animation-duration:calc(13s / var(--home-tempo266))}
+html body.page-home .service-portrait :is(.depth-ram,.depth-scan){animation-duration:calc(5.4s / var(--home-tempo266))}
+html body.page-home .service-portrait .depth-packet{animation-duration:calc(3.2s / var(--home-tempo266))}
+html body.page-home .service-portrait .depth-packet-plc{animation-duration:calc(4.2s / var(--home-tempo266))}
+html body.page-home .service-portrait .depth-led{animation-duration:calc(2.7s / var(--home-tempo266))}
+html body.page-home .service-portrait .depth-led-1{animation-delay:calc(-.9s / var(--home-tempo266))}
+html body.page-home .service-portrait .depth-led-2{animation-delay:calc(-1.8s / var(--home-tempo266))}
+html body.page-home .service-portrait .depth-cursor{animation-duration:calc(1.6s / var(--home-tempo266))}
+html body.page-home .service-portrait.workshop-motion .workshop-card.is-visible{animation-duration:calc(.8s / var(--home-tempo266));animation-delay:calc(var(--service-order)*.13s / var(--home-tempo266))}
+html body.page-home .engineering-services.service-portrait .workshop-card{transition-duration:calc(.4s / var(--home-tempo266))}
+html body.page-home .service-portrait .workshop-card:before{transition-duration:calc(.65s / var(--home-tempo266))}
+html body.page-home .service-portrait .depth-aura{transition-duration:calc(.7s / var(--home-tempo266))}
+html body.page-home .service-portrait .workshop-description{transition-duration:calc(.6s / var(--home-tempo266))}
+html body.page-home.brand-motion .brand-heading .motion-text{transition-duration:calc(.8s / var(--home-tempo266)),calc(.7s / var(--home-tempo266));transition-delay:calc(var(--line-order)*.1s / var(--home-tempo266))}
+html body.page-home.brand-motion .brand-copy{transition-duration:calc(.75s / var(--home-tempo266)),calc(.8s / var(--home-tempo266))}
+html body.page-home.brand-motion .brand-visual{transition-duration:calc(.7s / var(--home-tempo266)),calc(.85s / var(--home-tempo266))}
+@media(prefers-reduced-motion:reduce){html body.page-home .source-workflow252 *,html body.page-home .service-portrait *,html body.page-home.brand-motion :is(.brand-visual,.brand-copy,.brand-heading .motion-text){animation:none!important;transition:none!important}}

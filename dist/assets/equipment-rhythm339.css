@@ -1,0 +1,15 @@
+/* Let the introduction, photographs and adoption content breathe as distinct groups. */
+html body.page-equipment.equipment-gallery-page main#home .equipment-gallery-heading { margin-bottom:clamp(144px,11vw,192px); }
+html body.page-equipment.equipment-gallery-page main#home .equipment-gallery-heading p { margin-top:32px; }
+html body.page-equipment.equipment-gallery-page main#home .equipment-photo-card h2 { margin-top:32px; }
+html body.page-equipment.equipment-gallery-page main#home > #equipment-adoption { padding-top:clamp(256px,18vw,344px)!important;padding-bottom:clamp(208px,15vw,288px)!important; }
+html body.page-equipment.equipment-gallery-page main#home .equipment-guidance-heading > p:not(.adoption-eyebrow262) { margin-top:36px; }
+html body.page-equipment.equipment-gallery-page main#home .equipment-support-grid p { margin-top:28px; }
+html body.page-equipment.equipment-gallery-page main#home .adoption-symbol262 { margin-block:40px; }
+@media(max-width:760px) {
+ html body.page-equipment.equipment-gallery-page main#home .equipment-gallery-heading { margin-bottom:104px; }
+ html body.page-equipment.equipment-gallery-page main#home .equipment-gallery-heading p { margin-top:28px; }
+ html body.page-equipment.equipment-gallery-page main#home > #equipment-adoption { padding-block:160px 144px!important; }
+ html body.page-equipment.equipment-gallery-page main#home .equipment-support-grid p { margin-top:20px; }
+ html body.page-equipment.equipment-gallery-page main#home .adoption-symbol262 { margin:0; }
+}

@@ -1,0 +1,11 @@
+/* Concise category context above the products, with no second reading section. */
+body.page-materials .materials-catalog-intro350 { margin:0 0 40px;max-width:760px;scroll-margin-top:144px; }
+body.page-materials .materials-catalog-intro350 h2 { margin:0 0 16px;padding-left:16px;border-left:2px solid #8dc7d9;font-family:inherit;font-weight:600;font-size:clamp(26px,2.2vw,34px);line-height:1.35;letter-spacing:-.025em;color:#f1f6fa!important; }
+body.page-materials .materials-catalog-intro350 p { margin:0;font-size:15px;line-height:1.9;color:#b9ced9!important;word-break:keep-all; }
+body.page-materials .materials-catalog-intro350[data-intro350-state="pending"] { opacity:0; }
+@media(max-width:700px) {
+ body.page-materials .materials-catalog-intro350 { margin-bottom:28px;scroll-margin-top:120px; }
+ body.page-materials .materials-catalog-intro350 h2 { font-size:26px;margin-bottom:14px; }
+ body.page-materials .materials-catalog-intro350 p { font-size:14px; }
+}
+@media(prefers-reduced-motion:reduce) { body.page-materials .materials-catalog-intro350[data-intro350-state="pending"] { opacity:1; } }

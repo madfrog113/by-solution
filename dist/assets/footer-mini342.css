@@ -1,0 +1,16 @@
+/* Contact information leads on the left; the copyright closes on the right. */
+html body.editorial-site footer#contact.footer.footer315[data-footer315][data-footer315-motion] > .wrap.footer-row { grid-template-columns:minmax(0,1.65fr) minmax(200px,.75fr)!important; }
+html body.editorial-site footer#contact.footer.footer315[data-footer315][data-footer315-motion] .footer-columns { grid-column:1!important;padding-right:0!important; }
+html body.editorial-site footer#contact.footer.footer315[data-footer315][data-footer315-motion] .footer-copyright { grid-column:2!important;text-align:right!important; }
+html body.editorial-site footer#contact.footer.footer315[data-footer315][data-footer315-motion] > .footer315-art { mask-image:none!important;-webkit-mask-image:none!important; }
+html body.editorial-site footer#contact.footer.footer315[data-footer315][data-footer315-motion] .footer315-art::before { display:none!important; }
+html body.editorial-site footer#contact.footer.footer315[data-footer315][data-footer315-motion] .footer315-art > i { display:none!important; }
+html body.editorial-site footer#contact.footer.footer315[data-footer315][data-footer315-motion] .footer315-art > svg { width:100%;height:100%;display:block;overflow:visible; }
+.footer-mini342-layer { transform-origin:center;animation:footer342-flow var(--footer342-duration,24s) ease-in-out var(--footer342-delay,0s) infinite alternate;animation-play-state:paused; }
+html body.editorial-site footer#contact.footer.footer315[data-footer315][data-footer315-motion="running"] .footer-mini342-layer { animation-play-state:running; }
+@keyframes footer342-flow { from { transform:translate3d(-5px,-3px,0) rotate(-2deg); } to { transform:translate3d(5px,4px,0) rotate(3deg); } }
+@media(max-width:900px) {
+ html body.editorial-site footer#contact.footer.footer315[data-footer315][data-footer315-motion] > .wrap.footer-row { grid-template-columns:minmax(0,1fr)!important; }
+ html body.editorial-site footer#contact.footer.footer315[data-footer315][data-footer315-motion] .footer-copyright { grid-column:1!important; }
+}
+@media(prefers-reduced-motion:reduce) { .footer-mini342-layer { animation:none!important;transform:none; } }

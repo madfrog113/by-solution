@@ -1,0 +1,71 @@
+/* Equipment only: a paper-white surface, graphite point volume and blue wayfinding. */
+html body.equipment-light335 { --equipment335-paper:#fcfcfd;--equipment335-ink:#14161a;--equipment335-copy:#626873;--equipment335-muted:#858a92;--equipment335-blue:#4165d5;--equipment335-line:#dfe3e9;background:var(--equipment335-paper)!important;color:var(--equipment335-ink)!important;color-scheme:light; }
+html body.equipment-light335.equipment-gallery-page main#home { --eq312-line:var(--equipment335-line);--eq312-copy:var(--equipment335-copy);--eq312-accent:var(--equipment335-blue);background:var(--equipment335-paper)!important; }
+html body.equipment-light335 main#home::before { background:none!important; }
+html body.equipment-light335 .body-atmosphere315-canvas { opacity:.32!important; }
+html body.equipment-light335 > header#hero295-header { background:transparent!important;border-bottom-color:transparent!important; }
+html body.equipment-light335 > header#hero295-header.scrolled { background:#fcfcfdf0!important;border-bottom-color:var(--equipment335-line)!important;backdrop-filter:blur(18px)!important; }
+html body.equipment-light335 > header#hero295-header :is(#navigation,.logo,.nav a,.header-home,.language-select,.menu-toggle) { color:var(--equipment335-ink)!important; }
+html body.equipment-light335 > header#hero295-header .logo span { color:#168397!important; }
+html body.equipment-light335 > header#hero295-header .nav a::after { background:var(--equipment335-blue)!important; }
+html body.equipment-light335 > header#hero295-header .menu-toggle span { background:var(--equipment335-ink)!important; }
+html body.equipment-light335 > header#hero295-header .language-select option { background:var(--equipment335-paper);color:var(--equipment335-ink); }
+html body.equipment-light335 > header#hero295-header .site-menu { background:#fcfcfdf7!important;color:var(--equipment335-ink)!important; }
+html body.equipment-light335 > header#hero295-header .site-menu a { color:var(--equipment335-ink)!important; }
+html body.equipment-light335 :is(a,button,select):focus-visible { outline-color:var(--equipment335-blue)!important; }
+html body.equipment-light335 main#home > .hero307-equipment,
+html body.equipment-light335 main#home > .hero307-equipment :is(.hero295-inner,.hero295-copy) { background:transparent!important;background-image:none!important;box-shadow:none!important;backdrop-filter:none!important;filter:none!important; }
+html body.equipment-light335 main#home > .hero307-equipment::before,
+html body.equipment-light335 main#home > .hero307-equipment::after,
+html body.equipment-light335 main#home > .hero307-equipment :is(.hero295-inner,.hero295-copy)::before,
+html body.equipment-light335 main#home > .hero307-equipment :is(.hero295-inner,.hero295-copy)::after { content:none!important; }
+html body.equipment-light335 main#home > .hero307-equipment .hero295-copy h1,
+html body.equipment-light335 main#home > .hero307-equipment .hero295-copy h1 > span { color:var(--equipment335-ink)!important;letter-spacing:-.045em!important;font-weight:600!important;text-shadow:none!important; }
+html body.equipment-light335 main#home > .hero307-equipment .hero295-intro { color:var(--equipment335-ink)!important;font-weight:500!important;line-height:1.7!important;letter-spacing:-.025em!important; }
+html body.equipment-light335 main#home > .hero307-equipment :is(.hero295-description,.hero295-copy>p:not(.hero295-intro)) { color:var(--equipment335-copy)!important;font-weight:400!important;line-height:1.9!important;text-shadow:none!important; }
+html body.equipment-light335 .equipment335-muted { color:var(--equipment335-muted)!important; }
+html body.equipment-light335 main#home > .hero307-equipment .hero295-copy h1 .equipment335-muted,
+html body.equipment-light335 main#home > .hero307-equipment .hero295-copy h1 .equipment335-muted .type304-piece { display:inline!important;color:var(--equipment335-muted)!important; }
+html[lang="ko"] body.equipment-light335 main#home > .hero307-equipment .hero295-copy h1 { white-space:nowrap; }
+html body.equipment-light335 main#home > .hero307-equipment .hero295-description :is(p,span) { color:var(--equipment335-copy)!important;text-shadow:none!important; }
+html body.equipment-light335 .hero296-network.china-equipment-map :is(svg,canvas) { filter:none!important; }
+html body.equipment-light335 .hero296-network.china-equipment-map > svg { stroke:#777f8e!important;fill:transparent!important; }
+html body.equipment-light335 .hero296-network.china-equipment-map > svg path { fill:transparent!important;stroke:#939aa6!important; }
+html body.equipment-light335 .hero296-network.china-equipment-map .geo299-outline { opacity:.5; }
+html body.equipment-light335 main#home > .hero307-equipment .hero296-network.china-equipment-map[data-network240] .equipment-photo { border-color:#8f9cae66;background:radial-gradient(circle at 30% 22%,#ffffffd9,#f6f9fc80 58%,#dce7f54d);box-shadow:inset 0 1px 1px #fff,0 6px 24px #4056760d;backdrop-filter:blur(2px); }
+html body.equipment-light335 main#home > .hero307-equipment .hero296-network .equipment-photo::after { border-color:#8095b94d; }
+html body.equipment-light335.page-equipment.equipment-gallery-page main#home > .hero307-equipment .hero296-network.china-equipment-map[data-network240] .equipment-photo { background:radial-gradient(circle at 30% 22%,#ffffffd9,#f6f9fc80 58%,#dce7f54d)!important;border-color:#8f9cae66!important;box-shadow:inset 0 1px 1px #fff,0 6px 24px #4056760d!important; }
+html body.equipment-light335.page-equipment.equipment-gallery-page main#home > .hero307-equipment .equipment-map-item .equipment-map-location { color:#485265!important;background:transparent!important;text-shadow:none!important;box-shadow:none!important; }
+html body.equipment-light335.page-equipment.equipment-gallery-page main#home > .hero307-equipment .geo299-equipment-name { color:#485265!important;background:transparent!important;text-shadow:none!important; }
+html body.equipment-light335 .hero307-equipment .equipment-map-product240 > span,
+html body.equipment-light335 .hero307-equipment .equipment-map-product240 .equipment-name,
+html body.equipment-light335 .hero307-equipment .equipment-product-label,
+html body.equipment-light335 .hero307-equipment .equipment-label307 { color:#485265!important;background:transparent!important;text-shadow:none!important; }
+html body.equipment-light335.page-equipment.equipment-gallery-page main#home .equipment-category-list { background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important; }
+html body.equipment-light335 main#home .equipment-category { color:var(--equipment335-copy); }
+html body.equipment-light335 main#home .equipment-category strong { color:var(--equipment335-ink)!important;font-weight:600; }
+html body.equipment-light335 main#home :is(.equipment-category span,.adoption-eyebrow262) { color:var(--equipment335-blue)!important;font-weight:500; }
+html body.equipment-light335 main#home .equipment-category:hover { background:#eaf0fc70; }
+html body.equipment-light335 main#home :is(.equipment-photo-gallery,#equipment-adoption) { color:var(--equipment335-ink)!important; }
+html body.equipment-light335 main#home > .equipment-photo-gallery::before { content:none!important; }
+html body.equipment-light335 main#home :is(.equipment-gallery-heading h2,.equipment-guidance-heading h2) { color:var(--equipment335-ink)!important;font-weight:600;letter-spacing:-.04em;line-height:1.4; }
+html body.equipment-light335 main#home :is(.equipment-gallery-heading p,.equipment-guidance-heading p,.adoption-card253>p,.equipment-category small) { color:var(--equipment335-copy)!important;font-weight:400;line-height:1.9; }
+html body.equipment-light335 main#home .equipment-photo-surface { background:linear-gradient(145deg,#f4f6f9,#edf1f6)!important;border:1px solid #e1e6ed!important;box-shadow:none!important; }
+html body.equipment-light335 main#home .equipment-photo-surface::before { background:#ffffff38!important;border-color:#dbe2eb!important;box-shadow:none!important; }
+html body.equipment-light335 main#home .equipment-photo-card h2 { color:var(--equipment335-ink)!important;font-weight:550; }
+html body.equipment-light335 main#home .equipment-support-grid { background:transparent!important;backdrop-filter:none!important; }
+html body.equipment-light335 main#home .equipment-support-grid :is(h3,h3 span) { color:var(--equipment335-ink)!important;font-weight:550; }
+html body.equipment-light335 main#home .equipment-support-grid .adoption-card262:hover { background:#edf2fa48; }
+html body.equipment-light335 main#home :is(.adoption-symbol262,.adoption-art262) { color:var(--equipment335-ink)!important; }
+html body.equipment-light335 main#home .adoption-keywords262 span { background:#edf1f8;color:#626e85; }
+html body.equipment-light335.page-equipment.equipment-gallery-page main#home .adoption-keywords262 span { background:#edf1f8!important;color:#626e85!important; }
+html body.equipment-light335.page-equipment.equipment-gallery-page main#home .equipment-guidance-heading .adoption-eyebrow262 { color:var(--equipment335-blue)!important; }
+html body.equipment-light335 main#home .adoption-contact262 { color:var(--equipment335-blue)!important;border-color:#496bd766!important;background:transparent!important; }
+html body.equipment-light335 main#home .adoption-contact262:hover { background:#edf2ff!important; }
+html body.equipment-light335 footer#contact.footer.footer315[data-footer315][data-footer315-motion] { --footer315-text:#343d4b;--footer315-muted:#6b7482;--footer315-line:#dfe3e9;--footer315-ground:#f4f6f9!important;background:#f4f6f9!important;border-top-color:#e5e8ee!important; }
+html body.equipment-light335 footer#contact.footer.footer315[data-footer315][data-footer315-motion] > .footer315-art { opacity:.10!important;filter:grayscale(1); }
+html body.equipment-light335 footer#contact.footer.footer315[data-footer315][data-footer315-motion] .logo { color:#263347!important; }
+html body.equipment-light335 footer#contact.footer.footer315[data-footer315][data-footer315-motion] .logo span { color:#168397!important; }
+html body.equipment-light335 footer#contact.footer.footer315[data-footer315][data-footer315-motion] :is(.footer-block h2,.contact-label,.footer-copyright) { color:#616b7b!important; }
+html body.equipment-light335 footer#contact.footer.footer315[data-footer315][data-footer315-motion] :is(.footer-top,.footer315-motion) { color:#395b97!important;background:transparent!important;border-color:#c7d0de!important; }
+html body.equipment-light335 footer#contact.footer.footer315[data-footer315][data-footer315-motion] .footer-block a:hover { color:var(--equipment335-blue)!important; }

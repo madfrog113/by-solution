@@ -1,0 +1,12 @@
+/* The equipment opening gains depth; original equipment bubble animation is retained. */
+.hero296-equipment .hero296-depth{mask-image:linear-gradient(90deg,transparent 0%,#0008 11%,#000 24%)}
+.hero296-equipment .hero296-network.china-equipment-map{position:relative;width:100%;height:auto;max-width:none;aspect-ratio:760/500;margin:0;transform:none;overflow:visible;isolation:isolate;pointer-events:none}
+.hero296-equipment .hero296-network.china-equipment-map:before,.hero296-equipment .hero296-network.china-equipment-map:after{content:none}
+.hero296-equipment .hero296-network>canvas{z-index:1}
+.hero296-equipment .hero296-network>svg{z-index:0}
+.hero296-depth[data-ready=true] .hero296-network>svg{opacity:0}
+.hero296-equipment .hero296-network .equipment-map-item{z-index:3;pointer-events:none;animation-play-state:paused}
+.hero296-equipment .hero296-network .equipment-photo{animation-play-state:paused}
+.hero296-equipment[data-running=true] .hero296-network .equipment-map-item,.hero296-equipment[data-running=true] .hero296-network .equipment-photo{animation-play-state:running}
+/* Preserve the original keyframes, 25-second cycle and per-equipment delays. */
+@media(prefers-reduced-motion:reduce){.hero296-equipment .hero296-network .equipment-map-item:not([data-static]){visibility:hidden!important;opacity:0!important}.hero296-equipment .hero296-network [data-static]{visibility:visible!important;opacity:1!important}}

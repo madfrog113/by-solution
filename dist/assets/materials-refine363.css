@@ -1,0 +1,12 @@
+/* One category introduction; products share the menu's top edge. */
+html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 #catalog .catalog-sidebar {
+  padding-top:0!important;
+}
+@media(min-width:1001px) {
+  html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 #catalog.catalog-section {
+    column-gap:72px!important;
+  }
+  html body.materials301.materials303.editorial-site.page-materials.material-library254 .material-category-hero .material-hero-art {
+    translate:-24px -16px;
+  }
+}

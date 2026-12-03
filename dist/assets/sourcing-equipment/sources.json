@@ -1,0 +1,278 @@
+[
+  {
+    "id": "laser-cutting",
+    "ko": "레이저 커팅",
+    "en": "Fiber laser cutting",
+    "zh": "激光切割",
+    "geo": [
+      118.7969,
+      32.0603
+    ],
+    "supplier": "Anhui Sinomec Machine Tool",
+    "url": "https://sinomecmach.en.made-in-china.com/product/GSNmAdqEAOps/China-Fiber-Laser-Cutting-Machine.html",
+    "photo": "https://image.made-in-china.com/2f0j00MSsfYHzRHWkC/Fiber-Laser-Cutting-Machine.jpg",
+    "asset": "/assets/sourcing-equipment/laser-cutting.jpg",
+    "location": {
+      "supplierId": "sinomec",
+      "city": "nanjing",
+      "province": "Jiangsu",
+      "address": "Lishui Economic & Technological Development Zone, Nanjing, Jiangsu, China",
+      "source": "https://sinomecmach.en.made-in-china.com/contact-info.html",
+      "checked": "2026-11-02",
+      "precision": "city"
+    }
+  },
+  {
+    "id": "skiving",
+    "ko": "CNC 스키빙",
+    "en": "CNC fin skiving",
+    "zh": "CNC铲齿",
+    "geo": [
+      113.7518,
+      23.0207
+    ],
+    "supplier": "Dongguan Baoyue",
+    "url": "https://www.made-in-china.com/showroom/bythermal/product-detailUrbpcPWTOmhN/China-CNC-Skiving-Fin-Machine-for-Aluminum-Copper-Skived-Heatsink.html",
+    "photo": "https://image.made-in-china.com/2f0j00GigBdJEfnqbv/CNC-Skiving-Fin-Machine-for-Aluminum-Copper-Skived-Heatsink.jpg",
+    "asset": "/assets/sourcing-equipment/skiving.jpg",
+    "location": {
+      "supplierId": "baoyue",
+      "city": "dongguan",
+      "province": "Guangdong",
+      "address": "No. 249 Qiaodong Road, Beiwu Street, Qiaotou Town, Dongguan, Guangdong, China",
+      "source": "https://www.made-in-china.com/showroom/bythermal/product-detailUrbpcPWTOmhN/China-CNC-Skiving-Fin-Machine-for-Aluminum-Copper-Skived-Heatsink.html",
+      "checked": "2026-11-02",
+      "precision": "city"
+    }
+  },
+  {
+    "id": "marking",
+    "ko": "레이저 마킹",
+    "en": "Laser marking",
+    "zh": "激光打标",
+    "geo": [
+      120.5853,
+      31.2989
+    ],
+    "supplier": "Suzhou Saijia Laser",
+    "url": "https://saijialaser.en.made-in-china.com/product/MxlpGHiDRJVU/China-Sample-Customization-20W-30W-50W-Optical-Fiber-Laser-Marking-Machine-Laser-Marker-for-Stainless-Copper-Acrylic-Leather-Paper.html",
+    "photo": "https://image.made-in-china.com/2f0j00utcodAnPMZkD/Sample-Customization-20W-30W-50W-Optical-Fiber-Laser-Marking-Machine-Laser-Marker-for-Stainless-Copper-Acrylic-Leather-Paper.jpg",
+    "asset": "/assets/sourcing-equipment/marking.jpg",
+    "location": {
+      "supplierId": "saijia",
+      "city": "suzhou",
+      "province": "Jiangsu",
+      "address": "Room 3106, Building 3, No. 888 Zhujiang South Road, Mudu Town, Wuzhong, Suzhou, Jiangsu, China",
+      "source": "https://saijialaser.en.made-in-china.com/",
+      "checked": "2026-11-02",
+      "precision": "city"
+    }
+  },
+  {
+    "id": "coating",
+    "ko": "롤 코팅",
+    "en": "Roll-to-roll coating",
+    "zh": "卷对卷涂布",
+    "geo": [
+      113.7518,
+      23.0207
+    ],
+    "supplier": "Dongguan Yanke",
+    "url": "https://yankemachinery.en.made-in-china.com/product/yEJUfSsKIQAx/China-Roll-to-Roll-Slot-Die-Double-Side-Lithium-Battery-Transfer-Coating-Machine.html",
+    "photo": "https://image.made-in-china.com/2f0j00RwmVHvkslKfr/Roll-to-Roll-Slot-Die-Double-Side-Lithium-Battery-Transfer-Coating-Machine.jpg",
+    "asset": "/assets/sourcing-equipment/coating.jpg",
+    "location": {
+      "supplierId": "yanke",
+      "city": "dongguan",
+      "province": "Guangdong",
+      "address": "Room 1302, Building 3, No. 1 Guliao 2nd Road, Tangxia Town, Dongguan, Guangdong, China",
+      "source": "https://yankemachinery.en.made-in-china.com/contact-info.html",
+      "checked": "2026-11-02",
+      "precision": "city"
+    }
+  },
+  {
+    "id": "hydraulic",
+    "ko": "유압 프레스",
+    "en": "Hydraulic press",
+    "zh": "液压机",
+    "geo": [
+      117.1658,
+      35.1142
+    ],
+    "supplier": "Zhongyou Heavy Industry",
+    "url": "https://china-hydraulicpress.en.made-in-china.com/product/TjLmkQuKvHWa/China-Four-Column-Hydraulic-Press-Machine-with-Stamping-Punch-Function.html",
+    "photo": "https://image.made-in-china.com/2f0j00WRifTsvrsYcB/Four-Column-Hydraulic-Press-Machine-with-Stamping-Punch-Function.jpg",
+    "asset": "/assets/sourcing-equipment/hydraulic.jpg",
+    "location": {
+      "supplierId": "zhongyou",
+      "city": "tengzhou",
+      "province": "Shandong",
+      "address": "No. 219 Xingye North Road, Economic Development Area, Tengzhou, Zaozhuang, Shandong, China",
+      "source": "https://china-hydraulicpress.en.made-in-china.com/contact-info.html",
+      "checked": "2026-11-02",
+      "precision": "city"
+    }
+  },
+  {
+    "id": "laser-welding",
+    "ko": "레이저 용접",
+    "en": "Laser welding",
+    "zh": "激光焊接",
+    "geo": [
+      120.5853,
+      31.2989
+    ],
+    "supplier": "Suzhou Saijia Laser",
+    "url": "https://saijialaser.en.made-in-china.com/product/tJhUxMRjIAki/China-500W-800W-1000W-2000W-3000W-Handheld-Fiber-Laser-Welding-Machine-for-Advertising-Industry.html",
+    "photo": "https://image.made-in-china.com/2f0j00tYmkUPwGYIoh/500W-800W-1000W-2000W-3000W-Handheld-Fiber-Laser-Welding-Machine-for-Advertising-Industry.jpg",
+    "asset": "/assets/sourcing-equipment/laser-welding.jpg",
+    "location": {
+      "supplierId": "saijia",
+      "city": "suzhou",
+      "province": "Jiangsu",
+      "address": "Room 3106, Building 3, No. 888 Zhujiang South Road, Mudu Town, Wuzhong, Suzhou, Jiangsu, China",
+      "source": "https://saijialaser.en.made-in-china.com/",
+      "checked": "2026-11-02",
+      "precision": "city"
+    }
+  },
+  {
+    "id": "power-press",
+    "ko": "기계식 프레스",
+    "en": "Mechanical press",
+    "zh": "机械冲床",
+    "geo": [
+      121.544,
+      29.8683
+    ],
+    "supplier": "Ningbo Goanwin",
+    "url": "https://goanwin.en.made-in-china.com/product/nEVRLBMrOZcQ/China-C-Frame-Single-Crank-Power-Press.html",
+    "photo": "https://image.made-in-china.com/2f0j00bSMqsnatrQoA/C-Frame-Single-Crank-Power-Press.jpg",
+    "asset": "/assets/sourcing-equipment/power-press.jpg",
+    "location": {
+      "supplierId": "goanwin",
+      "city": "ningbo",
+      "province": "Zhejiang",
+      "address": "No. 318 Guangming Road, Guangming Industrial Zone, Zhenhai District, Ningbo, Zhejiang, China",
+      "source": "https://goanwin.en.made-in-china.com/contact-info.html",
+      "checked": "2026-11-02",
+      "precision": "city"
+    }
+  },
+  {
+    "id": "fin-skiving",
+    "ko": "방열핀 스키빙",
+    "en": "Heat-sink fin skiving",
+    "zh": "散热片铲齿",
+    "geo": [
+      120.8646,
+      32.0162
+    ],
+    "supplier": "BOBO Machine",
+    "url": "https://bobomachine.en.made-in-china.com/product/GdYAVQvKHncS/China-Aluminum-Skive-Fins-Heat-Sink-Making-Forming-Machine-for-Copper-Skive-Fins.html",
+    "photo": "https://image.made-in-china.com/2f0j00aWdrzAVIEkqS/Aluminum-Skive-Fins-Heat-Sink-Making-Forming-Machine-for-Copper-Skive-Fins.jpg",
+    "asset": "/assets/sourcing-equipment/fin-skiving.jpg",
+    "location": {
+      "supplierId": "bobo",
+      "city": "nantong",
+      "province": "Jiangsu",
+      "address": "Rm 1808–1809, Central Park Plaza, CBD, Nantong, Jiangsu, China",
+      "source": "https://bobomachine.en.made-in-china.com/contact-info.html",
+      "checked": "2026-11-02",
+      "precision": "city"
+    }
+  },
+  {
+    "id": "fin-punching",
+    "ko": "방열핀 프레스",
+    "en": "Fin punching line",
+    "zh": "翅片冲压线",
+    "geo": [
+      120.8646,
+      32.0162
+    ],
+    "supplier": "BOBO Machine",
+    "url": "https://bobomachine.en.made-in-china.com/product/IwpTZvOJXnYl/China-Automatic-Fin-Punching-Making-Machine-Production-Line-for-Heat-Sink.html",
+    "photo": "https://image.made-in-china.com/2f0j00nWCpyOLEEezD/Automatic-Fin-Punching-Making-Machine-Production-Line-for-Heat-Sink.jpg",
+    "asset": "/assets/sourcing-equipment/fin-punching.jpg",
+    "location": {
+      "supplierId": "bobo",
+      "city": "nantong",
+      "province": "Jiangsu",
+      "address": "Rm 1808–1809, Central Park Plaza, CBD, Nantong, Jiangsu, China",
+      "source": "https://bobomachine.en.made-in-china.com/contact-info.html",
+      "checked": "2026-11-02",
+      "precision": "city"
+    }
+  },
+  {
+    "id": "laser-processing",
+    "ko": "정밀 레이저 가공",
+    "en": "Precision laser welding",
+    "zh": "精密激光加工",
+    "geo": [
+      120.5853,
+      31.2989
+    ],
+    "supplier": "Suzhou Saijia Laser",
+    "url": "https://saijialaser.en.made-in-china.com/product/yEgRLxocamhd/China-Sample-Customization-Continuous-Fiber-Laser-Welding-Machine-CNC-Laser-Welder-for-Metal-or-Non-Metal.html",
+    "photo": "https://image.made-in-china.com/2f0j00hTyqbgLWHsct/Sample-Customization-Continuous-Fiber-Laser-Welding-Machine-CNC-Laser-Welder-for-Metal-or-Non-Metal.jpg",
+    "asset": "/assets/sourcing-equipment/laser-processing.jpg",
+    "location": {
+      "supplierId": "saijia",
+      "city": "suzhou",
+      "province": "Jiangsu",
+      "address": "Room 3106, Building 3, No. 888 Zhujiang South Road, Mudu Town, Wuzhong, Suzhou, Jiangsu, China",
+      "source": "https://saijialaser.en.made-in-china.com/",
+      "checked": "2026-11-02",
+      "precision": "city"
+    }
+  },
+  {
+    "id": "pneumatic-press",
+    "ko": "공압 유압 프레스",
+    "en": "Hydro-pneumatic press",
+    "zh": "气液增压机",
+    "geo": [
+      113.7518,
+      23.0207
+    ],
+    "supplier": "Dong Guan Usun",
+    "url": "https://usun1988.en.made-in-china.com/product/uyYngawxOCcE/China-Usun-Model-Ulyd-15-Tons-Four-Column-Pneumatic-Hydraulic-Punching-Press-Machine-for-Metal-Hardware-Assembling.html",
+    "photo": "https://image.made-in-china.com/2f0j00PIjfhWHRsicg/Usun-Model-Ulyd-15-Tons-Four-Column-Pneumatic-Hydraulic-Punching-Press-Machine-for-Metal-Hardware-Assembling.jpg",
+    "asset": "/assets/sourcing-equipment/pneumatic-press.jpg",
+    "location": {
+      "supplierId": "usun",
+      "city": "dongguan",
+      "province": "Guangdong",
+      "address": "Chuangying Industrial Park, Liaobu Town, Dongguan, Guangdong, China",
+      "source": "https://usun1988.en.made-in-china.com/contact-info.html",
+      "checked": "2026-11-02",
+      "precision": "city"
+    }
+  },
+  {
+    "id": "portable-marking",
+    "ko": "휴대형 레이저 마킹",
+    "en": "Portable laser marking",
+    "zh": "便携激光打标",
+    "geo": [
+      120.5853,
+      31.2989
+    ],
+    "supplier": "Suzhou Saijia Laser",
+    "url": "https://saijialaser.en.made-in-china.com/product/UABRKtHlqnhz/China-Handheld-Laser-Marking-Machine-Portable-Metal-Marking-Machine-Logo-Name-Text-Number-Engraving-Machine.html",
+    "photo": "https://image.made-in-china.com/2f0j00bsGogWEcfykJ/Handheld-Laser-Marking-Machine-Portable-Metal-Marking-Machine-Logo-Name-Text-Number-Engraving-Machine.jpg",
+    "asset": "/assets/sourcing-equipment/portable-marking.jpg",
+    "location": {
+      "supplierId": "saijia",
+      "city": "suzhou",
+      "province": "Jiangsu",
+      "address": "Room 3106, Building 3, No. 888 Zhujiang South Road, Mudu Town, Wuzhong, Suzhou, Jiangsu, China",
+      "source": "https://saijialaser.en.made-in-china.com/",
+      "checked": "2026-11-02",
+      "precision": "city"
+    }
+  }
+]

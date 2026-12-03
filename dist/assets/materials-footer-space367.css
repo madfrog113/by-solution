@@ -1,0 +1,7 @@
+/* Short catalogs retain a generous pause before the contact footer. */
+html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 main#home #catalog.catalog-section {
+ padding-bottom:clamp(384px,29vw,520px)!important;
+}
+@media(max-width:760px) {
+ html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 main#home #catalog.catalog-section { padding-bottom:240px!important; }
+}

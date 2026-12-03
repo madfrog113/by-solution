@@ -1,0 +1,4 @@
+/* Keep animation runtimes intact while removing their circular play/pause UI. */
+html body.page-home :is(.earth-pause,.workshop-motion-toggle),
+html body.equipment-gallery-page .intro-motion-toggle,
+html body.material-library254 .material-art-toggle{display:none!important}

@@ -1,0 +1,7 @@
+/* Text remains readable by default; JavaScript owns short, one-shot entrances. */
+.motion300-line{display:block;line-height:inherit}
+.motion300-piece{display:inline-block;max-width:100%;vertical-align:top;line-height:inherit}
+.motion300-managed .motion-line{overflow:visible}
+.motion300-managed .motion-text{will-change:auto}
+html body .motion300-static-parent{animation:none!important;opacity:1!important;transform:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){.motion300-piece{filter:none!important;transform:none!important;opacity:1!important}}

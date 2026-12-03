@@ -1,0 +1,22 @@
+/* Glass highlights are painted once; small moving objects need no live backdrop readback. */
+html body .china-equipment-map .equipment-photo,html body .process-flow.glass-process .process-step{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;will-change:auto}
+html body .china-network-relief{filter:none!important}
+html body .china-equipment-map .equipment-product-crop img{filter:none!important}
+html body.editorial-site.journey-home>header.scrolled,html body.editorial-site.product-interior>header.scrolled,html body.editorial-site.network-theme.equipment-gallery-page>header{backdrop-filter:blur(12px) saturate(135%)!important;-webkit-backdrop-filter:blur(12px) saturate(135%)!important}
+.motion-block:not(.motion-block-active) *,.motion-block:not(.motion-block-active):before,.motion-block:not(.motion-block-active):after,.page-is-hidden *{animation-play-state:paused!important}
+.motion-block:not(.motion-block-active) [style*=will-change]{will-change:auto!important}
+.page-is-scrolling .china-equipment-map :is(.equipment-map-item,.equipment-photo,.equipment-connector,.china-network-sweep){animation-play-state:paused!important}
+.page-is-scrolling :is(.service-depth-art,.depth-object,.depth-orbit-runner,.reservoir-caustic){animation-play-state:paused!important}
+/* The glass globe's one-shot landing keeps its motion but avoids animated full-surface filters. */
+html body .sourcing-reservoir{filter:none!important}
+html body .equipment-photo-gallery .equipment-photo-card img{filter:none!important}
+.performance-lite :is(.service-depth-art,.depth-orbit-runner,.china-network-sweep,.reservoir-caustic){animation:none!important}
+
+html body .reservoir-fill{border-radius:43%!important}
+.motion-passive *{animation-play-state:paused!important}
+html body.editorial-site.journey-home.page-is-scrolling>header.scrolled,html body.editorial-site.product-interior.page-is-scrolling>header.scrolled,html body.editorial-site.network-theme.equipment-gallery-page.page-is-scrolling>header{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+
+/* The opening navigation shares the actual scene beneath it; glass returns on scroll. */
+html body.editorial-site.page-home.journey-home>header:not(.scrolled),html body.editorial-site.network-theme.equipment-gallery-page>header:not(.scrolled){background:transparent!important;border-bottom-color:transparent!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+/* China is a clean relief silhouette, without an interior mesh or scan stripe. */
+html body .china-equipment-map .china-network-sweep{display:none!important}

@@ -1,0 +1,57 @@
+/* One header offset for homepage anchors; the section owns its internal space. */
+html:has(> body.page-home) {
+  --home-anchor-header: 88px;
+  scroll-padding-top: var(--home-anchor-header);
+}
+
+html body.page-home.journey-home.network-theme #about.source-workflow252 {
+  --about-space316: clamp(48px, 6svh, 80px);
+  scroll-margin-top: 0;
+  padding-block: var(--about-space316) !important;
+}
+
+@media (min-width: 851px) {
+  html body.page-home.journey-home.network-theme #about.source-workflow252 {
+    box-sizing: border-box;
+    min-height: calc(100svh - var(--home-anchor-header));
+    display: grid;
+    align-items: center;
+  }
+
+  html body.page-home.journey-home.network-theme #about .source-cycle-panel252 {
+    max-width: min(600px, max(320px, calc(100svh - var(--home-anchor-header) - var(--about-space316) - var(--about-space316))));
+    justify-self: center;
+  }
+}
+
+@media (max-width: 850px) {
+  html body.page-home.journey-home.network-theme #about.source-workflow252 {
+    --about-space316: 64px;
+  }
+}
+
+@media (max-width: 700px) {
+  html:has(> body.page-home) {
+    --home-anchor-header: 74px;
+  }
+}
+
+@media (max-width: 550px) {
+  html body.page-home.journey-home.network-theme #about.source-workflow252 {
+    --about-space316: 48px;
+  }
+}
+
+/* More breathing room between the circle and the copy. */
+@media (min-width: 901px) {
+  html body.page-home.journey-home.network-theme #about .source-flow-layout252 {
+    width: min(1600px, 100%);
+    column-gap: clamp(96px, 10vw, 176px);
+  }
+}
+
+@media (max-width: 900px) {
+  html body.page-home.journey-home.network-theme #about .source-cycle-panel252 {
+    margin-bottom: clamp(48px, 8vw, 64px);
+  }
+}

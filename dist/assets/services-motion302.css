@@ -1,0 +1,34 @@
+/* Mechanical separation and assembly. Card and background remain still. */
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-stage{width:144px;height:144px;margin-bottom:20px;isolation:isolate}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .service-motion302{width:132px;height:132px;overflow:visible;color:#bcecf1;transition:color .35s ease}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .motion-guide302{opacity:.3;stroke-width:1.6}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .motion-detail302{opacity:.6;stroke-width:1.8}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .motion-part302{animation-duration:3.6s;animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.45,0,.2,1);animation-play-state:paused;transform-box:view-box;transform-origin:72px 72px}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .tooling-head302{animation-name:tooling-head302}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .tooling-fixture302{animation-name:tooling-fixture302;opacity:.78}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .tooling-base302{animation-name:tooling-base302;opacity:.46}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .control-left302{animation-name:control-left302;animation-delay:-1.2s}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .control-right302{animation-name:control-right302;animation-delay:-1.2s}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .control-signal302{stroke-width:3.2;stroke-dasharray:12 88;animation-name:control-signal302;animation-delay:-1.2s;animation-timing-function:linear}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .control-packet302{animation-name:control-packet302;animation-delay:-1.2s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .plc-left302{animation-name:plc-left302;animation-delay:-2.4s}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .plc-center302{animation-name:plc-center302;animation-delay:-2.4s}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .plc-right302{animation-name:plc-right302;animation-delay:-2.4s}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .plc-light302{animation-name:plc-light302;animation-delay:-2.4s}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301.workshop-motion:not(.workshop-is-paused) .workshop-card.is-in-view .motion-part302{animation-play-state:running}
+@keyframes tooling-head302{0%,12%,100%{transform:translateY(-12px)}45%,65%{transform:translateY(10px)}}
+@keyframes tooling-fixture302{0%,12%,100%{transform:translateY(7px)}45%,65%{transform:translateY(-1px)}}
+@keyframes tooling-base302{0%,12%,100%{transform:translateY(5px)}45%,65%{transform:translateY(-5px)}}
+@keyframes control-left302{0%,14%,100%{transform:translateX(-9px)}35%,67%{transform:translateX(0)}}
+@keyframes control-right302{0%,14%,100%{transform:translateX(9px)}35%,67%{transform:translateX(0)}}
+@keyframes control-signal302{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes control-packet302{0%,25%{transform:translateX(0);opacity:0}30%{opacity:1}67%{transform:translateX(88px);opacity:1}72%,100%{transform:translateX(88px);opacity:0}}
+@keyframes plc-left302{0%,12%,100%{transform:translate(-16px,8px)}42%,68%{transform:translate(0,0)}}
+@keyframes plc-center302{0%,12%,100%{transform:translateY(-16px)}42%,68%{transform:translateY(0)}}
+@keyframes plc-right302{0%,12%,100%{transform:translate(16px,8px)}42%,68%{transform:translate(0,0)}}
+@keyframes plc-light302{0%,36%,75%,100%{opacity:.3}45%,64%{opacity:1}}
+@media(max-width:800px){html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-stage{width:128px;height:128px;margin-bottom:22px}html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .service-motion302{width:116px;height:116px}}
+@media(prefers-reduced-motion:reduce){html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .motion-part302{animation:none!important;transform:none!important}html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .control-signal302,html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .control-packet302{opacity:0!important}}
+
+html body.page-home #sourcing .service-retrofit373 .retrofit-tool373{animation-name:retrofit-tool373;animation-duration:4s;transform-origin:53px 47px}
+@keyframes retrofit-tool373{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}

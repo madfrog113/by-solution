@@ -1,0 +1,93 @@
+/* Company introduction spacing: shared edges, clear type hierarchy, roomy transitions. */
+html body.journey-home.network-theme #about.source-workflow252{
+ padding:clamp(112px,10vw,160px) 0 clamp(104px,10vw,152px)!important;
+ scroll-margin-top:0;
+}
+html body.journey-home.network-theme .source-flow-layout252{
+ box-sizing:border-box;width:min(1520px,100%);padding-inline:var(--gutter);
+ grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(64px,8vw,128px);align-items:center;
+}
+html body.journey-home.network-theme #about .source-cycle-panel252{width:100%;max-width:600px;justify-self:start}
+html body.journey-home.network-theme #about .source-flow-copy252{padding:0;max-width:540px}
+html body.journey-home.network-theme #about .source-flow-eyebrow252{font-size:16px;line-height:1.6;margin:0 0 20px}
+html body.journey-home.network-theme #about.source-workflow252 .source-flow-heading252{
+ font-size:clamp(36px,3.8vw,56px);font-weight:700;line-height:1.36;letter-spacing:-.045em;
+}
+html body.journey-home.network-theme #about .source-flow-details252{margin-top:40px;min-height:192px}
+html body.journey-home.network-theme #about .source-flow-detail252 h3{font-size:22px;line-height:1.5;margin:0 0 14px}
+html body.journey-home.network-theme #about .source-flow-detail252 p{font-size:17px;line-height:1.9;letter-spacing:-.025em;max-width:31em}
+html body.journey-home.network-theme #about .source-flow-detail252 p+p{margin-top:10px}
+/* The services use the same content edges, without a second nested gutter. */
+html body.journey-home.network-theme #sourcing.engineering-services.service-portrait{
+ padding-top:clamp(64px,6vw,104px)!important;padding-bottom:clamp(104px,10vw,152px)!important;scroll-margin-top:0;
+}
+html body.journey-home.network-theme #sourcing.engineering-services.service-portrait .workshop-inner{
+ box-sizing:border-box;width:min(1520px,100%);max-width:1520px;padding:0 var(--gutter);margin-inline:auto;border:0;
+}
+html body.journey-home.network-theme #sourcing .workshop-heading{
+ display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:clamp(48px,6vw,96px);
+ align-items:end;max-width:none;margin:0 0 80px;padding:0;text-align:left;
+}
+html body.journey-home.network-theme #sourcing .workshop-heading h2{
+ font-size:clamp(34px,3.3vw,52px);font-weight:700;line-height:1.38;letter-spacing:-.045em;margin:0;
+}
+html body.journey-home.network-theme #sourcing .workshop-heading>p{
+ max-width:440px;margin:0;padding:0;font-size:16px;line-height:1.9;text-align:left;
+}
+html body.journey-home.network-theme #sourcing .workshop-motion-toggle{top:auto;right:0;bottom:-52px}
+html body.journey-home.network-theme #sourcing .workshop-grid{gap:32px;padding-bottom:56px}
+html body.journey-home.network-theme #sourcing .workshop-note{padding-top:32px}
+@media(min-width:1600px){
+ html body.journey-home.network-theme #about .source-flow-copy252{max-width:560px}
+ html body.journey-home.network-theme #about .source-flow-detail252 p{font-size:18px}
+}
+@media(max-width:1050px) and (min-width:901px){
+ html body.journey-home.network-theme .source-flow-layout252{gap:56px}
+ html body.journey-home.network-theme #about.source-workflow252 .source-flow-heading252{font-size:36px}
+ html body.journey-home.network-theme #about .source-flow-details252{margin-top:30px;min-height:214px}
+ html body.journey-home.network-theme #about .source-flow-detail252 p{font-size:16px}
+ html body.journey-home.network-theme #sourcing .workshop-heading{column-gap:40px}
+ html body.journey-home.network-theme #sourcing .workshop-heading h2{font-size:34px}
+ html body.journey-home.network-theme #sourcing .workshop-heading>p{font-size:15px}
+ html body.journey-home.network-theme #sourcing .workshop-grid{gap:24px}
+}
+@media(max-width:900px){
+ html body.journey-home.network-theme #about.source-workflow252{padding:96px 0 88px!important;scroll-margin-top:0}
+ html body.journey-home.network-theme .source-flow-layout252{grid-template-columns:minmax(0,1fr);gap:0}
+ html body.journey-home.network-theme #about .source-flow-copy252{display:contents}
+ html body.journey-home.network-theme #about .source-cycle-panel252{grid-row:3;width:min(560px,100%);justify-self:center;margin-bottom:36px}
+ html body.journey-home.network-theme #about.source-workflow252 .source-flow-heading252{grid-row:2;font-size:clamp(32px,5vw,44px);margin-bottom:40px}
+ html body.journey-home.network-theme #about .source-flow-eyebrow252{grid-row:1}
+ html body.journey-home.network-theme #about .source-flow-details252{grid-row:4;margin-top:0;min-height:180px}
+ html body.journey-home.network-theme #sourcing.engineering-services.service-portrait{padding:72px 0 96px!important}
+ html body.journey-home.network-theme #sourcing .workshop-heading{grid-template-columns:1fr;gap:24px;margin-bottom:64px}
+ html body.journey-home.network-theme #sourcing .workshop-heading h2{font-size:clamp(32px,4.8vw,42px)}
+ html body.journey-home.network-theme #sourcing .workshop-heading>p{max-width:540px;font-size:16px}
+ html body.journey-home.network-theme #sourcing .workshop-grid{gap:28px}
+}
+@media(max-width:550px){
+ html body.journey-home.network-theme #about.source-workflow252{padding:80px 0!important;scroll-margin-top:0}
+ html body.journey-home.network-theme .source-flow-layout252{padding-inline:24px;gap:0}
+ html body.journey-home.network-theme #about .source-flow-eyebrow252{grid-row:1;font-size:13px;margin-bottom:16px}
+ html body.journey-home.network-theme #about.source-workflow252 .source-flow-heading252{font-size:clamp(30px,8vw,36px);line-height:1.4;margin-bottom:36px}
+ html body.journey-home.network-theme #about .source-flow-details252{margin-top:0;min-height:208px}
+ html body.journey-home.network-theme #about .source-flow-detail252 h3{font-size:20px;margin-bottom:12px}
+ html body.journey-home.network-theme #about .source-flow-detail252 p{font-size:15px;line-height:1.85}
+ html body.journey-home.network-theme #about .source-flow-detail252 p+p{margin-top:8px}
+ html body.journey-home.network-theme #sourcing.engineering-services.service-portrait{padding:64px 0 80px!important;scroll-margin-top:0}
+ html body.journey-home.network-theme #sourcing.engineering-services.service-portrait .workshop-inner{padding-inline:24px}
+ html body.journey-home.network-theme #sourcing .workshop-heading{gap:20px;margin-bottom:60px}
+ html body.journey-home.network-theme #sourcing .workshop-heading h2{font-size:30px;line-height:1.4}
+ html body.journey-home.network-theme #sourcing .workshop-heading>p{font-size:15px;line-height:1.85}
+ html body.journey-home.network-theme #sourcing .workshop-motion-toggle{position:static;inset:auto;margin:0;justify-self:end}
+ html body.journey-home.network-theme #sourcing .workshop-grid{gap:28px;padding-bottom:40px}
+ html body.journey-home.network-theme #sourcing .workshop-card{max-width:420px}
+ html body.journey-home.network-theme #sourcing .workshop-note{padding-top:28px;font-size:12px;line-height:1.8}
+}
+@media(max-width:370px){
+ html body.journey-home.network-theme .source-flow-layout252{padding-inline:20px}
+ html body.journey-home.network-theme #about.source-workflow252 .source-flow-heading252{font-size:28px}
+ html body.journey-home.network-theme #sourcing.engineering-services.service-portrait .workshop-inner{padding-inline:20px}
+ html body.journey-home.network-theme #sourcing .workshop-heading h2{font-size:28px}
+}
+

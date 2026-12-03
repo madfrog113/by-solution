@@ -1,0 +1,33 @@
+{
+  "library": "Tabler Icons",
+  "homepage": "https://tabler.io/icons",
+  "license": "MIT",
+  "downloaded": "2026-11-25",
+  "icons": [
+    {
+      "name": "building-factory-2",
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/building-factory-2.svg",
+      "sha256": "1c9b9f66c22a1ec492857516cd368f1f454b2aa935df2da4167edd546d1767f2"
+    },
+    {
+      "name": "adjustments-horizontal",
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/adjustments-horizontal.svg",
+      "sha256": "51c876babc598cf69ad1146f0fb621919a975758df0cc7abf45052006358a353"
+    },
+    {
+      "name": "assembly",
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/assembly.svg",
+      "sha256": "3e5270760005d474c816f337e01f12578b6b4895b15f936204b27b9b3d226542"
+    },
+    {
+      "name": "automation",
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/automation.svg",
+      "sha256": "44764f23f08e2f12ad139928cfc31ad485ae44d2f5cc1c11f3bcb984364cdcea"
+    },
+    {
+      "name": "components",
+      "url": "https://raw.githubusercontent.com/tabler/tabler-icons/main/icons/outline/components.svg",
+      "sha256": "35858daa567a24d0cc4ae1b98fa38a4c93724a39d839c513a5981957c4e9fae7"
+    }
+  ]
+}

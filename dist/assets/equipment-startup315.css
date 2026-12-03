@@ -1,0 +1,10 @@
+/* Only the map/badges wait for their first posed frame. No JS means no gate. */
+html.equipment315-boot body.page-equipment .hero307-equipment .hero296-depth{opacity:0!important;visibility:hidden!important}
+html.equipment315-ready body.page-equipment .hero307-equipment .hero296-depth{opacity:1!important;visibility:visible!important;transition:opacity .3s ease-out}
+html.equipment315-assembling body.page-equipment .hero307-equipment .hero296-depth{opacity:0!important;visibility:hidden!important}
+.hero307-equipment .equipment315-intro-canvas{position:absolute;inset:0;z-index:2;display:block;pointer-events:none;opacity:0;transition:opacity .3s ease-out}
+html.equipment315-ready.equipment315-assembling .hero307-equipment .equipment315-intro-canvas{opacity:1}
+@media(prefers-reduced-motion:reduce){html.equipment315-ready body.page-equipment .hero307-equipment .hero296-depth{transition:none}}
+
+html.equipment315-ready.equipment315-assembling body.equipment-white369.page-equipment .hero307-equipment .hero296-depth{opacity:var(--intro375-map,0)!important;visibility:visible!important;transition:none}
+html.equipment315-ready.equipment315-assembling body.equipment-white369.page-equipment .hero307-equipment .equipment315-intro-canvas{opacity:var(--intro375-cloud,1)!important;transition:none}

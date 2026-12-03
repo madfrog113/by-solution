@@ -1,0 +1,7 @@
+/* Preserve the original reference hero geometry and copy. Only the artwork receives tonal enhancement. */
+.reference-restored .hero,.reference-restored>header,.reference-restored>header select,.reference-restored>header button{font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif!important}
+.reference-restored>header .header-home{display:inline-block!important}
+.reference-restored .reference-earth{position:absolute;inset:0;background:inherit;filter:brightness(1.20) contrast(1.055);pointer-events:none;z-index:0}
+.reference-restored .hero:before{z-index:1}
+.reference-restored .hero>.wrap{z-index:2}
+.reference-restored .hero{overflow:clip!important}

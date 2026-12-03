@@ -1,0 +1,67 @@
+/* Cool glass accents; the existing typography controller owns the headline entrance. */
+body.page-home .hero295-home .hero295-copy h1 .hero295-country {
+  color: transparent;
+  -webkit-text-stroke-color: #acc8f6;
+}
+
+body.page-home .hero295-home .hero295-copy h1 > span:not(.hero295-country) {
+  color: #c7f1f7;
+}
+
+body.page-home .hero295-home .hero295-copy h1 > span:not(.hero295-country) > .type304-piece {
+  color: transparent;
+  background: linear-gradient(104deg, #f3f9ff 8%, #a6baff 44%, #81dce7 68%, #f3f9ff 95%);
+  background-size: 180% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: hero318-tone 10s ease-in-out infinite alternate;
+}
+
+body.page-home .hero295-home .hero295-intro .hero316-keyword {
+  color: #9fb6ff;
+}
+
+body.page-home .hero295-home .hero295-rotation p {
+  font-size: clamp(15px, 1.4vw, 19px);
+  line-height: 1.85;
+}
+
+body.page-home .hero295-home .hero318-accent {
+  color: #a9bdff;
+  font-weight: 600;
+}
+
+@keyframes hero318-tone {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+
+body.page-home:has(.hero295-pause[aria-pressed="true"]) .hero295-copy h1 .type304-piece,
+body.page-home.motion-passive .hero295-copy h1 .type304-piece {
+  animation-play-state: paused;
+}
+
+body.page-home .hero295-home .hero295-rotation p[data-active="true"] {
+  animation: hero316-service-in 900ms cubic-bezier(.16, 1, .3, 1) both;
+}
+
+@keyframes hero316-service-in {
+  from { opacity: .12; transform: translate3d(-12px, 0, 0); clip-path: inset(0 100% 0 0); }
+  to { opacity: 1; transform: none; clip-path: inset(0 0 0 0); }
+}
+
+body.page-home:has(.hero295-pause[aria-pressed="true"]) .hero295-rotation p[data-active="true"],
+body.page-home.motion-passive .hero295-rotation p[data-active="true"] {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.page-home .hero295-home .hero295-copy h1 .type304-piece {
+    animation: none !important;
+  }
+  body.page-home .hero295-home .hero295-rotation p {
+    animation: none !important;
+    clip-path: none;
+    transform: none;
+  }
+}

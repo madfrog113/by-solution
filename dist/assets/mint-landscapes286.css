@@ -1,0 +1,113 @@
+/* Charcoal and mint: three distinct, quiet technical landscapes. */
+html body.journey-home.network-theme #about.source-workflow252,
+html body.network-theme.equipment-gallery-page .equipment-sourcing-intro,
+html body.editorial-site.equipment-gallery-page .equipment-guidance-visible.equipment-adoption253.equipment-adoption262{
+ position:relative;isolation:isolate;overflow:hidden;color:#f4f8f7;background:#0d1415!important;
+}
+html body.journey-home.network-theme #about.source-workflow252::before,
+html body.network-theme.equipment-gallery-page .equipment-sourcing-intro::before,
+html body.editorial-site.equipment-gallery-page .equipment-adoption262::before{
+ content:'';position:absolute;display:block;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none;border:0;border-radius:0;transform:none;mask-image:none;opacity:1;
+ background:linear-gradient(90deg,#0d1415cc,transparent 70%),radial-gradient(ellipse at 30% 50%,#28686130,transparent 63%),linear-gradient(#68cfc308 1px,transparent 1px),linear-gradient(90deg,#68cfc308 1px,transparent 1px);background-size:auto,auto,80px 80px,80px 80px;
+}
+html body.journey-home.network-theme #about.source-workflow252::after{
+ content:'';position:absolute;display:block;pointer-events:none;inset:auto auto -460px -220px;width:1000px;height:1000px;border:1px solid #5ed0c51b;border-radius:50%;background:none;z-index:-1;opacity:1;transform:none;
+}
+html body.journey-home.network-theme #about .source-cycle-panel252{
+ border-radius:50%;border:1px solid #62cfc331;background:radial-gradient(circle,#18403d35,transparent 68%);backdrop-filter:none;box-shadow:0 0 0 28px #62cfc304,inset 0 0 70px #5ac6bb06;
+}
+html body.journey-home.network-theme #about .source-cycle-panel252::before{inset:8%;border:1px solid #61cfc312;background:none;border-radius:50%}
+html body.journey-home.network-theme #about .source-flow-step252{
+ border-radius:50%;border:1px solid #69c9c13b;background:#172829;color:#d5e9e5;backdrop-filter:none;box-shadow:inset 0 1px #d5fff70a;
+}
+html body.journey-home.network-theme #about .source-flow-step252[aria-selected=true]{
+ background:linear-gradient(145deg,#56c9bd,#278c83);border-color:#9bebe1;box-shadow:0 0 25px #4ac5b72c,inset 0 1px #eaffff50;color:white;
+}
+html body.journey-home.network-theme #about .source-flow-step252::before{border-radius:50%;background:radial-gradient(circle,#4fc9bb25,transparent 72%)}
+html body.journey-home.network-theme #about .source-flow-step252::after{border-radius:50%;border-color:#79dbce}
+html body.journey-home.network-theme #about .source-flow-copy252{padding:20px 0;border:0;border-radius:0;background:none;backdrop-filter:none;box-shadow:none}
+html body.journey-home.network-theme #about .source-flow-eyebrow252{color:#64cfc3;letter-spacing:.08em;display:flex;align-items:center;gap:14px}
+html body.journey-home.network-theme #about .source-flow-eyebrow252::before{content:'';width:34px;height:1px;background:#64cfc3}
+html body.journey-home.network-theme #about .source-flow-heading252{color:#f4f8f7}
+html body.journey-home.network-theme #about .source-flow-detail252 p{color:#a3b4b4}
+html body.journey-home.network-theme #about .source-flow-details252{padding-top:26px;border-top:1px solid #7eb6ad25}
+html body.journey-home.network-theme #about .workflow-country277{color:#64cfc3}
+html body.journey-home.network-theme #about .workflow-ring252{stroke:#64cfc3;stroke-opacity:.34}
+html body.journey-home.network-theme #about .workflow-arrow252{stroke:#9ed7cd}
+/* Equipment opening: geographic outline, perspective grid and a slow orbital signal. */
+html body.network-theme.equipment-gallery-page .equipment-sourcing-intro{background:#0c1315!important}
+html body.network-theme.equipment-gallery-page .equipment-sourcing-intro::before{
+ background:radial-gradient(ellipse at 67% 40%,#235b554f,transparent 63%),linear-gradient(#66d2c608 1px,transparent 1px),linear-gradient(90deg,#66d2c608 1px,transparent 1px);background-size:auto,80px 80px,80px 80px;
+}
+html body.network-theme.equipment-gallery-page .equipment-sourcing-intro::after{content:none}
+html body.network-theme.equipment-gallery-page .equipment-intro-visual .china-sourcing-map{opacity:.9;filter:none!important}
+html body.network-theme.equipment-gallery-page .equipment-intro-visual .china-sourcing-map>path{stroke:#5dc5b9;stroke-opacity:.6;fill:#2b746817;stroke-width:1.1}
+html body.network-theme.equipment-gallery-page .equipment-intro-visual .china-sourcing-map>path[fill="url(#china-points)"]{fill:url(#china-points);opacity:.13;stroke:none}
+html body.network-theme.equipment-gallery-page .equipment-intro-visual .china-sourcing-map rect{opacity:.18}
+html body.network-theme.equipment-gallery-page .equipment-network-rings{opacity:.7}
+html body.network-theme.equipment-gallery-page .equipment-network-rings i{border-color:#61cfc328;box-shadow:none}
+html body.network-theme.equipment-gallery-page .equipment-intro-visual .equipment-connector path{stroke:#62cfc3;stroke-opacity:.45;stroke-width:.7}
+html body.network-theme.equipment-gallery-page .equipment-intro-visual .equipment-connector circle{fill:#8ce8db;stroke:#a2e8dc;filter:drop-shadow(0 0 4px #62cfc3)}
+html body.network-theme.equipment-gallery-page .china-equipment-map[data-network240] .equipment-photo{
+ border-radius:50%;clip-path:circle(50%);border:1px solid #7ddbd18c;background:radial-gradient(circle at 35% 20%,#d8f5ee,#8db8af);backdrop-filter:none;box-shadow:0 0 0 7px #70d8c907,0 0 30px #63cfbe14;
+ animation-name:mint-product286;animation-timing-function:ease-in-out;
+}
+html body.network-theme.equipment-gallery-page .equipment-photo::before,html body.network-theme.equipment-gallery-page .equipment-photo::after{display:none}
+html body.network-theme.equipment-gallery-page .china-equipment-map[data-network240] .equipment-map-location{color:#d8eee9!important;background:#122826eb;border:1px solid #75c8bb42;border-radius:4px;box-shadow:none}
+html body.network-theme.equipment-gallery-page .equipment-category-list{border:1px solid #83c8bb2b;border-radius:0;background:#13202080;backdrop-filter:none;box-shadow:none}
+html body.network-theme.equipment-gallery-page .equipment-category{background:none;border-color:#83c8bb24}
+html body.network-theme.equipment-gallery-page .equipment-category strong{color:#edf6f3}
+html body.network-theme.equipment-gallery-page .equipment-category span{color:#70c7bd}
+html body.network-theme.equipment-gallery-page .equipment-category small{color:#99afad}
+html body.network-theme.equipment-gallery-page .equipment-category:hover{background:#62cfc30c}
+html body.network-theme.equipment-gallery-page .intro-motion-toggle{color:#a6ded4;background:#172727;border-color:#71bbae40;box-shadow:none}
+.mint-landscape286{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.mint-plane286{position:absolute;inset:35% -10% -28% 32%;background-image:linear-gradient(#64cfc319 1px,transparent 1px),linear-gradient(90deg,#64cfc319 1px,transparent 1px);background-size:48px 48px;transform:perspective(520px) rotateX(62deg) rotateZ(-13deg);mask-image:radial-gradient(ellipse,#0008,transparent 70%)}
+.mint-signal286{position:absolute;right:15%;top:30%;width:250px;height:250px;border:1px solid #69d5c520;border-radius:50%;animation:mint-orbit286 32s linear infinite;animation-play-state:paused}
+.mint-signal286::before,.mint-signal286::after{content:'';position:absolute;width:16px;height:16px;top:24px;left:25px;border:1px solid #70dbcd;transform:rotate(45deg);box-shadow:0 0 24px #5bd0bf40;background:#4baf9d12}
+.mint-signal286::after{top:auto;left:auto;bottom:24px;right:25px;width:8px;height:8px;background:#6cdbcb88}
+.motion-block-active:not(.motion-paused) .mint-signal286{animation-play-state:running}
+body.page-is-hidden .mint-signal286,body.motion-passive .mint-signal286,.equipment-sourcing-intro:has(.equipment-intro-visual.motion-paused) .mint-signal286{animation-play-state:paused!important}
+@keyframes mint-orbit286{to{transform:rotate(360deg)}}
+@keyframes mint-product286{0%,.5%{transform:translateY(8px) scale(.85)}3.6%,18.2%{transform:translateY(0) scale(1)}22.4%,100%{transform:translateY(-8px) scale(.95)}}
+/* Adoption: a diagonal drafting field, with three precise editorial columns. */
+html body.editorial-site.equipment-gallery-page .equipment-guidance-visible.equipment-adoption253.equipment-adoption262{background:#111a1b!important}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262::before{background:radial-gradient(ellipse at 92% 100%,#2b6e6338,transparent 65%),repeating-linear-gradient(135deg,transparent 0 89px,#6dbaad09 90px,transparent 91px);background-size:auto}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262::after{content:'';display:block;position:absolute;inset:auto -280px -560px auto;width:1000px;height:1000px;border:1px solid #66cdb821;border-radius:50%;background:none;opacity:1;mask-image:none;transform:none;z-index:-1}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262 .equipment-support-grid{gap:0;border-block:1px solid #8abeb22e}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262 .equipment-support-grid .adoption-card262{border:0;border-right:1px solid #8abeb22e;border-radius:0;background:transparent;backdrop-filter:none;box-shadow:none;padding-inline:30px}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262 .equipment-support-grid .adoption-card262:last-child{border-right:0}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262 .equipment-support-grid .adoption-card262:hover{background:#63cfb908}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262 .equipment-guidance-heading .adoption-eyebrow262{color:#67cdbd;letter-spacing:.08em}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262 .adoption-art262{color:#85d7c9}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262 .equipment-support-grid p,html body.editorial-site.equipment-gallery-page .equipment-adoption262 .equipment-guidance-heading>p:not(.adoption-eyebrow262){color:#a2b5b1;line-height:1.85}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262 .adoption-keywords262 span{color:#a9c6bd;background:#6ccab710}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262 .adoption-contact262{border:1px solid #5ecbbb;border-radius:0;color:#88dfd0;background:none}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262 .adoption-contact262:hover{background:#62cfc3;color:#102423}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262 .adoption-contact-dot262{background:#63cbbb}
+html body.editorial-site.equipment-gallery-page>header,html body.editorial-site.equipment-gallery-page>header.scrolled{background:#0d1717dc!important;border-bottom-color:#81b9ad24!important;box-shadow:none!important}
+html body.editorial-site.equipment-gallery-page>header :is(.logo,.nav a,.language-select,.header-home){color:#e9f4ef!important}
+html body.editorial-site.equipment-gallery-page>header .logo span{color:#64cfc3!important}
+html body.editorial-site.equipment-gallery-page>header .menu-toggle span{background:#c1e4d9!important}
+html body.editorial-site.equipment-gallery-page>header .site-menu{background:#132321f5!important;border-color:#81b9ad24!important}
+html body.editorial-site.equipment-gallery-page>header .site-menu a{color:#e9f4ef!important}
+@media(max-width:900px){
+ html body.journey-home.network-theme #about .source-flow-copy252{display:contents}
+ html body.journey-home.network-theme #about .source-cycle-panel252{border-radius:50%}
+ html body.journey-home.network-theme #about .source-flow-details252{border:0;border-top:1px solid #7eb6ad25;border-radius:0;background:none;backdrop-filter:none;padding:24px 0 0}
+ .mint-signal286{width:170px;height:170px;right:5%;top:22%}
+}
+@media(max-width:760px){
+ html body.editorial-site.equipment-gallery-page .equipment-adoption262 .equipment-support-grid{border:0;gap:0}
+ html body.editorial-site.equipment-gallery-page .equipment-adoption262 .equipment-support-grid .adoption-card262{border:0;border-top:1px solid #8abeb22e;border-radius:0;padding:28px 0;min-height:210px}
+ .mint-plane286{inset:25% -30% -25% 0}
+}
+@media(prefers-reduced-motion:reduce){.mint-signal286{animation:none!important}.mint-signal286::before,.mint-signal286::after{box-shadow:none}.equipment-sourcing-intro .equipment-photo{animation:none!important}}
+
+html body.journey-home.network-theme #about.source-workflow252 .source-cycle-panel252{background:radial-gradient(circle at 40% 40%,#20423c44,transparent 70%);border-color:#62cfc331;box-shadow:0 0 0 28px #62cfc304}
+html body.journey-home.over-network>header,html body.journey-home.over-network>header.scrolled{background:#0d1717dc!important;border-color:#81b9ad24!important;box-shadow:none!important}
+html body.journey-home.over-network>header .logo span,html body.journey-home.over-network>header.scrolled .logo span{color:#64cfc3!important}
+html body.network-theme.equipment-gallery-page .equipment-photo-gallery{background:#0e1819!important}
+html body.equipment-gallery-page .mint-signal286{right:9%;top:24%;width:330px;height:330px;border-color:#69d5c527}
+html body.equipment-gallery-page .mint-signal286::before{width:30px;height:30px;top:30px;left:30px}
+@media(max-width:760px){html body.equipment-gallery-page .mint-signal286{width:180px;height:180px;right:6%;top:16%}html body.equipment-gallery-page .mint-signal286::before{width:18px;height:18px;top:14px;left:14px}}

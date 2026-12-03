@@ -1,0 +1,391 @@
+{
+  "checked": "2026-11-02",
+  "precision": "City-level marker derived from the supplier public company address on Made-in-China; not a surveyed factory location or proof of a business relationship.",
+  "coordinateOrder": "longitude, latitude",
+  "cities": {
+    "nanjing": {
+      "geo": [
+        118.7969,
+        32.0603
+      ],
+      "province": "Jiangsu",
+      "ko": "장쑤 · 난징",
+      "en": "Nanjing, Jiangsu",
+      "zh": "江苏 · 南京"
+    },
+    "suzhou": {
+      "geo": [
+        120.5853,
+        31.2989
+      ],
+      "province": "Jiangsu",
+      "ko": "장쑤 · 쑤저우",
+      "en": "Suzhou, Jiangsu",
+      "zh": "江苏 · 苏州"
+    },
+    "changshu": {
+      "geo": [
+        120.7525,
+        31.6544
+      ],
+      "province": "Jiangsu",
+      "ko": "장쑤 · 쑤저우 창수",
+      "en": "Changshu, Suzhou",
+      "zh": "江苏 · 苏州常熟"
+    },
+    "nantong": {
+      "geo": [
+        120.8646,
+        32.0162
+      ],
+      "province": "Jiangsu",
+      "ko": "장쑤 · 난퉁",
+      "en": "Nantong, Jiangsu",
+      "zh": "江苏 · 南通"
+    },
+    "ningbo": {
+      "geo": [
+        121.544,
+        29.8683
+      ],
+      "province": "Zhejiang",
+      "ko": "저장 · 닝보",
+      "en": "Ningbo, Zhejiang",
+      "zh": "浙江 · 宁波"
+    },
+    "dongguan": {
+      "geo": [
+        113.7518,
+        23.0207
+      ],
+      "province": "Guangdong",
+      "ko": "광둥 · 둥관",
+      "en": "Dongguan, Guangdong",
+      "zh": "广东 · 东莞"
+    },
+    "tengzhou": {
+      "geo": [
+        117.1658,
+        35.1142
+      ],
+      "province": "Shandong",
+      "ko": "산둥 · 텅저우",
+      "en": "Tengzhou, Shandong",
+      "zh": "山东 · 滕州"
+    },
+    "jinan": {
+      "geo": [
+        116.9972,
+        36.6683
+      ],
+      "province": "Shandong",
+      "ko": "산둥 · 지난",
+      "en": "Jinan, Shandong",
+      "zh": "山东 · 济南"
+    },
+    "changsha": {
+      "geo": [
+        112.9388,
+        28.2282
+      ],
+      "province": "Hunan",
+      "ko": "후난 · 창사",
+      "en": "Changsha, Hunan",
+      "zh": "湖南 · 长沙"
+    }
+  },
+  "suppliers": {
+    "sinomec": {
+      "name": "Anhui Sinomec Machine Tool",
+      "city": "nanjing",
+      "address": "Lishui Economic & Technological Development Zone, Nanjing, Jiangsu, China",
+      "source": "https://sinomecmach.en.made-in-china.com/contact-info.html"
+    },
+    "saijia": {
+      "name": "Suzhou Saijia Laser",
+      "city": "suzhou",
+      "address": "Room 3106, Building 3, No. 888 Zhujiang South Road, Mudu Town, Wuzhong, Suzhou, Jiangsu, China",
+      "source": "https://saijialaser.en.made-in-china.com/"
+    },
+    "baoyue": {
+      "name": "Dongguan Baoyue",
+      "city": "dongguan",
+      "address": "No. 249 Qiaodong Road, Beiwu Street, Qiaotou Town, Dongguan, Guangdong, China",
+      "source": "https://www.made-in-china.com/showroom/bythermal/product-detailUrbpcPWTOmhN/China-CNC-Skiving-Fin-Machine-for-Aluminum-Copper-Skived-Heatsink.html"
+    },
+    "yanke": {
+      "name": "Dongguan Yanke",
+      "city": "dongguan",
+      "address": "Room 1302, Building 3, No. 1 Guliao 2nd Road, Tangxia Town, Dongguan, Guangdong, China",
+      "source": "https://yankemachinery.en.made-in-china.com/contact-info.html"
+    },
+    "zhongyou": {
+      "name": "Zhongyou Heavy Industry",
+      "city": "tengzhou",
+      "address": "No. 219 Xingye North Road, Economic Development Area, Tengzhou, Zaozhuang, Shandong, China",
+      "source": "https://china-hydraulicpress.en.made-in-china.com/contact-info.html"
+    },
+    "goanwin": {
+      "name": "Ningbo Goanwin",
+      "city": "ningbo",
+      "address": "No. 318 Guangming Road, Guangming Industrial Zone, Zhenhai District, Ningbo, Zhejiang, China",
+      "source": "https://goanwin.en.made-in-china.com/contact-info.html"
+    },
+    "bobo": {
+      "name": "BOBO Machine",
+      "city": "nantong",
+      "address": "Rm 1808–1809, Central Park Plaza, CBD, Nantong, Jiangsu, China",
+      "source": "https://bobomachine.en.made-in-china.com/contact-info.html"
+    },
+    "usun": {
+      "name": "Dong Guan Usun",
+      "city": "dongguan",
+      "address": "Chuangying Industrial Park, Liaobu Town, Dongguan, Guangdong, China",
+      "source": "https://usun1988.en.made-in-china.com/contact-info.html"
+    },
+    "hycules": {
+      "name": "Suzhou Hycules Machinery",
+      "city": "changshu",
+      "address": "Room 1607, Building 1, Tongji Science and Technology Plaza, No. 2 Hushan Road, Changshu High-Tech Industrial Development Zone, Suzhou, Jiangsu, China",
+      "source": "https://hycules.en.made-in-china.com/contact-info.html"
+    },
+    "nadun": {
+      "name": "Nadun Machinery",
+      "city": "tengzhou",
+      "address": "No. 219 Xingye North Road, Economic Development Area, Tengzhou, Zaozhuang, Shandong, China",
+      "source": "https://ndmachine.en.made-in-china.com/contact-info.html"
+    },
+    "remax": {
+      "name": "Jinan Remax Machinery",
+      "city": "jinan",
+      "address": "Room 720, Building A, Rose Lane Greenland, Jingliu Road, Huaiyin District, Jinan, Shandong, China",
+      "source": "https://remaxcnc.en.made-in-china.com/contact-info.html"
+    },
+    "acme": {
+      "name": "ACME",
+      "city": "changsha",
+      "address": "ACME Xingsha Industrial Park, East Liangtang Road, Changsha, Hunan, China",
+      "source": "https://acmefurnace.en.made-in-china.com/contact-info.html"
+    }
+  },
+  "homeItems": [
+    {
+      "id": "laser-cutting",
+      "supplierId": "sinomec",
+      "city": "nanjing",
+      "callout": [
+        356,
+        245
+      ]
+    },
+    {
+      "id": "skiving",
+      "supplierId": "baoyue",
+      "city": "dongguan",
+      "callout": [
+        330,
+        322
+      ]
+    },
+    {
+      "id": "marking",
+      "supplierId": "saijia",
+      "city": "suzhou",
+      "callout": [
+        460,
+        205
+      ]
+    },
+    {
+      "id": "coating",
+      "supplierId": "yanke",
+      "city": "dongguan",
+      "callout": [
+        309,
+        270
+      ]
+    },
+    {
+      "id": "hydraulic",
+      "supplierId": "zhongyou",
+      "city": "tengzhou",
+      "callout": [
+        377,
+        137
+      ]
+    },
+    {
+      "id": "laser-welding",
+      "supplierId": "saijia",
+      "city": "suzhou",
+      "callout": [
+        450,
+        270
+      ]
+    },
+    {
+      "id": "power-press",
+      "supplierId": "goanwin",
+      "city": "ningbo",
+      "callout": [
+        488,
+        220
+      ]
+    },
+    {
+      "id": "fin-skiving",
+      "supplierId": "bobo",
+      "city": "nantong",
+      "callout": [
+        430,
+        161
+      ]
+    },
+    {
+      "id": "fin-punching",
+      "supplierId": "bobo",
+      "city": "nantong",
+      "callout": [
+        385,
+        249
+      ]
+    },
+    {
+      "id": "laser-processing",
+      "supplierId": "saijia",
+      "city": "suzhou",
+      "callout": [
+        467,
+        261
+      ]
+    },
+    {
+      "id": "pneumatic-press",
+      "supplierId": "usun",
+      "city": "dongguan",
+      "callout": [
+        319,
+        322
+      ]
+    },
+    {
+      "id": "portable-marking",
+      "supplierId": "saijia",
+      "city": "suzhou",
+      "callout": [
+        470,
+        200
+      ]
+    }
+  ],
+  "equipmentItems": [
+    {
+      "id": "laser-processing",
+      "supplierId": "remax",
+      "city": "jinan",
+      "callout": [
+        396,
+        112
+      ]
+    },
+    {
+      "id": "fin-skiving",
+      "supplierId": "baoyue",
+      "city": "dongguan",
+      "callout": [
+        329,
+        323
+      ]
+    },
+    {
+      "id": "laser-processing",
+      "supplierId": "remax",
+      "city": "jinan",
+      "callout": [
+        345,
+        146
+      ]
+    },
+    {
+      "id": "roll-coating",
+      "supplierId": "yanke",
+      "city": "dongguan",
+      "callout": [
+        393,
+        329
+      ]
+    },
+    {
+      "id": "hydraulic-press",
+      "supplierId": "nadun",
+      "city": "tengzhou",
+      "callout": [
+        425,
+        143
+      ]
+    },
+    {
+      "id": "laser-processing",
+      "supplierId": "remax",
+      "city": "jinan",
+      "callout": [
+        438,
+        208
+      ]
+    },
+    {
+      "id": "punching",
+      "supplierId": "hycules",
+      "city": "changshu",
+      "callout": [
+        469,
+        267
+      ]
+    },
+    {
+      "id": "fin-skiving",
+      "supplierId": "baoyue",
+      "city": "dongguan",
+      "callout": [
+        319,
+        261
+      ]
+    },
+    {
+      "id": "punching",
+      "supplierId": "hycules",
+      "city": "changshu",
+      "callout": [
+        466,
+        179
+      ]
+    },
+    {
+      "id": "laser-processing",
+      "supplierId": "remax",
+      "city": "jinan",
+      "callout": [
+        351,
+        129
+      ]
+    },
+    {
+      "id": "hydraulic-press",
+      "supplierId": "nadun",
+      "city": "tengzhou",
+      "callout": [
+        340,
+        216
+      ]
+    },
+    {
+      "id": "laser-processing",
+      "supplierId": "remax",
+      "city": "jinan",
+      "callout": [
+        438,
+        155
+      ]
+    }
+  ]
+}

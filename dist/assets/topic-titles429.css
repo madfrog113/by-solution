@@ -1,0 +1,63 @@
+/* One title scale and bright blue topic marks across the three page families. */
+@layer byTypography427 {
+ html body main :is(#hero295-title,#source-heading252,#material-category-title),
+ html body.page-home main [data-hero295="home"] :is(h1#hero295-title,h1#hero295-title .hero320-primary) {
+  font-size:clamp(36px,3.5vw,56px)!important;
+  font-weight:700!important;
+  color:#f5fbff!important;
+  line-height:1.28!important;
+  text-decoration:none!important;
+ }
+ html body main :is(#hero295-title,#source-heading252,#material-category-title) *,
+ html body.page-home main [data-hero295="home"] .hero404-accent {
+  text-decoration:none!important;
+  border-bottom:0!important;
+  box-shadow:none!important;
+ }
+ html body.page-home main [data-hero295="home"] .hero404-accent,
+ html body main #source-heading252 .type324-muted-phrase,
+ html body main #hero295-title .equipment335-muted,
+ html body main #hero295-title .equipment335-muted *,
+ html body main #material-category-title .topic429-accent {color:#5dd6ff!important}
+ @media(max-width:600px) {
+  html body main :is(#hero295-title,#source-heading252,#material-category-title),
+  html body.page-home main [data-hero295="home"] :is(h1#hero295-title,h1#hero295-title .hero320-primary) {font-size:clamp(28px,7.8vw,36px)!important}
+  html body.page-home main [data-hero295="home"] .hero404-line {white-space:normal!important}
+ }
+}
+html body main .topic429-row {display:flex;align-items:flex-start!important;gap:20px!important;min-width:0}
+html body main .topic429-row>:is(h1,h2) {min-width:0;margin:0!important;flex:1}
+html body main .topic429-icon {display:block;flex:0 0 clamp(54px,4.6vw,68px);width:clamp(54px,4.6vw,68px)!important;height:clamp(54px,4.6vw,68px)!important;margin-top:0;color:#48d2ff!important;opacity:1!important;background:none!important;filter:none!important;pointer-events:none;animation:topic429-float 4.8s ease-in-out infinite;animation-play-state:paused}
+html body main .topic429-icon svg {display:block;width:100%;height:100%;overflow:visible}
+html body main .topic429-icon svg :is(path,line,polyline,rect,circle) {stroke:#48d2ff!important}
+html body main .topic429-icon .topic429-part {transform-box:fill-box;transform-origin:center;animation:topic429-part 3.6s ease-in-out infinite;animation-play-state:paused}
+html body main .topic429-equipment .topic429-part {animation-name:topic429-press}
+html body main .topic429-material .topic429-icon {animation-name:topic429-cube}
+html body main .topic429-active:not(.topic429-paused) .topic429-icon,
+html body main .topic429-active:not(.topic429-paused) .topic429-part {animation-play-state:running}
+html body.page-home.journey-home.network-theme #about .source-flow-eyebrow252 {display:none!important}
+html body.page-home.journey-home.network-theme #about #source-heading252 {margin:0!important}
+html body.page-home.journey-home.network-theme #about .source-flow-details252 {border:0!important;padding:0!important;margin-top:32px!important;min-height:190px;box-sizing:border-box}
+html body.page-home.journey-home.network-theme #about .source-flow-details252::before,
+html body.page-home.journey-home.network-theme #about .source-flow-details252::after {content:none!important;display:none!important}
+html body.page-home.journey-home.network-theme #about .source-flow-detail252 h3 {color:#f5fbff!important;margin-bottom:16px!important;font-size:22px}
+html body.page-home.journey-home.network-theme #about .source-flow-detail252 p {color:#d7e8f0!important}
+@media(min-width:961px) {
+ html body.page-home.journey-home.network-theme #about .source-flow-layout252 {grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)!important;column-gap:clamp(88px,9vw,148px)!important}
+}
+@media(max-width:600px) {
+ html body main .topic429-row {gap:12px!important}
+ html body main .topic429-icon {flex-basis:clamp(42px,11vw,48px);width:clamp(42px,11vw,48px)!important;height:clamp(42px,11vw,48px)!important;margin-top:0}
+ html body.page-home.journey-home.network-theme #about .source-flow-details252 {margin-top:26px!important;padding-left:0!important}
+}
+@keyframes topic429-float {0%,100%{translate:0 0}50%{translate:0 -3px}}
+@keyframes topic429-part {0%,100%{opacity:.6;translate:0 1px}50%{opacity:1;translate:0 -1px}}
+@keyframes topic429-press {0%,15%,100%{translate:0 0}50%,65%{translate:0 4px}}
+@keyframes topic429-cube {0%,100%{translate:0 0;rotate:-3deg}50%{translate:0 -3px;rotate:3deg}}
+@media(prefers-reduced-motion:reduce) {html body main .topic429-icon,html body main .topic429-part {animation:none!important}}
+/* Blue emphasis on the white equipment sections follows the dark-page accents. */
+@layer byTypography427 {
+ html body.page-equipment main#home :is(#equipment-gallery-title,#equipment-guidance-title253) {color:#163648!important}
+ html body.page-equipment main#home .equipment433-accent,
+ html body.page-equipment main#home .equipment433-accent * {color:#167ac6!important;text-decoration:none!important}
+}

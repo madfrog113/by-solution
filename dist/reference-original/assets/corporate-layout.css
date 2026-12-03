@@ -1,0 +1,123 @@
+/* Shared composition for the entire corporate site. */
+:root{--site-width:1720px;--site-edge:6.5%;--site-navy:#060b14;--site-copy:#adbacb;--site-heading:clamp(28px,2.45vw,40px)}
+body{font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif!important;-webkit-font-smoothing:antialiased;background-color:var(--site-navy)!important;background-image:url('/reference-original/assets/corporate-flow.svg'),radial-gradient(ellipse 65% 20% at 100% 25%,#173d624d,transparent 85%),radial-gradient(ellipse 75% 22% at 0% 57%,#13384d4d,transparent 85%),radial-gradient(ellipse 65% 18% at 100% 89%,#183b5d55,transparent 85%)!important;background-size:100% calc(100% - 500px),100% 100%,100% 100%,100% 100%!important;background-position:center bottom,0 0,0 0,0 0!important;background-repeat:no-repeat!important}
+header>.wrap,.hero>.wrap,#about>.wrap,#equipment>.wrap,#products .neo-product-heading,#products .wrap.all-products,#materials>.wrap,#contact>.wrap{width:min(var(--site-width),100%)!important;max-width:none!important;padding-left:var(--site-edge)!important;padding-right:var(--site-edge)!important;margin-left:auto!important;margin-right:auto!important}
+header>.wrap{gap:32px!important}header .nav{gap:clamp(24px,2.7vw,48px)!important;font-size:14px!important;font-weight:500!important}header .logo{font-size:25px!important;letter-spacing:-1px!important}
+.hero>.wrap{transform:none!important}.hero:after{height:34%!important;background:linear-gradient(180deg,#060b1400,#060b1440 38%,#060b14)!important;pointer-events:none}
+#about,#equipment,#products,#materials{background:transparent!important;min-height:0!important;scroll-margin-top:0!important;overflow:visible!important}
+#about{padding:72px 0 130px!important}#equipment,#products,#materials{padding:100px 0 130px!important}
+#about .about-top{margin-bottom:96px!important}#about .about-top .section-title,#equipment .showcase-head>p,#products .neo-product-heading>p,#materials .showcase-head>p{font-size:var(--site-heading)!important;font-weight:600!important;line-height:1.5!important;letter-spacing:-.045em!important;color:#eff4fb!important;text-wrap:pretty;max-width:none!important;text-align:left!important;margin:0!important}
+#about .about-body{padding:0 3%!important;grid-template-columns:minmax(0,43%) minmax(0,43%)!important;gap:10%!important;align-items:center!important}
+#about .about-detail h3{font-size:clamp(27px,2.25vw,36px)!important;line-height:1.5!important;font-weight:600!important;letter-spacing:-.04em!important;margin-bottom:26px!important}#about .about-detail p{font-size:15px!important;line-height:1.95!important;color:var(--site-copy)!important}
+#equipment .showcase-head,#products .neo-product-heading,#materials .showcase-head{position:relative!important;display:block!important;margin-bottom:108px!important;padding-top:0!important;padding-bottom:0!important;transform:none!important}
+#equipment .showcase-head:before,#products .neo-product-heading:before,#materials .showcase-head:before{color:#80a8ce!important;top:-30px!important;font-size:10px!important;letter-spacing:2px!important;line-height:1.2!important}
+#products .neo-product-heading:before{left:var(--site-edge)!important;right:auto!important}
+#equipment .machine-grid,#products .wrap.all-products,#materials .material-grid{display:grid!important;align-items:start!important;gap:clamp(28px,3.4vw,60px)!important;transform:none!important}
+#equipment .machine-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}#products .wrap.all-products,#materials .material-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;justify-content:space-between!important}
+#equipment .machine-card,#products .all-product,#products .all-product:nth-child(2),#materials .material-grid article{background:linear-gradient(145deg,#1d2a3bc9,#101a28d9)!important;border:1px solid #a8c8ed17!important;border-radius:12px!important;box-shadow:inset 0 1px 0 #ffffff04,0 22px 55px #00000016!important;backdrop-filter:blur(12px);transition:transform .3s,border-color .3s,box-shadow .3s}
+#equipment .machine-card>.equipment-image-frame+div,#products .all-product .all-product-copy,#materials .material-grid .material-copy{padding:32px 26px 22px!important;min-height:132px!important}
+#equipment .machine-card h3,#products .all-product .all-product-copy .product-title,#materials .material-grid .material-copy h3{font-size:clamp(18px,1.35vw,23px)!important;font-weight:600!important;line-height:1.45!important;letter-spacing:-.025em!important;margin:0 0 12px!important;min-height:0!important}
+#equipment .machine-card p,#products .all-product .all-product-copy p,#materials .material-grid .material-copy p{font-size:13px!important;line-height:1.85!important;color:var(--site-copy)!important}
+#equipment .machine-card>.equipment-image-frame,#products .all-product .all-product-picture,#materials .material-grid .material-image{width:calc(100% - 48px)!important;margin:0 24px 28px!important;height:clamp(200px,16vw,280px)!important;max-height:none!important;min-height:0!important;aspect-ratio:auto!important;background-color:transparent!important;background-size:contain!important;border-radius:0!important;background-blend-mode:normal!important}
+#products .all-product .all-product-picture,#materials .material-grid .material-image{height:clamp(240px,19vw,320px)!important}
+#equipment .machine-card:before,#products .all-product:before,#materials .material-grid article:before{top:12px!important;right:18px!important;bottom:auto!important;color:#8ca6bd70!important;font-size:9px!important}
+#contact{background:transparent!important;padding:90px 0 36px!important}#contact:before{top:0!important;opacity:.5!important}#contact .footer-columns{gap:clamp(60px,10vw,180px)!important}#contact .footer-copyright{color:#6d8199!important}
+@media(min-width:1051px){#equipment .machine-card:nth-child(1),#products .all-product:nth-child(1),#materials .material-grid article:nth-child(1){margin-top:34px!important}#equipment .machine-card:nth-child(2),#products .all-product:nth-child(2),#materials .material-grid article:nth-child(2){margin-top:0!important}#equipment .machine-card:nth-child(3),#products .all-product:nth-child(3),#materials .material-grid article:nth-child(3){margin-top:64px!important}#equipment .machine-card:nth-child(4){margin-top:20px!important}}
+@media(hover:hover){#equipment .machine-card:hover,#products .all-product:hover,#materials .material-grid article:hover{transform:translateY(-6px)!important;border-color:#8cb3da55!important;box-shadow:0 24px 65px #00000030!important}}
+@media(max-width:1050px){:root{--site-edge:6%;--site-heading:clamp(27px,3vw,34px)}#about{padding:60px 0 90px!important}#equipment,#products,#materials{padding:80px 0 95px!important}#about .about-body{padding:0!important;grid-template-columns:minmax(0,45%) minmax(0,45%)!important;gap:10%!important}#equipment .machine-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}#equipment .machine-card,#products .all-product,#materials .material-grid article{margin-top:0!important}#equipment .showcase-head,#products .neo-product-heading,#materials .showcase-head{margin-bottom:80px!important}#equipment .machine-card>.equipment-image-frame{height:250px!important}#equipment .machine-card>.equipment-image-frame+div,#products .all-product .all-product-copy,#materials .material-grid .material-copy{padding:28px 20px 20px!important;min-height:132px!important}}
+@media(max-width:700px){:root{--site-heading:27px}#about,#equipment,#products,#materials{padding:64px 0 72px!important}#about .about-top{margin-bottom:54px!important}#about .about-top .section-title{white-space:normal!important}#about .about-body{grid-template-columns:1fr!important;gap:48px!important}#about .about-detail h3{font-size:27px!important}#about .about-detail p{font-size:14px!important}#equipment .showcase-head,#products .neo-product-heading,#materials .showcase-head{margin-bottom:60px!important}#equipment .machine-grid,#products .wrap.all-products,#materials .material-grid{grid-template-columns:1fr!important;gap:28px!important}#equipment .machine-card,#products .all-product,#materials .material-grid article{max-width:none!important;width:100%!important}#equipment .machine-card>.equipment-image-frame+div,#products .all-product .all-product-copy,#materials .material-grid .material-copy{min-height:112px!important;padding:28px 26px 20px!important}#equipment .machine-card h3,#products .all-product .all-product-copy .product-title,#materials .material-grid .material-copy h3{font-size:21px!important}#equipment .machine-card>.equipment-image-frame,#products .all-product .all-product-picture,#materials .material-grid .material-image{height:250px!important}header .logo{font-size:21px!important}#contact{padding-top:60px!important}.hero:after{height:28%!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}#equipment .machine-card,#products .all-product,#materials .material-grid article{transition:none!important}}
+
+/* Keep menu destinations higher below the fixed header. */
+#equipment,#products,#materials{padding-top:40px!important}
+@media(max-width:1050px){#equipment,#products,#materials{padding-top:44px!important}}
+@media(max-width:700px){#equipment,#products,#materials{padding-top:40px!important}}
+
+/* Center the company introduction and lighten the six selected exhibits. */
+#equipment .machine-card:before,#products .all-product:before,#materials .material-grid article:before{display:none!important;content:none!important}
+#equipment .showcase-head:before{content:'EQUIPMENT SOURCING'!important}
+#products .neo-product-heading:before{content:'THERMAL SOLUTIONS'!important}
+#materials .showcase-head:before{content:'MATERIALS & COMPONENTS'!important}
+#about .about-body{grid-template-columns:minmax(0,440px) minmax(0,500px)!important;justify-content:center!important;gap:clamp(64px,7vw,120px)!important;padding:0!important;margin-left:auto!important;margin-right:auto!important}
+#about .sourcing-orbit{justify-self:center!important}
+#products .all-product,#products .all-product:nth-child(2),#materials .material-grid article{width:92%!important;justify-self:center!important}
+#products .all-product .all-product-picture,#materials .material-grid .material-image{height:clamp(216px,17.1vw,288px)!important}
+#products .all-product .all-product-copy,#materials .material-grid .material-copy{min-height:120px!important;padding-top:28px!important}
+@media(max-width:1050px){#about .about-body{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7%!important}}
+@media(max-width:700px){#about .about-body{grid-template-columns:1fr!important;gap:48px!important}#products .all-product,#products .all-product:nth-child(2),#materials .material-grid article{width:94%!important}#products .all-product .all-product-picture,#materials .material-grid .material-image{height:225px!important}}
+
+/* Bring the introduction together while keeping the centered composition. */
+#about .about-top{margin-bottom:72px!important}
+#materials .material-grid .material-copy{min-height:196px!important}
+#materials .material-grid .material-copy p{line-height:1.85!important}
+#materials .material-grid .material-copy .material-spec{margin-top:16px!important;padding-top:14px;border-top:1px solid #a8c8ed1a;color:#7f9ab5!important;font-size:11px!important;line-height:1.7!important}
+@media(max-width:1050px){#materials .material-grid{grid-template-columns:1fr!important;gap:28px!important}#materials .material-grid .material-copy{min-height:0!important}#materials .material-grid article{width:94%!important}}
+@media(max-width:700px){#about .about-top{margin-bottom:48px!important}}
+
+/* Actual reference product photographs replace the material illustrations. */
+#materials .material-grid .material-copy{min-height:120px!important}
+#materials .material-grid .material-image{height:clamp(210px,18vw,290px)!important;object-fit:cover;object-position:center;border-radius:7px!important;display:block}
+#materials .material-photo-credit{order:2;margin:-12px 24px 20px;color:#7f94aa;font-size:10px;line-height:1.5;align-self:flex-start}
+#materials .material-photo-credit:hover{color:#c1d9ef}
+@media(max-width:700px){#materials .material-grid .material-image{height:240px!important}}
+
+/* Give the company diagram and copy separate breathing room. */
+#about .about-body{column-gap:clamp(96px,11vw,200px)!important}
+#about .about-detail{max-width:500px!important;width:100%!important}
+@media(max-width:1050px){#about .about-body{column-gap:10%!important}}
+@media(max-width:700px){#about .about-body{gap:64px!important}}
+
+/* Reference proportions: prominent diagram, open middle, compact copy. */
+#about .about-body{width:min(1280px,100%)!important;grid-template-columns:minmax(0,46%) minmax(0,36%)!important;column-gap:18%!important;justify-content:space-between!important;align-items:center!important}
+#about .sourcing-orbit{width:min(520px,100%)!important;justify-self:start!important}
+#about .about-detail{max-width:460px!important;justify-self:end!important}
+#about .about-detail p br{display:none}
+@media(max-width:1050px){#about .about-body{grid-template-columns:minmax(0,46%) minmax(0,40%)!important;column-gap:14%!important}#about .about-detail h3{font-size:clamp(24px,2.8vw,30px)!important}}
+@media(max-width:700px){#about .about-body{width:100%!important;grid-template-columns:1fr!important;gap:56px!important}#about .sourcing-orbit{width:min(380px,100%)!important;justify-self:center!important}#about .about-detail{max-width:460px!important;justify-self:center!important}#about .about-detail h3{font-size:27px!important}}
+
+/* Restore the earlier diagram scale while preserving the reference layout. */
+#about .sourcing-orbit{width:min(440px,100%)!important}
+@media(max-width:700px){#about .sourcing-orbit{width:min(360px,100%)!important}}
+
+/* Supplied product cutouts share the equipment exhibition surface. */
+#materials .material-grid article{background:linear-gradient(145deg,#1d2a3bc9,#101a28d9)!important;border:1px solid #a8c8ed17!important;box-shadow:inset 0 1px 0 #ffffff04,0 22px 55px #00000016!important}
+#materials .material-grid .material-image{object-fit:contain!important;object-position:center!important;background:transparent!important;border:0!important;border-radius:0!important;height:clamp(216px,17.1vw,288px)!important;width:calc(100% - 48px)!important;margin:0 24px 28px!important}
+#materials .material-grid .material-copy{min-height:132px!important;padding:32px 26px 22px!important}
+@media(max-width:700px){#materials .material-grid .material-image{height:250px!important}#materials .material-grid .material-copy{min-height:112px!important;padding:28px 26px 20px!important}}
+
+/* Let the shared background breathe between chapters without moving anchors. */
+.hero{margin-bottom:72px!important;-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 70%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 70%,transparent 100%)}
+#about{padding-bottom:240px!important}
+#equipment,#products,#materials{padding-bottom:240px!important}
+@media(max-width:1050px){.hero{margin-bottom:56px!important}#about,#equipment,#products,#materials{padding-bottom:180px!important}}
+@media(max-width:700px){.hero{margin-bottom:36px!important}#about,#equipment,#products,#materials{padding-bottom:132px!important}}
+
+/* Wider scroll rhythm, independent of menu destination offsets. */
+.hero{margin-bottom:144px!important}
+#about,#equipment,#products,#materials{padding-bottom:400px!important}
+@media(max-width:1050px){.hero{margin-bottom:100px!important}#about,#equipment,#products,#materials{padding-bottom:280px!important}}
+@media(max-width:700px){.hero{margin-bottom:72px!important}#about,#equipment,#products,#materials{padding-bottom:200px!important}}
+
+/* Emphasize only the home-to-about transition; keep later chapters closer. */
+.hero{margin-bottom:200px!important}
+#about,#equipment,#products,#materials{padding-bottom:240px!important}
+@media(max-width:1050px){.hero{margin-bottom:144px!important}#about,#equipment,#products,#materials{padding-bottom:180px!important}}
+@media(max-width:700px){.hero{margin-bottom:100px!important}#about,#equipment,#products,#materials{padding-bottom:132px!important}}
+
+/* Additional breathing room only between the hero and company introduction. */
+#home>.hero{margin-bottom:150px!important}
+@media(max-width:1050px){#home>.hero{margin-bottom:110px!important}}
+@media(max-width:700px){#home>.hero{margin-bottom:76px!important}}
+
+/* A small increase only between the four content chapters. */
+#about,#equipment,#products{padding-bottom:264px!important}
+@media(max-width:1050px){#about,#equipment,#products{padding-bottom:198px!important}}
+@media(max-width:700px){#about,#equipment,#products{padding-bottom:144px!important}}
+
+/* The bonding photo has wide transparent sides: size it by height. */
+#equipment .machine-card:nth-child(3)>.equipment-image-frame{background-size:auto 94%!important;background-position:center!important}
+
+/* Anchor the thermal kicker to the actual title, not percentage container offsets. */
+#products .neo-product-heading:before{display:none!important;content:none!important}
+#products .neo-product-heading>p{position:relative!important}
+#products .neo-product-heading>p:before{content:'THERMAL SOLUTIONS';display:block;position:absolute;top:-30px;left:0;margin:0;padding:0;color:#80a8ce;font-size:10px;font-weight:600;letter-spacing:2px;line-height:1.2;white-space:nowrap}

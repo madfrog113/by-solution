@@ -1,0 +1,29 @@
+/* Photo-led equipment discovery, with the site's existing navy and pale-blue palette. */
+body.equipment-gallery-page main{padding-top:88px}
+.equipment-photo-gallery{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 80% 0%,#2c527b45,transparent 62%),linear-gradient(135deg,#0c2238,#15334f);color:#f1f7fd;padding:48px 0 36px;border-radius:0 0 40px 40px}
+.equipment-photo-gallery:before{content:'';position:absolute;inset:-480px -300px auto auto;width:900px;height:900px;border:1px solid #a1cbea0c;border-radius:50%;pointer-events:none;z-index:-1}
+.equipment-gallery-heading{text-align:center;padding:0 24px;margin:0 auto 40px;max-width:1000px}
+.fresh-site .equipment-gallery-heading h1{font-size:clamp(38px,4vw,54px);font-weight:650;letter-spacing:-.055em;line-height:1.25;margin:0 0 18px;color:#f4f9ff}
+.equipment-gallery-heading p{margin:0;font-size:17px;line-height:1.8;color:#b4cce0;word-break:keep-all}
+.equipment-gallery-viewport{overflow-x:auto;overflow-y:hidden;padding:8px max(24px,6.5vw) 16px;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y;cursor:grab}
+.equipment-gallery-viewport::-webkit-scrollbar{display:none}.equipment-gallery-viewport.is-dragging{cursor:grabbing;user-select:none}
+.equipment-gallery-track{display:flex;align-items:start;gap:27px;width:max-content}
+.equipment-photo-card{flex:0 0 clamp(275px,27vw,390px);width:clamp(275px,27vw,390px);min-width:0;scroll-margin-top:130px}
+.equipment-photo-card a{display:block;text-decoration:none;color:inherit;border-radius:23px;outline-offset:5px;-webkit-user-drag:none}
+.equipment-photo-surface{display:block;aspect-ratio:1;border:1px solid #d4e3ef55;background:linear-gradient(145deg,#f9fbfc,#eaf0f5);border-radius:23px;overflow:hidden;position:relative;transition:box-shadow .4s,border-color .4s}
+.equipment-photo-surface img{width:100%;height:100%;object-fit:contain;display:block;padding:14px;mix-blend-mode:multiply;transition:transform .65s cubic-bezier(.2,.65,.3,1);pointer-events:none;-webkit-user-drag:none}
+.equipment-photo-surface.factory-photo img{object-fit:cover;padding:0;mix-blend-mode:normal}
+.fresh-site .equipment-photo-card h2{font-size:20px;line-height:1.5;font-weight:550;letter-spacing:-.025em;color:#e3eff9;text-align:center;margin:22px 12px 0;max-width:calc(100% - 24px)}
+.equipment-gallery-bottom{text-align:center;padding:20px 24px 0}
+.equipment-gallery-controls{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 0 20px}.equipment-gallery-controls[hidden]{display:none}
+.equipment-gallery-controls button{display:grid;place-items:center;width:40px;height:40px;border:1px solid #a9cde346;border-radius:50%;background:#ffffff06;color:#cee6fa;cursor:pointer;transition:background .25s,border-color .25s}
+.equipment-gallery-controls svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.gallery-prev svg{transform:rotate(180deg)}
+.equipment-gallery-controls button[hidden]{display:none}.equipment-gallery-controls button:hover{background:#ffffff16;border-color:#a9cde38c}
+.equipment-gallery-controls button:focus-visible,.equipment-photo-card a:focus-visible,.equipment-gallery-viewport:focus-visible{outline:2px solid #99d4ff;outline-offset:5px}
+.equipment-photo-note{color:#94b2ca;font-size:12px;line-height:1.8;margin:0}
+.gallery-source-shell{padding-bottom:65px}.gallery-sources{border-top:1px solid #d7e3ed;color:#456b89}.gallery-sources summary{display:flex;justify-content:space-between;gap:20px;padding:22px 0;cursor:pointer;list-style:none;font-size:15px}.gallery-sources summary::-webkit-details-marker{display:none}.gallery-sources summary>span{font-size:22px;font-weight:300}.gallery-sources[open] summary>span{transform:rotate(45deg)}.gallery-sources ul{padding:0 0 20px;list-style:none;display:grid;gap:13px}.gallery-sources a{display:flex;justify-content:space-between;gap:24px;color:#4c7390;font-size:13px;line-height:1.8;text-decoration:underline;text-underline-offset:4px}
+.gallery-ready .equipment-gallery-heading{animation:equipment-gallery-enter .8s ease both}
+@keyframes equipment-gallery-enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(hover:hover){.equipment-photo-card a:hover .equipment-photo-surface{box-shadow:0 18px 40px #0002;border-color:#abd9ff}.equipment-photo-card a:hover img{transform:scale(1.035)}}
+@media(max-width:700px){body.equipment-gallery-page main{padding-top:74px}.equipment-photo-gallery{padding:44px 0 30px;border-radius:0 0 30px 30px}.fresh-site .equipment-gallery-heading h1{font-size:36px;margin-bottom:18px}.equipment-gallery-heading{margin-bottom:34px}.equipment-gallery-heading p{font-size:14px;line-height:1.8;max-width:300px;margin:auto}.equipment-gallery-viewport{padding-inline:24px;padding-bottom:12px}.equipment-gallery-track{gap:18px}.equipment-photo-card{flex-basis:76vw;width:76vw;max-width:340px}.equipment-photo-surface{border-radius:20px}.fresh-site .equipment-photo-card h2{font-size:18px;margin-top:18px}.equipment-gallery-bottom{padding-top:16px}.equipment-gallery-controls{gap:13px;margin-bottom:16px}.equipment-gallery-controls button{width:37px;height:37px}.equipment-photo-note{font-size:11px;max-width:280px;margin:auto}.gallery-source-shell{padding-bottom:40px}.gallery-sources a{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.equipment-photo-gallery *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

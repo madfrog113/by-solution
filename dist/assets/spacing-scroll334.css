@@ -1,0 +1,78 @@
+/* Spacious sections, tighter related copy, and an uninterrupted ambient surface. */
+:root { --site331-section:clamp(176px,11vw,224px); }
+html body.page-home.journey-home.network-theme .hero295-home.hero298-home .hero295-glass {
+  mask-image:linear-gradient(180deg,#000 0%,#000 68%,transparent 100%);
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 68%,transparent 100%);
+}
+html body.page-home.journey-home.network-theme .hero295-home.hero298-home::after {
+  mask-image:linear-gradient(180deg,#000 0%,#000 62%,transparent 100%);
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 62%,transparent 100%);
+}
+html body.page-home.journey-home.network-theme #about .source-flow-heading252 { margin-block:32px 56px; }
+html body.page-home.journey-home.network-theme #about .source-flow-details252 { padding-top:44px; }
+html body.page-home.journey-home.network-theme #about .source-flow-detail252 h3 { margin-bottom:24px; }
+html body.page-home.journey-home.network-theme #about .source-flow-detail252 p+p { margin-top:24px; }
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-heading { margin-bottom:112px; }
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-card { padding-block:56px 48px; }
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-description { margin-top:28px; }
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .service-review301 { margin-top:40px; }
+html body.page-equipment.equipment-gallery-page main#home .equipment-gallery-heading { margin-bottom:72px; }
+html body.page-equipment.equipment-gallery-page main#home .equipment-category { padding-block:48px!important; }
+html body.page-equipment.equipment-gallery-page main#home .equipment-category small { margin-top:24px; }
+html body.page-equipment.equipment-gallery-page main#home .equipment-support-grid { gap:32px; }
+html body.page-equipment.equipment-gallery-page main#home .adoption-card253 { padding-block:40px; }
+html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 #catalog.catalog-section { padding-top:104px!important; }
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog.catalog-section .catalog-grid { row-gap:48px!important; }
+html body.materials301.materials303.editorial-site.page-materials .materials-guide-heading315 > .lead { margin-top:24px; }
+html body.materials301.materials303.editorial-site.page-materials .materials-guide-tabs315 { margin-block:48px; }
+html body.materials301.materials303.editorial-site.page-materials .materials-guide-features315 li { margin-bottom:24px;padding-bottom:24px; }
+html body.product-interior.page-detail .product-overview { row-gap:56px;margin-bottom:144px; }
+html body.product-interior.page-detail .detail-section { padding-block:128px;row-gap:40px; }
+html body.product-interior.page-detail .detail-section:last-child { padding-block:96px; }
+html body.product-interior.page-detail .detail-section h3 { margin-top:40px;margin-bottom:24px; }
+html body.product-interior.page-detail .detail-section p+p { margin-top:24px; }
+html body footer#contact.footer.footer315[data-footer315][data-footer315-motion] {
+  padding:96px 0 56px!important;
+  border-top-color:transparent!important;
+  background:linear-gradient(180deg,#06152538,#061525cb)!important;
+}
+/* Wider screens earn larger gaps between the figure, copy and service cards. */
+@media(min-width:1600px) {
+  :root { --site331-width:1440px;--site331-columns:88px; }
+  html body.page-home.journey-home.network-theme #about .source-flow-layout252 { column-gap:clamp(192px,12vw,256px); }
+  html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-grid { column-gap:56px; }
+  html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 #catalog.catalog-section { column-gap:clamp(64px,4vw,96px)!important; }
+  html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog.catalog-section .catalog-grid { grid-template-columns:repeat(3,minmax(0,1fr))!important;column-gap:40px!important; }
+  html body.product-interior.page-detail .detail-section { column-gap:96px; }
+  html body footer#contact.footer.footer315[data-footer315][data-footer315-motion] .footer-columns { column-gap:64px; }
+}
+/* Reference-sized service portraits on desktop; original narrow layout is retained. */
+@media(min-width:1200px) {
+  html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-grid { width:min(100%,1024px);max-width:1024px;margin-inline:auto;column-gap:56px; }
+  html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-card { min-height:456px;height:auto;padding:40px 24px 32px; }
+  html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-stage { width:88px;height:88px;margin-bottom:20px; }
+  html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .service-motion302 { width:88px;height:88px; }
+  html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-copy h3 { min-height:36px;font-size:23px; }
+  html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-description { min-height:76px;margin-top:20px; }
+  html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .service-review301 { margin-top:20px; }
+}
+@media(max-width:900px) {
+  :root { --site331-section:136px; }
+  html body.page-home.journey-home.network-theme #about .source-flow-layout252 { row-gap:88px; }
+  html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-grid { row-gap:48px; }
+  html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 #catalog.catalog-section { padding-top:80px!important; }
+}
+@media(max-width:700px) {
+  :root { --site331-section:112px; }
+  html body.page-home.journey-home.network-theme #about .source-flow-layout252 { row-gap:72px; }
+  html body.page-home.journey-home.network-theme #about .source-flow-heading252 { margin-block:28px 40px; }
+  html body.page-home.journey-home.network-theme #about .source-flow-details252 { padding-top:32px; }
+  html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-heading { margin-bottom:80px; }
+  html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-card { padding-block:48px 40px; }
+  html body.page-equipment.equipment-gallery-page main#home .equipment-category { padding-block:36px!important; }
+  html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 #catalog.catalog-section { padding-top:72px!important; }
+  html body.product-interior.page-detail .product-overview { margin-bottom:104px; }
+  html body.product-interior.page-detail .detail-section { padding-block:88px;row-gap:32px; }
+  html body.product-interior.page-detail .detail-section:last-child { padding-block:72px; }
+  html body footer#contact.footer.footer315[data-footer315][data-footer315-motion] { padding:72px 0 40px!important; }
+}

@@ -1,0 +1,28 @@
+/* Larger, raised category drawings; text and catalog content remain unchanged. */
+html body.page-materials.material-library254 .material-category-hero .interior-hero-layout{
+ grid-template-columns:minmax(0,1fr) 420px!important;gap:28px!important;min-height:256px!important;
+}
+html body.page-materials.material-library254 .material-category-hero .material-hero-art{
+ width:420px;height:300px;margin:-22px 0;justify-self:end;transform:translateY(-20px);
+}
+html body.page-materials.material-library254 .material-category-hero .material-art-toggle{right:16px;bottom:8px}
+@media(min-width:1600px){
+ html body.page-materials.material-library254 .material-category-hero .interior-hero-layout{grid-template-columns:minmax(0,1fr) 480px!important;gap:36px!important;min-height:292px!important}
+ html body.page-materials.material-library254 .material-category-hero .material-hero-art{width:480px;height:340px;margin:-24px 0;transform:translateY(-24px)}
+}
+@media(max-width:1100px){
+ html body.page-materials.material-library254 .material-category-hero .interior-hero-layout{grid-template-columns:minmax(220px,1fr) minmax(0,340px)!important;gap:24px!important;min-height:222px!important}
+ html body.page-materials.material-library254 .material-category-hero .material-hero-art{width:100%;max-width:340px;height:250px;margin:-14px 0;transform:translateY(-18px)}
+}
+@media(max-width:800px){
+ html body.page-materials.material-library254 .material-category-hero .interior-hero-layout{grid-template-columns:minmax(0,1fr) 340px!important;gap:24px!important;min-height:222px!important}
+}
+@media(max-width:720px){
+ html body.page-materials.material-library254 .material-category-hero .interior-hero-layout{display:block!important;min-height:0!important}
+ html body.page-materials.material-library254 .material-category-hero .material-hero-art{width:min(340px,100%);max-width:none;height:250px;margin:0 auto;transform:none;justify-self:center}
+ html body.page-materials.material-library254 .material-category-hero .material-art-toggle{right:8px;bottom:4px}
+}
+@media(max-width:370px){
+ html body.page-materials.material-library254 .material-category-hero .material-hero-art{height:220px}
+}
+

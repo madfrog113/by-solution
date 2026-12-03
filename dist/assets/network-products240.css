@@ -1,0 +1,43 @@
+/* Product-only, safely contained photographs in the existing glass map bubbles. */
+.china-equipment-map[data-network240] .equipment-map-item{width:94px;animation-duration:var(--map-cycle);animation-delay:var(--map-delay);animation-timing-function:linear}
+.china-equipment-map[data-network240] .equipment-photo{width:82px;height:82px;flex-shrink:0;overflow:hidden;clip-path:circle(50%);border:1px solid #b9d9ee;isolation:isolate;background:radial-gradient(ellipse at 25% 13%,#ffffffed,#f3fbff9e 42%,transparent 70%),radial-gradient(ellipse at 80% 88%,#83c2e4cf,transparent 62%),linear-gradient(145deg,#eefaffd9,#d3edf776 60%,#b2dff2d9);box-shadow:inset 2px 3px 5px #fff,inset -5px -8px 12px #7ebcda52,0 10px 24px #426d9220;animation-duration:var(--map-cycle);animation-delay:var(--map-delay)}
+.china-equipment-map[data-network240] .equipment-photo:before{left:15%;top:3%;width:55%;height:12%;opacity:.6;z-index:1}
+.china-equipment-map[data-network240] .equipment-photo:after{inset:auto 24% 5%;height:8%;opacity:.5;z-index:1}
+.china-equipment-map[data-network240] .equipment-product-crop{position:absolute;inset:15%;display:grid;place-items:center;z-index:2;overflow:visible;mix-blend-mode:multiply}
+.china-equipment-map[data-network240] .equipment-product-crop img{display:block!important;position:static;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain;border-radius:0!important;mix-blend-mode:normal;filter:contrast(1.04);}
+.china-equipment-map[data-network240] .equipment-photo[data-alpha=true] .equipment-product-crop{mix-blend-mode:normal}
+.china-equipment-map[data-network240] .equipment-photo[data-alpha=true] img{filter:drop-shadow(0 2px 2px #38516b23)}
+.product-photo-window{display:block;position:relative;overflow:hidden;flex:none}
+.china-equipment-map[data-network240] .equipment-product-crop .product-photo-window img,.network-product-dialog .product-photo-window img{position:absolute!important;inset:auto!important;width:var(--product-width)!important;height:var(--product-height)!important;left:var(--product-left)!important;top:var(--product-top)!important;max-width:none!important;max-height:none!important;object-fit:fill!important;object-view-box:none!important}
+.china-equipment-map[data-network240] .equipment-map-location{max-width:230px;width:max-content;white-space:normal;text-wrap:balance;line-height:1.6;text-align:center;color:#305e80!important;background:#f6fcfff5;border-color:#bcdaedb3;box-shadow:0 6px 20px #294e7315}
+.china-equipment-map[data-network240] .equipment-connector{animation-duration:var(--map-cycle);animation-delay:var(--map-delay);animation-timing-function:linear}
+.china-equipment-map[data-network240] .equipment-connector circle{stroke-width:1.5;filter:drop-shadow(0 0 4px #8bd6ff)}
+.china-equipment-map[data-network240=home] .equipment-map-item,.china-equipment-map[data-network240=home] .equipment-connector{animation-name:network-item-home240}
+.china-equipment-map[data-network240=home] .equipment-photo{animation-name:network-photo-home240}
+.china-equipment-map[data-network240=equipment] .equipment-map-item,.china-equipment-map[data-network240=equipment] .equipment-connector{animation-name:network-item-equipment240}
+.china-equipment-map[data-network240=equipment] .equipment-photo{animation-name:network-photo-equipment240}
+.china-equipment-map[data-network240=equipment] .equipment-photo{width:92px;height:92px}
+.network-product-dialog{position:fixed;inset:0;width:min(930px,calc(100% - 40px));max-height:calc(100svh - 48px);padding:0;border:1px solid #e7f3ff;border-radius:28px;background:linear-gradient(135deg,#fbfdff,#eef5fc);box-shadow:0 24px 100px #03192c55;color:#254968;overflow:auto;overscroll-behavior:contain}
+.network-product-dialog::backdrop{background:#061726aa;backdrop-filter:blur(12px)}
+.network-product-dialog .network-close{position:sticky;left:calc(100% - 56px);top:16px;width:38px;height:38px;display:grid;place-items:center;border:1px solid #c8daeb;border-radius:50%;background:#ffffffdf;color:#355d7d;font-size:25px;z-index:3;cursor:pointer}
+.network-product-layout{display:grid;grid-template-columns:43% 1fr;gap:34px;padding:0 42px 42px;align-items:center}
+.network-product-art{position:relative;width:100%;aspect-ratio:1;border:1px solid #fff;border-radius:26px;background:radial-gradient(ellipse at 32% 20%,#fff,#e8f1f9 80%);box-shadow:inset 0 1px #fff,0 16px 34px #365e7c13;overflow:hidden}
+.network-product-art img{position:absolute;inset:12%;width:76%;height:76%;object-fit:contain;mix-blend-mode:multiply}
+.network-product-art img[data-alpha=true]{mix-blend-mode:normal;filter:drop-shadow(0 12px 10px #355b7626)}
+.network-dialog-photo-crop{position:absolute;inset:12%;display:grid;place-items:center;mix-blend-mode:multiply}
+.network-dialog-photo-crop:has(img[data-alpha=true]){mix-blend-mode:normal}
+.network-product-copy h2{font-size:clamp(24px,2.6vw,33px);line-height:1.35;margin:0 0 22px;font-weight:700;letter-spacing:-.03em}
+.network-product-copy p{font-size:15px;line-height:1.95;margin:0 0 22px;color:#58758e}
+.network-product-copy h3{font-size:13px;margin:24px 0 10px;color:#2c587c}
+.network-product-copy ul{padding-left:18px;font-size:13px;line-height:2;color:#58758e}
+.network-product-copy .network-city{font-size:13px;color:#7d92a5;padding-top:17px;border-top:1px solid #cfdeed}
+.network-product-copy .network-reference{display:inline-flex;align-items:center;gap:20px;border:1px solid #aac8df;border-radius:22px;padding:10px 17px;text-decoration:none;font-size:13px;color:#305c80;background:#fff8}
+.network-dialog-open{overflow:hidden}
+.network-dialog-open .china-equipment-map[data-network240] *{animation-play-state:paused!important}
+@keyframes network-item-home240{0%,.3%{opacity:0;visibility:hidden}1.6%,11.5%{opacity:1;visibility:visible}14.3%,100%{opacity:0;visibility:hidden}}
+@keyframes network-photo-home240{0%,.3%{transform:translateY(12px) scale(.40)}1.5%{transform:translateY(-3px) scale(1.06,.96)}2.6%,11.5%{transform:translateY(0) scale(1)}14.3%,100%{transform:translateY(9px) scale(.72)}}
+@keyframes network-item-equipment240{0%,.5%{opacity:0;visibility:hidden}2.2%,18.2%{opacity:1;visibility:visible}22.4%,100%{opacity:0;visibility:hidden}}
+@keyframes network-photo-equipment240{0%,.5%{transform:translateY(12px) scale(.40)}2.2%{transform:translateY(-3px) scale(1.06,.96)}3.6%,18.2%{transform:translateY(0) scale(1)}22.4%,100%{transform:translateY(9px) scale(.72)}}
+@media(max-width:850px){.china-equipment-map[data-network240] .equipment-photo{width:72px;height:72px}.china-equipment-map[data-network240=equipment] .equipment-photo{width:78px;height:78px}.network-product-layout{gap:24px;padding:0 26px 28px}.network-product-dialog{width:calc(100% - 28px)}}
+@media(max-width:550px){.china-equipment-map[data-network240] .equipment-photo{width:58px;height:58px}.china-equipment-map[data-network240=equipment] .equipment-photo{width:64px;height:64px}.china-equipment-map[data-network240] .equipment-map-item{width:66px}.china-equipment-map[data-network240] .equipment-map-location{max-width:160px;font-size:10px}.network-product-layout{grid-template-columns:minmax(0,1fr);gap:25px;padding:0 24px 30px}.network-product-art{width:min(230px,100%);justify-self:center}.network-product-copy h2{font-size:25px}.network-product-copy p{font-size:14px}.network-product-dialog{max-height:calc(100svh - 28px);border-radius:22px}}
+@media(prefers-reduced-motion:reduce){.china-equipment-map[data-network240] .equipment-map-item,.china-equipment-map[data-network240] .equipment-photo,.china-equipment-map[data-network240] .equipment-connector{animation:none!important}.china-equipment-map[data-network240] [data-static]{visibility:visible;opacity:1}}

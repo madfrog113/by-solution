@@ -1,0 +1,51 @@
+/* One crisp, rounded line family. Only meaningful internal parts move. */
+@layer byTypography427 {
+ html body main .icon431-perspective {perspective:none!important}
+ html body main .topic429-icon:has(.icon431-dimensional) {animation:none!important}
+ html body main svg.icon431-dimensional {
+  transform-box:fill-box;transform-origin:center;transform-style:flat!important;
+  filter:none!important;transform:none!important;rotate:none!important;translate:0!important;scale:1!important;
+  animation:none!important;animation-play-state:paused!important;
+ }
+ html body main svg.icon431-active:not(.icon431-paused) {animation-play-state:running!important}
+ html body main svg.icon431-dimensional :is(path,rect,circle,line,polyline,polygon) {
+  stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;
+  stroke-width:1.6px!important;filter:none!important;
+ }
+ html body main .topic429-icon svg.icon431-dimensional :is(path,rect,circle,line,polyline,polygon) {
+  stroke:#edfbff!important;stroke-width:2px!important;fill:none!important;
+ }
+ html body main :is(.workshop-stage>svg,.workflow-art252) :is(path,rect,circle,line,polyline,polygon) {stroke:currentColor!important}
+ html body main .workshop-stage>svg,html body main .workshop-stage>svg * {color:#edfbff!important}
+ html body main .topic429-icon svg[data-topic437-icon].icon431-dimensional :is(.topic437-accent,.topic437-accent *) {stroke:#5dd6ff!important}
+ html body main .topic429-icon svg[data-topic437-icon].icon431-dimensional .topic437-face {fill:rgba(93,214,255,.09)!important}
+ html body main svg[data-topic437-icon] .topic437-base {opacity:.5}
+ html body main svg[data-topic437-icon] .topic437-part {transform-box:view-box;transform-origin:50% 50%;animation-play-state:inherit!important}
+ html body main svg[data-topic437-icon] .topic437-conveyor {stroke-dasharray:10 34;animation:topic437-conveyor 3.2s linear infinite;animation-play-state:inherit!important}
+ html body main svg[data-topic437-icon] .topic437-pins {stroke-dasharray:12 24;animation:topic437-pins 2.8s linear infinite;animation-play-state:inherit!important}
+ html body main svg[data-topic437-icon] .topic437-core {animation:topic437-core 2.8s ease-in-out infinite;animation-play-state:inherit!important}
+ html body main svg[data-topic437-icon] .topic437-fit {stroke-dasharray:48 500;animation:topic437-fit 5.6s ease-in-out infinite;animation-play-state:inherit!important}
+ html body main svg[data-topic437-icon] .topic437-gear {animation:topic437-turn 36s linear infinite;animation-play-state:inherit!important}
+ html body main svg[data-topic437-icon] .topic437-sheet {animation:topic437-sheet 5.6s cubic-bezier(.4,0,.2,1) infinite;animation-play-state:inherit!important}
+ @keyframes topic437-conveyor {from{stroke-dashoffset:44}to{stroke-dashoffset:0}}
+ @keyframes topic437-pins {from{stroke-dashoffset:36}to{stroke-dashoffset:0}}
+ @keyframes topic437-core {0%,100%{opacity:.72}45%,60%{opacity:1}}
+ @keyframes topic437-fit {0%,8%{stroke-dashoffset:548;opacity:0}18%{opacity:1}72%{stroke-dashoffset:0;opacity:1}85%,100%{stroke-dashoffset:0;opacity:0}}
+ @keyframes topic437-turn {to{rotate:360deg}}
+ @keyframes topic437-sheet {0%,15%,85%,100%{translate:0 0}40%,55%{translate:0 -12px}}
+ @keyframes support435-check {0%,12%,38%,100%{translate:0 0}22%{translate:0 -2px}30%{translate:0 .5px}}
+ html body.page-equipment main#home :is(.equipment-category,.adoption-card262) {--equipment433-icon:#267e9d}
+ html body.page-equipment main#home :is(.equipment-category,.adoption-card262):is(.is-playing383,:hover,:focus-visible,:focus-within) {--equipment433-icon:#edfaff}
+ html body.page-equipment main#home :is(.process368-icon,.adoption-art262),
+ html body.page-equipment main#home :is(.process368-icon,.adoption-art262) * {color:var(--equipment433-icon)!important}
+ html body.page-equipment main#home :is(.process368-icon,.adoption-art262) {opacity:1!important}
+ html body.page-equipment main#home :is(.process368-icon,.adoption-art262) :is(path,rect,circle,line,polyline,polygon) {stroke-width:1.45px!important}
+ html body.page-equipment main#home .adoption-sheet-back262 {opacity:.55!important}
+ html body.page-equipment main#home .adoption-module-link262 {opacity:.55!important}
+ html body.page-equipment main#home .adoption-headset435 .support435-check {transform-box:fill-box;transform-origin:center;animation:support435-check 4.8s ease-in-out infinite;animation-play-state:inherit}
+ @media(prefers-reduced-motion:reduce) {
+  html body main svg[data-topic437-icon] .topic437-part,
+  html body.page-equipment main#home .adoption-headset435 .support435-check {animation:none!important;translate:0;rotate:0deg;scale:1;opacity:1}
+  html body main svg[data-topic437-icon] :is(.topic437-conveyor,.topic437-pins,.topic437-fit) {opacity:0!important}
+ }
+}

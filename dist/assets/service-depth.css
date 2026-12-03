@@ -1,0 +1,38 @@
+/* Dimensional engineering portraits. All review content remains visible. */
+.engineering-services.service-portrait .workshop-card{min-height:552px;padding:26px 24px 30px}
+.service-portrait .workshop-stage{width:100%;height:170px;margin:0 auto 17px;perspective:700px;overflow:visible}
+.service-portrait .service-depth-art{display:block;max-width:280px;width:calc(100% + 20px);height:190px;max-height:none;overflow:visible;stroke:none;padding:0;filter:none;transform:rotateX(7deg) rotateY(-8deg);transform-origin:50% 55%;animation:service-depth-turn 16s ease-in-out infinite;animation-play-state:paused}
+.service-portrait .depth-object{animation:service-depth-float 6s ease-in-out infinite;animation-play-state:paused}
+.service-portrait .depth-orbit-runner{transform-origin:0 0;animation:service-depth-orbit 13s linear infinite;animation-play-state:paused}
+.service-portrait .depth-floor{opacity:.22}
+.service-portrait .depth-aura{opacity:.6;transition:opacity .7s}
+.service-portrait .is-playing .depth-aura{opacity:1}
+.service-portrait .depth-shadow{animation:service-depth-shadow 6s ease-in-out infinite;animation-play-state:paused;transform-origin:140px 152px}
+.service-portrait .depth-ram{animation:service-depth-press 5.4s ease-in-out infinite;animation-play-state:paused}
+.service-portrait .depth-scan{animation:service-depth-scan 5.4s ease-in-out infinite;animation-play-state:paused}
+.service-portrait .depth-packet{animation:service-depth-packet 3.2s linear infinite;animation-play-state:paused}
+.service-portrait .depth-packet-plc{animation-duration:4.2s}
+.service-portrait .depth-led{animation:service-depth-led 2.7s ease-in-out infinite;animation-play-state:paused}
+.service-portrait .depth-led-1{animation-delay:-.9s}.service-portrait .depth-led-2{animation-delay:-1.8s}
+.service-portrait .depth-cursor{animation:service-depth-cursor 1.6s steps(2,end) infinite;animation-play-state:paused}
+.service-portrait.workshop-motion .workshop-card.is-in-view .service-depth-art,.service-portrait.workshop-motion .workshop-card.is-in-view .service-depth-art *{animation-play-state:running}
+.service-portrait.workshop-is-paused .service-depth-art,.service-portrait.workshop-is-paused .service-depth-art *{animation-play-state:paused!important}
+.service-portrait .workshop-review{margin-top:23px;padding-top:16px;border-top:1px solid #b9dfff38}
+.service-portrait .workshop-review h4{margin:0;color:#b8d8f1;font-size:12px;line-height:1.8;font-weight:550;letter-spacing:0}
+.service-portrait .workshop-review .review-reveal{height:auto;opacity:1;overflow:visible;will-change:auto}
+.service-portrait .workshop-review ul{padding-top:12px;gap:8px}
+.service-portrait .workshop-review li{color:#d3e6f6;font-size:12px;line-height:1.8}
+.service-portrait .is-playing .workshop-review h4{color:#e5f4ff}
+@keyframes service-depth-turn{0%,100%{transform:rotateX(7deg) rotateY(-8deg)}50%{transform:rotateX(-3deg) rotateY(8deg)}}
+@keyframes service-depth-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes service-depth-orbit{to{transform:rotate(360deg)}}
+@keyframes service-depth-shadow{0%,100%{opacity:.37;transform:scaleX(1)}50%{opacity:.22;transform:scaleX(.88)}}
+@keyframes service-depth-press{0%,16%,80%,100%{transform:translateY(0)}38%,56%{transform:translateY(11px)}}
+@keyframes service-depth-scan{0%,18%,78%,100%{opacity:.3}37%,58%{opacity:1}}
+@keyframes service-depth-packet{to{stroke-dashoffset:-130}}
+@keyframes service-depth-led{0%,100%{opacity:.4}35%,65%{opacity:1}}
+@keyframes service-depth-cursor{0%,49%{opacity:1}50%,100%{opacity:.15}}
+@media(max-width:1100px) and (min-width:851px){.engineering-services.service-portrait .workshop-card{padding-inline:20px}.service-portrait .workshop-stage{height:150px}.service-portrait .service-depth-art{height:170px}}
+@media(max-width:850px){.engineering-services.service-portrait .workshop-card{min-height:535px;padding:26px 24px 30px;gap:0}.service-portrait .workshop-stage{height:166px}.service-portrait .service-depth-art{height:186px}}
+@media(max-width:550px){.engineering-services.service-portrait .workshop-card{min-height:525px;padding:22px 22px 28px}.service-portrait .workshop-stage{height:155px;margin-bottom:17px}.service-portrait .service-depth-art{height:175px}.service-portrait .workshop-review{margin-top:21px}}
+@media(prefers-reduced-motion:reduce){.service-portrait .service-depth-art,.service-portrait .service-depth-art *{animation:none!important;transition:none!important}.service-portrait .service-depth-art{transform:none}}

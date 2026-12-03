@@ -1,0 +1,44 @@
+/* A shared factual reading section continues every category below the real products. */
+html body.materials301.materials303.materials-guide315-ready.editorial-site.page-materials.material-library254 #catalog.catalog-section{padding-bottom:72px!important}
+.materials-guide315{position:relative;z-index:1;padding:0 0 96px;color:#eef6f7}
+.materials-guide-inner315{box-sizing:border-box;width:88%;max-width:1280px;min-height:480px;margin:0 auto}
+.materials-guide-heading315{max-width:850px;margin:0;padding:0;background:none}
+.materials-guide-heading315 h2{margin:0;font-family:inherit;font-size:clamp(30px,2.8vw,40px);font-weight:650;line-height:1.35;letter-spacing:-.025em;color:#f1f7f8;text-wrap:balance;overflow-wrap:anywhere}
+.materials-guide-heading315>.lead{margin:16px 0 0;max-width:74ch;font-size:16px;line-height:1.85;color:#b8d0d9}
+.materials-guide-tabs315{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:32px 0 28px;padding:0 0 12px;border-bottom:1px solid #8fb9c52e}
+.materials-guide-tab315{box-sizing:border-box;min-width:0;min-height:48px;max-width:100%;padding:12px 16px;border:1px solid transparent;border-radius:8px;background:transparent;color:#bed4dd;font:inherit;font-size:16px;font-weight:500;line-height:1.5;text-align:left;overflow-wrap:anywhere;cursor:pointer;transition:background-color .18s ease,color .18s ease}
+.materials-guide-tab315:hover{background:#1234418f;color:#f0f7f8}
+.materials-guide-tab315[aria-selected=true]{border-color:#74bfc94f;background:#123441;color:#effafb}
+.materials-guide-tab315:focus-visible,.materials-guide-panel315:focus-visible{outline:2px solid #8cdde5;outline-offset:4px}
+.materials-guide-panel315{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:64px;min-height:300px;scroll-margin-top:112px}
+.materials-guide-summary315,.materials-guide-features315{min-width:0}
+.materials-guide-product315{margin:0 0 20px;font-size:25px;line-height:1.45;font-weight:650;letter-spacing:-.02em;color:#eaf5f7;overflow-wrap:anywhere}
+.materials-guide-description315,.materials-guide-apps315{margin:0;font-size:16px;line-height:1.9;color:#bed2db;overflow-wrap:anywhere}
+.materials-guide-summary315 h4,.materials-guide-features315 h4{margin:0 0 16px;font-size:16px;line-height:1.5;font-weight:650;color:#e8f3f5}
+.materials-guide-summary315 h4{margin-top:28px}
+.materials-guide-features315 ul{margin:0;padding:0;list-style:none}
+.materials-guide-features315 li{position:relative;margin:0 0 16px;padding:0 0 16px 16px;border-bottom:1px solid #87b4c11f;font-size:16px;line-height:1.8;color:#bed2db;overflow-wrap:anywhere}
+.materials-guide-features315 li::before{content:"";position:absolute;left:0;top:.7em;width:4px;height:4px;border-radius:50%;background:#78c5cf}
+.materials-guide-features315 li:last-child{margin-bottom:0}
+@media(max-width:1150px) and (min-width:801px){.materials-guide-panel315{gap:36px}}
+@media(max-width:800px){
+ .materials-guide315{padding-bottom:72px}
+ .materials-guide-inner315{width:calc(100% - 40px);min-height:480px}
+ .materials-guide-heading315 h2{font-size:30px}
+ .materials-guide-tabs315{margin-top:28px;margin-bottom:28px}
+ .materials-guide-tab315{flex:1 1 100%;min-height:46px;padding:10px 12px;font-size:15px}
+ .materials-guide-panel315{grid-template-columns:minmax(0,1fr);gap:32px;min-height:0}
+ .materials-guide-product315{font-size:23px;margin-bottom:16px}
+ .materials-guide-summary315 h4{margin-top:24px}
+}
+@media(prefers-reduced-motion:reduce){.materials-guide-tab315{transition:none}}
+
+/* Color ownership only: inherited legacy .fresh-site h3 must not darken this navy section. */
+body.materials301.materials303.page-materials .materials-guide315 .materials-guide-heading315 h2{color:#f1f7f8}
+body.materials301.materials303.page-materials .materials-guide315 .materials-guide-product315{color:#eaf5f7}
+body.materials301.materials303.page-materials .materials-guide315 .materials-guide-summary315 h4,
+body.materials301.materials303.page-materials .materials-guide315 .materials-guide-features315 h4{color:#e8f3f5}
+body.materials301.materials303.page-materials .materials-guide315 .materials-guide-heading315>.lead{color:#b8d0d9}
+body.materials301.materials303.page-materials .materials-guide315 .materials-guide-description315,
+body.materials301.materials303.page-materials .materials-guide315 .materials-guide-apps315,
+body.materials301.materials303.page-materials .materials-guide315 .materials-guide-features315 li{color:#bed2db}

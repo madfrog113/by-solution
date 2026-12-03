@@ -1,0 +1,6 @@
+body.page-home .hero295-home .hero295-copy { width:min(680px,65%); }
+body.page-home .hero295-home .hero295-copy h1 { font-weight:700;line-height:1.16;letter-spacing:-.03em; }
+body.page-home .hero295-home .hero295-copy h1 > span.hero320-primary { color:#f6f8fc;font-size:clamp(48px,5.4vw,76px); }
+body.page-home .hero295-home .hero295-copy h1 > span.hero320-primary > .type304-piece { color:inherit;background:none;animation:none; }
+body.page-home .hero295-home .hero295-intro { margin-top:30px;color:#c1c7d1;font-weight:400; }
+@media(max-width:800px){body.page-home .hero295-home .hero295-copy{width:100%}body.page-home .hero295-home .hero295-copy h1 > span.hero320-primary{font-size:clamp(32px,8vw,60px)}}

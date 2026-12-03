@@ -1,0 +1,53 @@
+/* Bigger, multipart icon actions on the existing four-stage workflow clock. */
+.source-workflow252{--wf270-cycle:calc(3s / var(--home-tempo266,1.15))}
+html body.page-home .source-flow-step252 .workflow-figure252{width:60px;height:60px}
+html body.page-home .source-flow-step252 .workflow-icon270{width:60px;height:60px;stroke-width:2.3;color:#edf7ff;overflow:visible;transform:none;animation:wf270-buoy var(--wf270-cycle) ease-in-out infinite}
+.workflow-icon270 .wf270-muted{opacity:.42}
+.workflow-icon270 [class]{transform-box:fill-box;transform-origin:center}
+.wf270-factory{animation:wf270-factory var(--wf270-cycle) ease-in-out infinite}
+.wf270-sourcing-scan{animation:wf270-scan var(--wf270-cycle) ease-in-out infinite}
+.wf270-finder{animation:wf270-search var(--wf270-cycle) cubic-bezier(.4,0,.2,1) infinite}
+.wf270-finder-cross{animation:wf270-cross var(--wf270-cycle) ease-in-out infinite}
+.wf270-network{animation:wf270-network var(--wf270-cycle) ease-in-out infinite}
+.wf270-blueprint{animation:wf270-blueprint var(--wf270-cycle) ease-in-out infinite}
+.wf270-gauge{animation:wf270-gauge var(--wf270-cycle) ease-in-out infinite}
+.wf270-review-scan{animation:wf270-review-scan var(--wf270-cycle) ease-in-out infinite}
+.wf270-review-stamp{animation:wf270-stamp var(--wf270-cycle) cubic-bezier(.22,.75,.28,1.1) infinite}
+.wf270-review-check{stroke-dasharray:1;animation:wf270-check var(--wf270-cycle) ease-in-out infinite}
+.wf270-shipment-box{animation:wf270-box var(--wf270-cycle) cubic-bezier(.4,0,.2,1) infinite}
+.wf270-shipment-lid{animation:wf270-lid var(--wf270-cycle) ease-in-out infinite}
+.wf270-shipment-arrow{animation:wf270-send var(--wf270-cycle) cubic-bezier(.4,0,.2,1) infinite}
+.wf270-shipment-trail{animation:wf270-trail var(--wf270-cycle) ease-in-out infinite}
+.wf270-packline{animation:wf270-pack var(--wf270-cycle) ease-in-out infinite}
+.wf270-service-orbit{animation:wf270-service-orbit calc(var(--wf270-cycle)*2) linear infinite}
+.wf270-service-tool{animation:wf270-repair var(--wf270-cycle) ease-in-out infinite}
+.wf270-service-spark{animation:wf270-spark var(--wf270-cycle) ease-in-out infinite}
+.wf270-service-done{animation:wf270-done var(--wf270-cycle) ease-in-out infinite}
+/* Keep the established offscreen/passive-tab/pause ownership behavior. */
+html body.page-home .source-workflow252 .workflow-icon270,html body.page-home .source-workflow252 .workflow-icon270 [class]{animation-play-state:paused}
+html body.page-home .source-workflow252.workflow-running252 .workflow-icon270,html body.page-home .source-workflow252.workflow-running252 .workflow-icon270 [class]{animation-play-state:running}
+html body.page-home .source-workflow252.workflow-paused252 .workflow-icon270,html body.page-home .source-workflow252.workflow-paused252 .workflow-icon270 [class]{animation-play-state:paused!important}
+@keyframes wf270-buoy{0%,100%{transform:translateY(1px) rotate(-2deg)}40%{transform:translateY(-2px) rotate(2deg)}72%{transform:translateY(0) rotate(0)}}
+@keyframes wf270-factory{0%,100%{transform:translateY(1px)}45%{transform:translateY(-3px)}}
+@keyframes wf270-scan{0%{transform:translateY(-14px);opacity:0}15%{opacity:.9}62%{transform:translateY(12px);opacity:.9}78%,100%{transform:translateY(12px);opacity:0}}
+@keyframes wf270-search{0%,100%{transform:translate(-6px,5px) rotate(-9deg)}35%{transform:translate(4px,-4px) rotate(8deg)}64%,80%{transform:translate(1px,1px) rotate(0)}}
+@keyframes wf270-cross{0%,45%,100%{opacity:.35;transform:scale(.7)}62%,80%{opacity:1;transform:scale(1.15)}}
+@keyframes wf270-network{0%,100%{opacity:.25;transform:scale(.85)}35%,70%{opacity:1;transform:scale(1.12)}}
+@keyframes wf270-blueprint{0%,100%{transform:rotate(-4deg) translateY(2px)}45%,78%{transform:rotate(1deg) translateY(-2px)}}
+@keyframes wf270-gauge{0%,100%{transform:translate(-7px,3px)}35%,52%{transform:translate(7px,-3px)}74%{transform:translate(0,0)}}
+@keyframes wf270-review-scan{0%,100%{transform:translateY(-9px);opacity:0}18%{opacity:.9}50%{transform:translateY(10px);opacity:.9}60%,88%{transform:translateY(10px);opacity:0}}
+@keyframes wf270-stamp{0%,28%,100%{transform:translate(5px,-9px) scale(.65);opacity:.2}53%{transform:translate(-1px,2px) scale(1.15);opacity:1}66%,86%{transform:translate(0,0) scale(1);opacity:1}}
+@keyframes wf270-check{0%,42%,100%{stroke-dashoffset:1;opacity:.2}65%,88%{stroke-dashoffset:0;opacity:1}}
+@keyframes wf270-box{0%,100%{transform:translate(-3px,2px) rotate(-4deg)}36%{transform:translate(0,-6px) rotate(3deg)}62%{transform:translate(3px,0) rotate(0)}85%{transform:translate(2px,1px) rotate(1deg)}}
+@keyframes wf270-lid{0%,100%{transform:translateY(-8px) rotate(-8deg)}35%,78%{transform:translateY(0) rotate(0)}}
+@keyframes wf270-send{0%{transform:translateX(-12px);opacity:.2}28%{opacity:1}72%{transform:translateX(9px);opacity:1}100%{transform:translateX(12px);opacity:.2}}
+@keyframes wf270-trail{0%,28%,100%{opacity:.05;transform:translateX(4px)}52%,78%{opacity:.85;transform:translateX(-4px)}}
+@keyframes wf270-pack{0%,22%,100%{opacity:.2}42%,78%{opacity:.9}}
+@keyframes wf270-service-orbit{to{transform:rotate(360deg)}}
+@keyframes wf270-repair{0%,100%{transform:translate(0,2px) rotate(-25deg)}28%{transform:translate(2px,-3px) rotate(25deg)}48%{transform:translate(-1px,0) rotate(-18deg)}67%,85%{transform:translate(0,-2px) rotate(5deg)}}
+@keyframes wf270-spark{0%,20%,46%,66%,100%{opacity:0;transform:scale(.5)}32%,56%{opacity:1;transform:scale(1.25)}}
+@keyframes wf270-done{0%,52%,100%{opacity:0;transform:scale(.5)}72%{opacity:1;transform:scale(1.15)}82%,92%{opacity:1;transform:scale(1)}}
+@media(max-width:850px){html body.page-home .source-flow-step252 .workflow-figure252,html body.page-home .source-flow-step252 .workflow-icon270{width:50px;height:50px}}
+@media(max-width:550px){html body.page-home .source-flow-step252 .workflow-figure252,html body.page-home .source-flow-step252 .workflow-icon270{width:40px;height:40px;stroke-width:2.6}html body.page-home .source-flow-step252{gap:3px}}
+@media(max-width:370px){html body.page-home .source-flow-step252 .workflow-figure252,html body.page-home .source-flow-step252 .workflow-icon270{width:32px;height:32px}html body.page-home .source-flow-step252{gap:2px}}
+@media(prefers-reduced-motion:reduce){html body.page-home .source-workflow252 .workflow-icon270,html body.page-home .source-workflow252 .workflow-icon270 *{animation:none!important;transition:none!important;transform:none!important}html body.page-home .wf270-review-check{stroke-dashoffset:0}html body.page-home :is(.wf270-sourcing-scan,.wf270-review-scan,.wf270-service-spark){opacity:0}html body.page-home :is(.wf270-review-stamp,.wf270-service-done){opacity:1}}

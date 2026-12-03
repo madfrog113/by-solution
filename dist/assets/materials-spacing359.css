@@ -1,0 +1,15 @@
+/* A shorter category introduction and more room before the shared footer. */
+html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 #catalog.catalog-section {
+ padding-top:32px!important;padding-bottom:clamp(168px,12vw,216px)!important;
+}
+@media(min-width:1001px) {
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 .materials-stage313,
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 .materials-stage313 .material-category-hero { min-height:440px!important; }
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 .materials-stage313 .material-category-hero { padding-bottom:64px!important; }
+}
+@media(max-width:1000px) {
+ html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 #catalog.catalog-section { padding-top:24px!important;padding-bottom:120px!important; }
+}
+@media(max-width:600px) {
+ html body.materials301.materials303.materials-stage313-ready.editorial-site.page-materials.material-library254 #catalog.catalog-section { padding-bottom:104px!important; }
+}

@@ -1,0 +1,14 @@
+/* Pale equipment photo circles; the country surface remains the main visual. */
+.hero305-equipment .geo299-contact{transition:none;z-index:4}
+.hero305-equipment .hero296-depth{mix-blend-mode:normal}
+.hero305-equipment .hero296-network.china-equipment-map .geo299-contact .equipment-map-item{width:74px;height:74px;display:grid;place-items:center;opacity:1!important;visibility:visible!important;animation:none!important;transform-origin:50% 100%;border-radius:0;filter:none}
+html body.network-theme.equipment-gallery-page .hero305-equipment .hero296-network.china-equipment-map[data-network240] .equipment-photo{width:74px;height:74px;display:block;flex:none;border-radius:50%;clip-path:circle(50%);overflow:hidden;isolation:isolate;border:1px solid #c5e7df;background:radial-gradient(circle at 32% 22%,#e9f8f4,#c5e4df 64%,#acd2cc);box-shadow:0 5px 10px #02101b35;backdrop-filter:none;opacity:1!important;animation:none!important;transform:none!important}
+.hero305-equipment .hero296-network .equipment-photo::before,.hero305-equipment .hero296-network .equipment-photo::after{display:none}
+.hero305-equipment .hero296-network .equipment-photo .equipment-product-crop{inset:18%;opacity:1;filter:none;mix-blend-mode:multiply;z-index:2}
+.hero305-equipment .hero296-network .equipment-photo[data-alpha=true] .equipment-product-crop{mix-blend-mode:normal}
+.hero305-equipment .hero296-network .equipment-photo .equipment-product-crop img{filter:none!important;opacity:1!important;mix-blend-mode:normal}
+.hero305-equipment .hero296-network .equipment-map-location{display:none!important}
+.hero305-equipment .geo299-equipment-name{position:absolute;top:12px;left:0;transform:translateX(-50%);width:max-content;max-width:144px;text-align:center;white-space:normal;text-wrap:balance;font-family:inherit;font-size:12px;font-weight:500;line-height:1.5;color:#d8ecef;text-shadow:0 2px 5px #061525;pointer-events:none}
+@media(max-width:850px){.hero305-equipment .hero296-network.china-equipment-map .geo299-contact .equipment-map-item,html body.network-theme.equipment-gallery-page .hero305-equipment .hero296-network.china-equipment-map[data-network240] .equipment-photo{width:64px;height:64px}.hero305-equipment .geo299-equipment-name{max-width:130px}}
+@media(max-width:800px){.hero305-equipment .hero295-intro br,.hero305-equipment .hero295-description br{display:initial}}
+@media(max-width:550px){.hero305-equipment .hero296-network.china-equipment-map .geo299-contact .equipment-map-item,html body.network-theme.equipment-gallery-page .hero305-equipment .hero296-network.china-equipment-map[data-network240] .equipment-photo{width:54px;height:54px}.hero305-equipment .geo299-equipment-name{font-size:10.5px;max-width:108px;top:9px}}

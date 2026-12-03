@@ -1,0 +1,58 @@
+/* Shared navy light and glass surfaces. Each section retains its own geometry. */
+html:has(>body.page-home) { color-scheme:dark; }
+html body.page-home.journey-home.network-theme {
+  position:relative;
+  isolation:isolate;
+  background:radial-gradient(ellipse at 78% 20%,#102b3d 0%,#091d2e 42%,#040f1c 100%) fixed!important;
+}
+html body.page-home.journey-home.network-theme > main#home { position:relative;z-index:1;background:transparent!important; }
+html body.page-home.journey-home.network-theme > footer { position:relative;z-index:1; }
+html body.page-home.journey-home.network-theme .hero295-home.hero298-home { background:transparent!important; }
+html body.page-home.journey-home.network-theme .hero295-home.hero298-home::after {
+  background:linear-gradient(0deg,#06152535,transparent 38%),linear-gradient(90deg,#06152526,transparent 65%);
+}
+html body.page-home.journey-home.network-theme #about.source-workflow252 { color:#f3f5f9;background:linear-gradient(180deg,transparent,#06152526 65%,transparent)!important; }
+html body.page-home.journey-home.network-theme #about.source-workflow252::before,
+html body.page-home.journey-home.network-theme #about.source-workflow252::after { content:none!important; }
+html body.page-home.journey-home.network-theme #about.source-workflow252 .source-cycle-panel252 {
+ color:#26556a;border-color:#a8c6d5;
+ background:radial-gradient(ellipse at 30% 18%,#d2e1e9 0%,#b9d1dd 46%,#9abccb 100%)!important;
+ box-shadow:inset 0 2px 0 #ffffffa6,inset 0 -24px 48px #688fa430,0 24px 72px #020f1d40;
+}
+html body.page-home.journey-home.network-theme #about.source-workflow252 .source-cycle-panel252::after { border-color:#7eafc63b; }
+html body.page-home.journey-home.network-theme #about.source-workflow252 .workflow-ring252 { stroke:#5c98ad80; }
+html body.page-home.journey-home.network-theme #about.source-workflow252 .workflow-arrow252 { stroke:#4c879c; }
+html body.page-home.journey-home.network-theme #about.source-workflow252 .source-flow-step252 {
+  background:linear-gradient(145deg,#eff7fa,#dfedf3)!important;
+  border-color:#8eb7c7a6!important;color:#285b71!important;box-shadow:inset 0 1px #ffffffa6!important;
+}
+html body.page-home.journey-home.network-theme #about.source-workflow252 .source-flow-step252[aria-selected=true] {
+  background:linear-gradient(145deg,#1aa4b3,#167c97)!important;
+  border-color:#a0e7ee9c!important;color:#f5fdff!important;
+  box-shadow:inset 0 1px #ffffff36,0 0 34px #58d4e021!important;
+}
+html body.page-home.journey-home.network-theme #about.source-workflow252 .source-flow-step252 .workflow-icon270,
+html body.page-home.journey-home.network-theme #about.source-workflow252 .source-flow-step252 .workflow-label252 { color:inherit!important; }
+html body.page-home.journey-home.network-theme #about.source-workflow252 .source-flow-step252::after { border-color:#6fc9d6; }
+html body.page-home.journey-home.network-theme #about.source-workflow252 .workflow-country277 { color:#1f8395!important; }
+html body.page-home.journey-home.network-theme #about.source-workflow252 .workflow-name277 { color:#153b51!important; }
+html body.page-home.journey-home.network-theme #about.source-workflow252 .source-flow-heading252 { color:#f3f5f9!important; }
+html body.page-home.journey-home.network-theme #about .type324-muted-phrase { color:#a7bdcb; }
+html body.page-home.journey-home.network-theme #about .source-flow-eyebrow252 { color:#9bb3ff; }
+html body.page-home.journey-home.network-theme #about .source-flow-details252 { border-color:#91b9ca30!important; }
+html body.page-home.journey-home.network-theme #about .source-flow-detail252 h3 { color:#f3f5f9!important; }
+html body.page-home.journey-home.network-theme #about .source-flow-detail252 p { color:#bdcbd5!important; }
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 {
+  --service-card:#1a3949;--service-accent:#00a6bd;background:linear-gradient(180deg,transparent,#0615252b)!important;
+}
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-card { border:1px solid #afd7e526!important;box-shadow:inset 0 1px #ffffff0f,0 0 28px 2px #2591a30f!important;transition:background .55s ease,border-color .55s ease,box-shadow .7s ease; }
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-card.is-playing { background:linear-gradient(145deg,#00b0c7,#0094ad)!important;border-color:#83e9ee70!important;box-shadow:inset 0 1px #c7ffff66,0 0 64px 16px #00b0c743,0 20px 48px #010e1d33!important; }
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .is-playing .workshop-description,
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .is-playing .service-review301 { color:#032734!important; }
+/* Short rotating business statements share a stable, uncluttered title line. */
+html body.page-home.journey-home.network-theme .hero295-home .hero295-copy h1 { font-size:clamp(30px,5.2vw,84px)!important;line-height:1.12!important;min-height:1.12em; }
+html body.page-home.journey-home.network-theme .hero295-home .hero295-intro { min-height:3.4em; }
+html body.page-home.journey-home.network-theme #home .hero295-home #hero295-title,
+html body.page-home.journey-home.network-theme #home .hero295-home #hero295-title .hero320-primary { color:#f8fbff!important;text-shadow:0 2px 18px #03132180; }
+html body.page-home.journey-home.network-theme #home .hero295-home .hero295-intro { color:#e3edf5!important;font-weight:500;text-shadow:0 2px 10px #031321a6; }
+html body.page-home.journey-home.network-theme #sourcing #workshop-heading .service345-accent { color:#91bedf!important; }

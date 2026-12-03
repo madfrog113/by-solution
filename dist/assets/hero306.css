@@ -1,0 +1,33 @@
+/* Full-viewport homepage glass; equipment keeps its independent scene. */
+.hero295-home.hero298-home .hero295-glass {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  opacity: 1;
+  mask-image: none;
+  -webkit-mask-image: none;
+}
+
+.hero295-home.hero298-home::after {
+  background: linear-gradient(0deg, #041326eb 0%, #041326a8 11%, #04132645 27%, #04132600 56%),
+    linear-gradient(90deg, #04162920, transparent 70%);
+}
+
+/* A static native-vector fallback carries the same uninterrupted ribbon flow. */
+.hero295-home.hero298-home .hero295-fallback {
+  opacity: .75;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1000' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='1' y2='.3'%3E%3Cstop stop-color='%2354758b' stop-opacity='.12'/%3E%3Cstop offset='.65' stop-color='%2387adbd' stop-opacity='.23'/%3E%3Cstop offset='1' stop-color='%23b9d9e3' stop-opacity='.34'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill='url(%23g)' stroke='%23b2d9e5' stroke-opacity='.23'%3E%3Cpath d='M-150 790 C340 1040 800 200 1750 50 L1750-90 C770 30 310 850-150 640Z'/%3E%3Cpath d='M-150 570 C500 860 880 170 1750-130 L1750 5 C880 370 500 1040-150 710Z'/%3E%3Cpath d='M-150 120 C400 370 1050 550 1750 65 L1750 200 C1000 700 350 500-150 240Z'/%3E%3C/g%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+
+.hero295-home.hero298-home .hero295-fallback i { display: none; }
+.hero295-home.hero298-home .hero295-glass[data-ready="true"] .hero295-fallback { opacity: 0; }
+
+@media (max-width: 800px) {
+  .hero295-home.hero298-home::after {
+    background: linear-gradient(0deg, #041326d9 0%, #04132645 34%, #04132600 69%);
+  }
+  .hero295-home.hero298-home .hero295-fallback {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 800' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='1' y2='.2'%3E%3Cstop stop-color='%237399ad' stop-opacity='.14'/%3E%3Cstop offset='1' stop-color='%23b9d9e3' stop-opacity='.3'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill='url(%23g)' stroke='%23b2d9e5' stroke-opacity='.25'%3E%3Cpath d='M-80 15 C100 260 235 210 480-70 L480-5 C235 300 100 335-80 90Z'/%3E%3Cpath d='M-80 160 C100 300 250 95 480-40 L480 15 C250 170 100 370-80 230Z'/%3E%3Cpath d='M-80-70 C110 140 240 250 480 95 L480 150 C240 320 110 190-80-20Z'/%3E%3C/g%3E%3C/svg%3E");
+  }
+}

@@ -1,0 +1,6 @@
+body.section-page header{background:#060b14ed!important;color:#eff5fb!important;border-bottom:1px solid #91b2d42b!important;backdrop-filter:blur(16px)}
+.section-page .subpage-intro{padding-top:165px!important;padding-bottom:35px!important;width:min(1720px,100%);padding-inline:6.5%;margin:auto}
+.section-page .subpage-intro h1{font-size:clamp(32px,4vw,54px);font-weight:550;color:#eff4fb;letter-spacing:-1.7px;margin:0;line-height:1.4}
+.section-page #equipment,.section-page #products{padding-top:75px!important;padding-bottom:125px!important}
+.section-page .machine-card:before,.section-page .all-product:before{display:none!important}
+@media(max-width:700px){.section-page .subpage-intro{padding-top:125px!important;padding-bottom:28px!important}.section-page #equipment,.section-page #products{padding-top:60px!important;padding-bottom:80px!important}}

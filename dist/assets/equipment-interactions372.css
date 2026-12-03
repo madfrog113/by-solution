@@ -1,0 +1,162 @@
+/* Equipment refinements: preserve content and card geometry. */
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption{padding-top:clamp(240px,20vw,360px)!important;padding-bottom:clamp(220px,18vw,320px)!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262::before{transition:background-color .45s ease,box-shadow .45s ease}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262 :is(h3,p,.adoption-art262){transition:color .35s ease}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-symbol262{transition:translate .45s cubic-bezier(.2,.7,.2,1),scale .45s cubic-bezier(.2,.7,.2,1)}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-keywords262 span{transition:background-color .35s ease,color .35s ease}
+@media(hover:hover) and (pointer:fine){
+ html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:hover::before{background:#007f92;box-shadow:0 18px 40px -24px #007f9266}
+ html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:hover :is(h3,p,.adoption-symbol262,.adoption-art262){color:#fff!important;filter:none!important}
+ html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:hover .adoption-symbol262{translate:0 -6px;scale:1.08}
+ html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:hover .adoption-keywords262 span{background:#eaf6f7!important;color:#075666!important}
+}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home > .hero307-equipment .hero296-network.china-equipment-map[data-network240] .equipment-photo{background:linear-gradient(145deg,#f3fafb 0%,#e5f1f5 48%,#cfe1e9 100%)!important;border-color:#acc8d3!important;box-shadow:0 6px 16px #35596c14,inset 0 1px 0 #fff!important;backdrop-filter:none}
+@media(max-width:760px){html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption{padding-top:160px!important;padding-bottom:144px!important}}
+@media(prefers-reduced-motion:reduce){
+ html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262 :is(h3,p,.adoption-art262,.adoption-symbol262,.adoption-keywords262 span),html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262::before{transition:none!important}
+ html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:hover .adoption-symbol262{translate:none;scale:1}
+}
+
+/* Darker line work on white, with a single white hover state for all card content. */
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption :is(.adoption-symbol262,.adoption-art262){color:#086777!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262{transition:translate .45s cubic-bezier(.2,.7,.2,1)}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category .process368-icon{color:#086777!important;stroke-width:1.7;transition:translate .4s,scale .4s,color .3s}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category{transition:background-color .35s,border-color .35s,translate .45s,box-shadow .45s}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category:is(:hover,:focus-visible){background:#007f92!important;border-color:#007f92!important;box-shadow:0 16px 30px -22px #00566c75}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category:is(:hover,:focus-visible) *{color:#fff!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:hover :is(h3,h3 *,p,p *,.adoption-symbol262,.adoption-art262){color:#fff!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:hover .adoption-keywords262 span{background:#006779!important;color:#fff!important}
+@media(hover:hover) and (pointer:fine){
+ html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category:hover{translate:0 -7px}
+ html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category:hover .process368-icon{translate:0 -5px;scale:1.08}
+ html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:hover{translate:0 -5px}
+}
+@media(prefers-reduced-motion:reduce){
+ html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category,html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category .process368-icon,html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262{transition:none!important;translate:none!important;scale:1!important}
+}
+
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home > .hero307-equipment .hero296-network.china-equipment-map[data-network240] .equipment-photo{background:linear-gradient(145deg,#e7f4f7 0%,#c3dee8 48%,#a4c6d6 100%)!important;border:1.5px solid #739fb3!important;box-shadow:0 7px 18px #1d506e2c,0 0 0 2px #ffffffd9,inset 0 1px 0 #fff!important}
+
+@media(min-width:761px){html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .equipment-support-grid > .adoption-card262:nth-child(3){top:-40px}}
+
+/* Match the approved main-service cyan exactly. */
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:hover::before{background:#00bdd1;box-shadow:0 16px 32px -20px #00bcd654,0 0 28px #00cce61f}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category:is(:hover,:focus-visible),html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list:not(:has(a:is(:hover,:focus-visible))) > a.equipment-category:last-child{background:#00bdd1!important;border-color:#00bdd1!important;box-shadow:0 16px 32px -20px #00bcd654,0 0 28px #00cce61f}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:hover :is(h3,h3 *,p,p *),html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category:is(:hover,:focus-visible) :is(strong,span){text-shadow:0 1px 3px #00546666}
+
+/* Outline surfaces echo the process cards; warm light stays legible on white. */
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262::before{background:#fcfcfd;border:1px solid #cbdde3;box-sizing:border-box}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:hover::before{background:#08c6d9;border-color:#08c6d9;box-shadow:0 16px 32px -20px #00bfd64d,0 0 24px #00cce61c}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category:is(:hover,:focus-visible),html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list:not(:has(a:is(:hover,:focus-visible))) > a.equipment-category:last-child{background:#08c6d9!important;border-color:#08c6d9!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category .process368-icon,html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262 .adoption-art262{color:#e6dbbe!important;filter:drop-shadow(0 .6px .6px #baa06b70) drop-shadow(0 0 2px #fff4d63d)!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category:is(:hover,:focus-visible) .process368-icon,html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:hover .adoption-art262{color:#fff!important;filter:drop-shadow(0 0 3px #fff4ba70) drop-shadow(0 0 7px #fff2b53d)!important}
+/* Product icon actions continue in both resting and hovered states. */
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list:not(:has(a:is(:hover,:focus-visible))) > a.equipment-category:last-child .process368-icon{filter:drop-shadow(0 0 3px #fff4ba70) drop-shadow(0 0 7px #fff2b53d)!important}
+
+/* Consistent fine strokes, with action confined to each icon's working parts. */
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category .process368-icon{stroke-width:1.35}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-art262{stroke-width:1.8}
+.process377-fin-air{opacity:0}
+.process377-press-head{transform-origin:32px 24px}
+.process377-laser-sparks{transform-origin:32px 43px}
+.process377-robot-arm{transform-origin:25px 43px}
+@media(prefers-reduced-motion:no-preference){
+ .equipment-category .process377-press-head{animation:process377-press 2.2s ease-in-out infinite}
+ .equipment-category .process377-laser-beam{animation:process377-beam 1.6s ease-in-out infinite}
+ .equipment-category .process377-laser-sparks{animation:process377-sparks 1.6s ease-in-out infinite}
+ .equipment-category .process377-fin-air{animation:process377-air 2.4s ease-in-out infinite}
+ .equipment-category .process377-robot-arm{animation:process377-robot 2.8s ease-in-out infinite}
+}
+@keyframes process377-press{0%,100%{transform:translateY(0)}40%,60%{transform:translateY(5px)}}
+@keyframes process377-beam{0%,100%{opacity:.35}35%,65%{opacity:1}}
+@keyframes process377-sparks{0%,100%{opacity:.25;transform:scale(.8)}45%{opacity:1;transform:scale(1.12)}}
+@keyframes process377-air{0%{opacity:0;transform:translateY(3px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-4px)}}
+@keyframes process377-robot{0%,100%{transform:rotate(0)}35%{transform:rotate(-6deg)}70%{transform:rotate(4deg)}}
+
+/* Cool steel surfaces separate bright equipment from the surrounding white page. */
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-photo-gallery .equipment-photo-surface{background:radial-gradient(ellipse at 30% 20%,#e2e9ef 0%,#c8d3dd 52%,#aebfcd 100%)!important;border:1px solid #a5b8c7!important;box-shadow:inset 0 1px 0 #f8fbff9c,0 9px 22px -20px #203f5f61!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-photo-gallery .equipment-photo-surface::before{background:#f7fbff1c!important;border-color:#91a8ba63!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-photo-gallery .robot-photo-card369 .equipment-photo-surface img{mix-blend-mode:multiply!important}
+
+/* A longer, calmer lift keeps the existing stagger while making hover noticeable. */
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list,html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .equipment-support-grid{overflow:visible!important}
+@media(prefers-reduced-motion:no-preference){html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category,html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262{transition:background-color .45s,border-color .45s,box-shadow .6s,translate 1.1s cubic-bezier(.22,.61,.3,1)!important}}
+@media(hover:hover) and (pointer:fine){
+ html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category:hover{translate:0 -24px}
+ html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:hover{translate:0 -22px}
+}
+
+/* White resting surfaces; cyan and white content remain interaction states. */
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category{--card378-ink:#073f4b;background:#fff!important;border-color:#cbdde3!important;box-shadow:none}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category:not(:hover):not(:focus-visible) :is(strong,span){color:var(--card378-ink)!important;text-shadow:none;filter:none!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262::before{background:#fff;border-color:#cbdde3;box-shadow:none}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:not(:hover):not(:focus-within) :is(h3,h3 *,p,p *){color:#073f4b!important;text-shadow:none;filter:none!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:not(:hover):not(:focus-within) .adoption-keywords262 span{background:#e3eef2!important;color:#073f4b!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:is(:hover,:focus-within) :is(h3,h3 *,p,p *,.adoption-art262){color:#fff!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list:not(:has(a:is(:hover,:focus-visible))) > a.equipment-category:last-child :is(strong,span){color:#073f4b!important;text-shadow:none;filter:none!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list:not(:has(a:is(:hover,:focus-visible))) > a.equipment-category:last-child{background:#fff!important;border-color:#cbdde3!important;box-shadow:none!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:focus-within::before{background:#08c6d9;border-color:#08c6d9}
+
+/* Match the main service cards, retaining the requested white resting surface. */
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home :is(.equipment-category-list > a.equipment-category,#equipment-adoption .adoption-card262){border-radius:16px!important;translate:0 0!important;transition:background-color .7s ease,border-color .7s ease,box-shadow .85s ease,color .35s ease!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262::before{border-radius:16px;transition:background-color .7s ease,box-shadow .85s ease,border-color .7s ease}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home :is(.equipment-category-list > a.equipment-category strong,#equipment-adoption .adoption-card262 h3){font-family:"BY Wanted",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:23px;font-weight:600;line-height:1.45;letter-spacing:-.025em}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home :is(.equipment-category-list > a.equipment-category > span,#equipment-adoption .adoption-card262 p){font-family:"BY Wanted",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;font-weight:450;line-height:1.85;letter-spacing:-.01em}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category:is(:hover,:focus-visible){background:#08c6d9!important;border-color:#08c6d9!important;box-shadow:0 18px 42px -12px #00bcd654,0 0 56px 12px #00cce630!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:is(:hover,:focus-within)::before{background:#08c6d9;border-color:#08c6d9;box-shadow:0 18px 42px -12px #00bcd654,0 0 56px 12px #00cce630}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home :is(.equipment-category-list > a.equipment-category .process368-icon,#equipment-adoption .adoption-card262 .adoption-symbol262){translate:0 0!important;scale:1!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category:is(:hover,:focus-visible) .process368-icon,html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:is(:hover,:focus-within) .adoption-art262{color:#fff!important;filter:drop-shadow(0 0 5px #ffffffaa) drop-shadow(0 0 15px #ffffff77)!important;transition:color .5s ease,filter .65s ease}
+@media(prefers-reduced-motion:no-preference){
+ .equipment-category :is(.process377-press-head,.process377-laser-beam,.process377-laser-sparks,.process377-fin-air,.process377-robot-arm),.adoption-art262 :is(.adoption-sheet-front262,.adoption-sheet-back262,.adoption-module-left262,.adoption-module-right262,.adoption-support-machine271,.adoption-support-power271){animation-duration:3.6s;animation-timing-function:cubic-bezier(.45,0,.2,1)}
+ .adoption-art262 .adoption-support-wrench271{animation-duration:4s}
+}
+@media(max-width:1050px) and (min-width:801px){html body.equipment-white369.page-equipment.equipment-gallery-page main#home :is(.equipment-category-list > a.equipment-category > span,#equipment-adoption .adoption-card262 p){font-size:15px}}
+@media(prefers-reduced-motion:reduce){html body.equipment-white369.page-equipment.equipment-gallery-page main#home :is(.equipment-category-list > a.equipment-category,#equipment-adoption .adoption-card262,#equipment-adoption .adoption-card262::before){transition:none!important}}
+
+/* A precise China relief leaves a clear reading pocket beside the title. */
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home > .hero307-equipment .hero296-network.china-equipment-map{mask-image:none!important;-webkit-mask-image:none!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home > .hero307-equipment .geo298-outline{opacity:1!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home > .hero307-equipment .geo298-points{opacity:.86!important}
+@media(min-width:801px){html body.equipment-white369.page-equipment.equipment-gallery-page main#home > .hero307-equipment .hero296-depth{left:17%!important;right:1%!important;width:82%!important;max-width:calc(175svh - 40px)!important;mask-image:none!important;-webkit-mask-image:none!important}html body.equipment-white369.page-equipment.equipment-gallery-page main#home > .hero307-equipment .hero296-network.china-equipment-map{top:55%!important}}
+@media(min-width:801px) and (max-width:1599px){html body.equipment-white369.page-equipment.equipment-gallery-page main#home > .hero307-equipment{min-height:720px!important}html body.equipment-white369.page-equipment.equipment-gallery-page main#home > .hero307-equipment .hero296-network.china-equipment-map{top:61%!important}}
+
+/* Sampled from the supplied swatch; warm fine metal lines on the white cards. */
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category:is(:hover,:focus-visible){background:#068080!important;border-color:#068080!important;box-shadow:0 18px 42px -12px #06808054,0 0 36px 6px #06808024!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:is(:hover,:focus-within)::before{background:#068080;border-color:#068080;box-shadow:0 18px 42px -12px #06808054,0 0 36px 6px #06808024}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category:not(:hover):not(:focus-visible) .process368-icon,html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list:not(:has(a:is(:hover,:focus-visible))) > a.equipment-category:last-child .process368-icon,html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:not(:hover):not(:focus-within) .adoption-art262{color:#fff7df!important;filter:drop-shadow(0 0 .65px #9f8249) drop-shadow(0 0 3px #fff0b970)!important}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category .process368-icon{width:82px;height:82px}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-art262{width:80px;height:80px}
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-card262:is(:hover,:focus-within) .adoption-keywords262 span{background:#056767!important;color:#fff!important}
+@media(prefers-reduced-motion:no-preference){
+ .equipment-category .process377-press-head{animation:process381-press 2.6s cubic-bezier(.45,0,.2,1) infinite}
+ .equipment-category .process377-laser-beam{animation:process381-beam 2.4s ease-in-out infinite}
+ .equipment-category .process377-laser-sparks{animation:process381-sparks 2.4s ease-in-out infinite}
+ .equipment-category .process377-fin-air{animation:process381-air 2.8s ease-in-out infinite}
+ .equipment-category .process377-robot-arm{animation:process381-robot 3s ease-in-out infinite}
+ .adoption-art262 .adoption-sheet-front262{animation:adoption381-sheet-front 2.8s cubic-bezier(.45,0,.2,1) infinite}
+ .adoption-art262 .adoption-sheet-back262{animation:adoption381-sheet-back 2.8s cubic-bezier(.45,0,.2,1) infinite}
+ .adoption-art262 .adoption-module-left262{animation:adoption381-module-left 2.8s cubic-bezier(.45,0,.2,1) infinite}
+ .adoption-art262 .adoption-module-right262{animation:adoption381-module-right 2.8s cubic-bezier(.45,0,.2,1) infinite}
+ .adoption-art262 .adoption-support-machine271{animation:adoption381-machine 2.8s ease-in-out infinite}
+ .adoption-art262 .adoption-support-wrench271{animation:adoption381-wrench 3s ease-in-out infinite}
+ .adoption-art262 .adoption-support-power271{animation:adoption381-power 2.5s ease-in-out infinite}
+}
+@keyframes process381-press{0%,100%{transform:translateY(-2px)}40%,60%{transform:translateY(10px)}}
+@keyframes process381-beam{0%,100%{opacity:.2}35%,65%{opacity:1}}
+@keyframes process381-sparks{0%,100%{opacity:.2;transform:scale(.62)}45%{opacity:1;transform:scale(1.34)}}
+@keyframes process381-air{0%{opacity:0;transform:translateY(6px)}40%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
+@keyframes process381-robot{0%,100%{transform:rotate(0)}35%{transform:rotate(-12deg)}70%{transform:rotate(9deg)}}
+@keyframes adoption381-sheet-front{0%,100%{transform:translateY(18px)}50%{transform:translateY(0)}}
+@keyframes adoption381-sheet-back{0%,100%{transform:translateY(-18px)}50%{transform:translateY(0)}}
+@keyframes adoption381-module-left{0%,100%{transform:translate(14px,9px)}50%{transform:translate(0,0)}}
+@keyframes adoption381-module-right{0%,100%{transform:translate(-14px,-9px)}50%{transform:translate(0,0)}}
+@keyframes adoption381-machine{0%,100%{transform:translate(-4px,4px)}45%,65%{transform:translate(0,-4px)}}
+@keyframes adoption381-wrench{0%,100%{transform:translate(9px,-9px) rotate(18deg)}42%{transform:translate(0,0) rotate(-14deg)}62%,78%{transform:translate(0,0) rotate(8deg)}}
+@keyframes adoption381-power{0%,20%,100%{opacity:.3;transform:scale(.72)}45%,75%{opacity:1;transform:scale(1.42)}}
+@media(max-width:760px){html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list > a.equipment-category .process368-icon{width:64px;height:64px}html body.equipment-white369.page-equipment.equipment-gallery-page main#home #equipment-adoption .adoption-art262{width:70px;height:70px}}
+
+/* Explicit rest state defeats the legacy last-card auto-highlight. */
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home .equipment-category-list:not(:has(a:is(:hover,:focus-visible))) > a.equipment-category:last-child:not(:hover):not(:focus-visible) :is(strong,span){color:#073f4b!important;text-shadow:none}
+
+/* Clear white glass seats retain the equipment silhouette over the map. */
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home > .hero307-equipment .hero296-network.china-equipment-map[data-network240] .equipment-photo{background:linear-gradient(145deg,#ffffffc9 0%,#ffffff94 48%,#edf5f88f 100%)!important;border-color:#ffffffeb!important;box-shadow:0 7px 18px #1d506e1c,0 0 0 1px #9ab5c44d,inset 0 1px 0 #fff!important}

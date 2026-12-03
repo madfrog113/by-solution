@@ -1,0 +1,41 @@
+/* One self-hosted family; neutral reading tones and a restrained blue accent. */
+:root { --type324-ink:#111419; --type324-copy:#5d6672; --type324-gray:#747d89; --type324-blue:#315dd7; --type324-light:#f3f5f9; --type324-dark-copy:#bdc5d0; --type324-dark-blue:#9bb3ff; }
+html body.editorial-site { font-weight:400; letter-spacing:-.01em; }
+html body.editorial-site :is(h1,h2,h3,h4) { letter-spacing:-.025em; text-wrap:balance; }
+html body.editorial-site :is(p,li) { text-wrap:pretty; }
+html body.editorial-site table { font-variant-numeric:tabular-nums; }
+html body.editorial-site :is(a,button,input,select,textarea):focus-visible { outline-color:var(--type324-dark-blue); }
+html body.editorial-site>header :is(.nav a,.desktop-nav a) { font-weight:550; letter-spacing:-.01em; }
+/* Light introduction. The diagram and active colors retain their own owners. */
+html body.page-home.journey-home.network-theme #about.source-workflow252 .source-flow-heading252 { color:var(--type324-ink)!important; font-size:clamp(32px,3.5vw,48px); font-weight:600; line-height:1.36; letter-spacing:-.03em; }
+html body.page-home.journey-home.network-theme #about .type324-muted-phrase { color:var(--type324-gray); }
+html body.page-home.journey-home.network-theme #about .source-flow-eyebrow252 { color:var(--type324-blue); font-weight:500; }
+html body.page-home.journey-home.network-theme #about .source-flow-detail252 h3 { color:var(--type324-ink); font-weight:600; }
+html body.page-home.journey-home.network-theme #about .source-flow-detail252 p { color:var(--type324-copy); font-weight:400; font-size:16px; line-height:1.85; letter-spacing:-.01em; }
+/* Navy sections use near-white titles, gray copy and blue emphasis. */
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-heading h2 { color:var(--type324-light)!important; font-weight:600; letter-spacing:-.03em; }
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 { --service-white:#f3f5f9; --service-muted:#bdc5d0; }
+html body.page-home.journey-home.network-theme #sourcing .workshop-grid { perspective:1100px; }
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 h3 { font-size:23px; font-weight:600; line-height:1.45; }
+html body.page-equipment.equipment-gallery-page main#home :is(.equipment-gallery-heading h2,.equipment-guidance-heading h2) { color:var(--type324-light); font-weight:600; letter-spacing:-.03em; }
+html body.page-equipment.equipment-gallery-page main#home :is(.equipment-gallery-heading p,.equipment-guidance-heading p,.adoption-card253>p,.equipment-category small) { color:var(--type324-dark-copy); line-height:1.8; font-weight:400; }
+html body.page-equipment.equipment-gallery-page main#home .equipment-photo-card h2 { font-size:20px; font-weight:600; line-height:1.45; color:var(--type324-light); }
+html body.page-equipment.equipment-gallery-page main#home :is(.equipment-category span,.adoption-eyebrow262) { color:var(--type324-dark-blue); }
+/* Catalog names read as ink on paper. Product imagery is untouched. */
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog.catalog-section .browse-label { color:var(--type324-ink)!important; font-size:20px!important; font-weight:600!important; line-height:1.45!important; letter-spacing:-.02em; }
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog.catalog-section .material-summary301 { color:var(--type324-copy)!important; font-size:16px!important; line-height:1.75!important; letter-spacing:-.01em; }
+html body.materials301.materials303.editorial-site.page-materials.material-library254 .materials-stage313 #material-category-title { color:var(--type324-light)!important; font-weight:600; letter-spacing:-.025em; }
+html body.materials301.materials303.editorial-site.page-materials.material-library254 .materials-stage313 .material-opening-description { color:var(--type324-dark-copy)!important; font-weight:400; letter-spacing:-.01em; }
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .filter-list button { font-weight:500; letter-spacing:-.01em; }
+/* Light technical reading surfaces. */
+html body.editorial-site.product-interior :is(.product-summary h1,.detail-section h2,.detail-section h3) { color:var(--type324-ink)!important; font-weight:600; letter-spacing:-.025em; }
+html body.editorial-site.product-interior .detail-section h2 { font-size:clamp(28px,2.6vw,36px); line-height:1.35; }
+html body.editorial-site.product-interior :is(.product-summary>p,.detail-section p,.detail-section li,.research-block p) { color:var(--type324-copy)!important; font-weight:400; font-size:16px; line-height:1.85; letter-spacing:-.01em; }
+html body.editorial-site.product-interior :is(.product-model,.detail-section a) { color:var(--type324-blue)!important; }
+html body.editorial-site.product-interior .detail-section li::marker { color:var(--type324-blue); }
+@media (max-width:600px) {
+  html body.page-home.journey-home.network-theme #about.source-workflow252 .source-flow-heading252 { font-size:30px; }
+  html body.page-equipment.equipment-gallery-page .hero295-copy h1 { font-size:clamp(36px,9vw,44px); }
+  html body.page-equipment.equipment-gallery-page main#home .adoption-card253>p { font-size:16px; }
+}
+html[lang^="zh"] body.editorial-site { font-family:'BY Wanted','PingFang SC','Microsoft YaHei',sans-serif!important; letter-spacing:0; }

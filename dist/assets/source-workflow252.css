@@ -1,0 +1,56 @@
+/* A sourcing journey: a quiet circular diagram and one clear explanation. */
+html body.journey-home.network-theme #about.source-workflow252{padding:94px 0 88px;overflow:clip;scroll-margin-top:0;background:radial-gradient(ellipse at 9% 46%,#1d4a7633,transparent 56%),linear-gradient(145deg,#0d2139,#122d49);color:#ecf6ff}
+.source-flow-layout252{width:min(1320px,calc(100% - 104px));margin:auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:7%;align-items:center}
+.source-cycle-panel252{position:relative;width:100%;aspect-ratio:1;isolation:isolate;border:1px solid #9bc7ef18;border-radius:84px 48px 84px 48px;background:radial-gradient(ellipse at 100% 100%,#28678e55,transparent 54%),linear-gradient(140deg,#193d6c80,#112139d9 67%);box-shadow:inset 0 1px #d1eaff0a;overflow:visible}
+.source-cycle-panel252:before{content:'';position:absolute;inset:8%;border-radius:50%;background:radial-gradient(ellipse,#214a7314,transparent 68%);pointer-events:none}
+.source-cycle-orbit252{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.workflow-ring252{fill:none;stroke:#b2c9e13d;stroke-width:1.5;stroke-dasharray:3 5}
+.workflow-arrow252{fill:none;stroke:#b7d8f0;stroke-opacity:.55;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.workflow-segment252{fill:none;stroke:url(#workflow-light252);stroke-width:2.2;stroke-linecap:round;opacity:0;transition:opacity .45s}
+.source-workflow252[data-flow-step="0"] .workflow-segment252:nth-of-type(1),.source-workflow252[data-flow-step="1"] .workflow-segment252:nth-of-type(2),.source-workflow252[data-flow-step="2"] .workflow-segment252:nth-of-type(3),.source-workflow252[data-flow-step="3"] .workflow-segment252:nth-of-type(4){opacity:.85}
+.workflow-runner252{transform-origin:300px 300px;animation:workflow-orbit252 28s linear infinite;animation-play-state:paused}
+.workflow-running252 .workflow-runner252{animation-play-state:running}
+.source-flow-center252{position:absolute;inset:39% 17% auto;text-align:center;pointer-events:none}
+.source-flow-center252 strong{display:block;font-size:clamp(28px,3vw,43px);line-height:1.3;font-weight:650;letter-spacing:-.045em;color:#f1f7ff}
+.source-flow-center252 span{display:block;margin-top:11px;font-size:13px;line-height:1.6;color:#9dbbd6;letter-spacing:-.02em}
+.source-flow-tabs252{position:absolute;inset:0}
+.source-flow-step252{position:absolute;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;width:24%;height:24%;margin:0;padding:12px 8px;border:1px solid #9cbee12b;border-radius:50%;background:linear-gradient(145deg,#294364,#22364f);box-shadow:inset 0 1px #d5eaff12,0 10px 23px #03172c1a;color:#d5e6f5;transform:translate(-50%,-50%);cursor:pointer;font-family:inherit;transition:background .4s,border-color .4s,box-shadow .4s}
+.source-flow-step252:nth-child(1){left:26%;top:26%}.source-flow-step252:nth-child(2){left:74%;top:26%}.source-flow-step252:nth-child(3){left:74%;top:74%}.source-flow-step252:nth-child(4){left:26%;top:74%}
+.source-flow-step252[aria-selected=true]{border-color:#8fcbffb3;background:linear-gradient(145deg,#367fc5,#2263ae);box-shadow:inset 0 1px #d8f0ff66,0 0 35px #4eafff20,0 12px 28px #041d3738;color:#fff}
+.source-flow-step252:focus-visible{outline:2px solid #bce6ff;outline-offset:6px}
+.source-flow-step252:hover{border-color:#8ac7f3aa}
+.source-flow-step252 .workflow-figure252{display:block;width:91%;height:59%;flex:none;perspective:400px}
+.workflow-art252{display:block;width:100%;height:100%;fill:none;overflow:visible;stroke-width:1.2;transform:rotateX(5deg) rotateY(-6deg)}
+.source-flow-step252 .workflow-label252{font-size:clamp(13px,1.25vw,17px);font-weight:600;line-height:1.4;letter-spacing:-.035em;white-space:nowrap}
+.workflow-running252 .source-flow-step252[aria-selected=true] .process-depth-object{animation:workflow-object252 5.6s ease-in-out infinite}
+.workflow-running252 .source-flow-step252[aria-selected=true] .process-depth-led{animation:workflow-led252 3.4s ease-in-out infinite}
+.source-cycle-sheets252{position:absolute;left:-11%;bottom:-8%;width:48%;height:42%;z-index:-1;opacity:.34;pointer-events:none}
+.workflow-toggle252{position:absolute;right:24px;bottom:24px;display:grid;place-items:center;width:44px;height:44px;padding:0;color:#b1cde6;background:#203c5d50;border:1px solid #a2caea38;border-radius:50%;cursor:pointer;z-index:3}
+.workflow-toggle252 svg{width:15px;height:15px;stroke:currentColor;stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.workflow-toggle252:hover{background:#45699166;color:#fff}.workflow-toggle252:focus-visible{outline:2px solid #c3eaff;outline-offset:4px}
+.workflow-toggle252 .workflow-play252{display:none}.source-workflow252.workflow-paused252 .workflow-toggle252 .workflow-pause252{display:none}.source-workflow252.workflow-paused252 .workflow-toggle252 .workflow-play252{display:block}
+.workflow-toggle252[hidden]{display:none}
+.source-flow-copy252{min-width:0;padding:10px 0}
+.source-flow-eyebrow252{margin:0 0 22px;color:#7dbaff;font-size:15px;font-weight:550;line-height:1.7;letter-spacing:-.02em}
+html body.journey-home.network-theme #about.source-workflow252 .source-flow-heading252{margin:0;color:#f4f8ff;font-size:clamp(33px,3.5vw,51px);font-weight:650;line-height:1.43;letter-spacing:-.055em;word-break:keep-all}
+.source-flow-details252{position:relative;min-height:208px;margin-top:42px}
+.source-flow-detail252 h3{margin:0 0 14px;color:#eaf5ff;font-size:20px;font-weight:600;line-height:1.6;letter-spacing:-.025em}
+.source-flow-detail252 p{margin:0;color:#b4c8db;font-size:15px;line-height:1.95;word-break:keep-all;letter-spacing:-.02em}
+.source-flow-detail252 p+p{margin-top:8px}
+.source-flow-detail252[hidden]{display:none!important}
+.workflow-enhanced252 .source-flow-detail252:not([hidden]){animation:workflow-copy252 .5s cubic-bezier(.2,.65,.3,1) both}
+.source-workflow252.workflow-paused252 .workflow-runner252{animation-play-state:paused}
+.source-workflow252.workflow-paused252 .process-depth-object,.source-workflow252.workflow-paused252 .process-depth-led{animation-play-state:paused!important}
+/* The hero word has no scroll-linked clone, flight, shrinking or docking. */
+.journey-home .hero-sourcing-word{visibility:visible!important;animation:none!important;transition:none!important}
+.journey-home .sourcing-flyer{display:none!important}
+@keyframes workflow-orbit252{to{transform:rotate(360deg)}}
+@keyframes workflow-object252{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes workflow-led252{0%,100%{opacity:.5}45%,65%{opacity:1}}
+@keyframes workflow-copy252{from{opacity:.25;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(min-width:1600px){.source-flow-layout252{gap:8%;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}.source-flow-center252 strong{font-size:43px}.source-flow-step252 .workflow-label252{font-size:18px}.source-flow-heading252{font-size:51px}.source-flow-detail252 p{font-size:16px}}
+@media(max-width:1050px) and (min-width:851px){.source-flow-layout252{width:calc(100% - 72px);gap:6%;grid-template-columns:1.05fr 1fr}html body.journey-home.network-theme #about.source-workflow252 .source-flow-heading252{font-size:35px}.source-flow-details252{margin-top:30px;min-height:232px}.source-flow-detail252 p{font-size:14px}.source-flow-center252 span{font-size:11px}.source-cycle-panel252{border-radius:65px 36px 65px 36px}.source-flow-step252{padding:9px 5px}.source-flow-step252 .workflow-label252{font-size:13px}.workflow-toggle252{right:18px;bottom:18px;width:44px;height:44px}}
+@media(max-width:850px){html body.journey-home.network-theme #about.source-workflow252{padding:82px 0 66px}.source-flow-layout252{width:min(680px,calc(100% - 64px));grid-template-columns:minmax(0,1fr);gap:46px}.source-cycle-panel252{width:min(560px,100%);justify-self:center}.source-flow-copy252{padding:0 8px}.source-flow-eyebrow252{margin-bottom:16px;font-size:14px}html body.journey-home.network-theme #about.source-workflow252 .source-flow-heading252{font-size:clamp(32px,5vw,43px)}.source-flow-details252{margin-top:28px;min-height:180px}.source-flow-detail252 h3{font-size:19px}.source-flow-detail252 p{font-size:15px}.source-flow-center252 strong{font-size:clamp(29px,5vw,41px)}.source-flow-center252 span{font-size:13px}.source-flow-step252 .workflow-label252{font-size:clamp(13px,2vw,17px)}}
+@media(max-width:550px){html body.journey-home.network-theme #about.source-workflow252{padding:82px 0 48px}.source-flow-layout252{width:calc(100% - 40px);gap:34px}.source-cycle-panel252{border-radius:52px 28px 52px 28px}.source-flow-step252{width:25%;height:25%;padding:7px 4px;gap:0}.source-flow-step252 .workflow-label252{font-size:11.5px}.source-flow-step252 .workflow-figure252{height:59%;width:98%}.source-flow-center252{inset:40% 14% auto}.source-flow-center252 strong{font-size:27px}.source-flow-center252 span{font-size:10px;margin-top:7px}.workflow-toggle252{right:calc(50% - 22px);bottom:10px;width:44px;height:44px}.workflow-toggle252 svg{width:12px;height:12px}.source-cycle-sheets252{left:-6%;bottom:-5%;width:42%;opacity:.26}.source-flow-copy252{padding:0 5px}.source-flow-eyebrow252{font-size:12px;margin-bottom:13px}html body.journey-home.network-theme #about.source-workflow252 .source-flow-heading252{font-size:30px;line-height:1.46}.source-flow-details252{margin-top:25px;min-height:208px}.source-flow-detail252 h3{font-size:18px;margin-bottom:10px}.source-flow-detail252 p{font-size:14px;line-height:1.9}.source-flow-detail252 p+p{margin-top:7px}}
+@media(max-width:550px){html[lang=en] .source-flow-step252 .workflow-label252{font-size:9px}html[lang=en] .source-flow-center252 strong{font-size:24px}html[lang=en] .source-flow-center252 span{font-size:9px}html[lang=en] .source-flow-details252{min-height:235px}}
+@media(prefers-reduced-motion:reduce){.source-workflow252 *{animation:none!important;transition:none!important}.workflow-toggle252{display:none}}

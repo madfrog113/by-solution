@@ -1,0 +1,33 @@
+{
+  "library": "Phosphor Icons",
+  "homepage": "https://phosphoricons.com",
+  "license": "MIT",
+  "downloaded": "2026-11-25",
+  "icons": [
+    {
+      "name": "factory",
+      "url": "https://raw.githubusercontent.com/phosphor-icons/core/main/raw/regular/factory.svg",
+      "sha256": "96adf026e2b1acf944bcc681859a93efccfc8225a96e50c722e2dde214e2d7b5"
+    },
+    {
+      "name": "cpu",
+      "url": "https://raw.githubusercontent.com/phosphor-icons/core/main/raw/regular/cpu.svg",
+      "sha256": "b980f6f92a452b851e596270377c8687a08cd54858ea46e84c5fe1fd47155d26"
+    },
+    {
+      "name": "cube",
+      "url": "https://raw.githubusercontent.com/phosphor-icons/core/main/raw/regular/cube.svg",
+      "sha256": "6d1dd0b962deefa66c1b05951396f4a5346580941e5af395c83d9f7ad7edcc1b"
+    },
+    {
+      "name": "gear-six",
+      "url": "https://raw.githubusercontent.com/phosphor-icons/core/main/raw/regular/gear-six.svg",
+      "sha256": "854ddb99467008f532aef91a2e2c171ccc004fa771aaae0db8d6a530147e3e4f"
+    },
+    {
+      "name": "stack",
+      "url": "https://raw.githubusercontent.com/phosphor-icons/core/main/raw/regular/stack.svg",
+      "sha256": "75d6b03b3c2b3949766fc695725da35cb11e08776934adcb609c07721d23c0e2"
+    }
+  ]
+}

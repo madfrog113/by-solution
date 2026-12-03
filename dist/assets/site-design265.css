@@ -1,0 +1,109 @@
+/* A shared type scale and restrained blue/ink palette, informed by Pintel.
+   Wanted Sans is self hosted under SIL OFL 1.1; see WantedSans-OFL.txt. */
+@font-face{font-family:'BY Wanted';font-style:normal;font-weight:400 1000;font-display:swap;src:url('./WantedSansVariable.woff2') format('woff2')}
+:root{--by-font:'BY Wanted','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif;--by-ink:#080e1b;--by-panel:#131e33;--by-blue:#3979ff;--by-text:#f6f8ff;--by-muted:#abb8cf;--by-rule:#b0c8ef24;--site-base259:#0a1222;--site-blue259:#10213c;--site-deep259:#070d18;--site-paper259:#f3f6fb}
+html body.editorial-site{font-family:var(--by-font)!important;font-size:16px;font-weight:450;letter-spacing:-.025em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html body.editorial-site :is(button,input,select,textarea){font-family:var(--by-font)!important}
+html body.editorial-site :is(h1,h2,h3,h4){font-family:var(--by-font);font-weight:700;letter-spacing:-.045em}
+html body.editorial-site ::selection{background:#3979ff66;color:#fff}
+html body.editorial-site :is(a,button,select):focus-visible{outline:2px solid #81b2ff;outline-offset:5px}
+/* Keep the established globe framing and CHINA / SOURCING proportions. */
+html body.journey-home .hero.export-hero h1{font-family:Arial,'Pretendard',sans-serif!important}
+html body.journey-home .hero.export-hero :is(.hero-copy,.hero-desc){font-family:var(--by-font);letter-spacing:-.025em}
+/* One clear navigation system. The unscrolled header remains transparent. */
+html body.editorial-site>header :is(.logo,.brand){font-family:var(--by-font)!important;font-weight:700;letter-spacing:-.055em}
+html body.editorial-site>header :is(.nav a,.desktop-nav a){font-family:var(--by-font);font-size:15px;font-weight:650;letter-spacing:-.025em}
+html body.editorial-site:is(.page-home,.equipment-gallery-page,.page-materials)>header:not(.scrolled){background:transparent!important;border-bottom-color:transparent!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+html body.editorial-site:is(.page-home,.equipment-gallery-page,.page-materials)>header.scrolled{background:linear-gradient(110deg,#111e36d9,#0b1428d4)!important;border-bottom:1px solid #c8dcff1c!important;box-shadow:inset 0 1px #ffffff08!important;backdrop-filter:blur(12px) saturate(125%)!important;-webkit-backdrop-filter:blur(12px) saturate(125%)!important;color:#f5f8ff!important}
+html body.editorial-site:is(.page-home,.equipment-gallery-page,.page-materials)>header :is(.logo,.brand,.nav a,.desktop-nav a,.language-select,#language){color:#f5f8ff!important}
+html body.editorial-site:is(.page-home,.equipment-gallery-page,.page-materials)>header :is(.logo,.brand)>span{color:#8dccff!important;text-shadow:none!important}
+html body.editorial-site:is(.page-home,.equipment-gallery-page,.page-materials)>header.scrolled :is(.logo,.brand)>span{color:#adc9ff!important}
+html body.editorial-site>header :is(.nav a,.desktop-nav a)[aria-current=page]{color:#9fc5ff!important}
+html body.editorial-site:is(.page-home,.equipment-gallery-page,.page-materials)>header :is(.site-menu,#catalog-menu){background:#0d172aee!important;color:#f5f8ff!important;border-color:#adc7ed26!important;backdrop-filter:blur(12px)!important}
+html body.editorial-site>header :is(.site-menu,#catalog-menu) a{font-size:17px;font-weight:600}
+/* A quiet continuous atmosphere instead of separate blue panels. */
+html body.journey-home.network-theme main#home,html body.editorial-site.equipment-gallery-page main,html body.editorial-site.page-materials.material-library254 main{background:radial-gradient(ellipse at 90% 24%,#1e45852b,transparent 54%),linear-gradient(145deg,#0a1222,#10213c 60%,#0a1222)!important}
+html body.journey-home.network-theme #about.source-workflow252 .source-cycle-panel252{background:radial-gradient(ellipse at 95% 95%,#17557744,transparent 60%),linear-gradient(135deg,#142750,#111b2d 75%);border-color:#b8d0ff13;box-shadow:inset 0 1px #ffffff05}
+html body.journey-home.network-theme #about .source-flow-center252 strong{font-weight:700;letter-spacing:-.04em;color:#f7f9ff}
+html body.journey-home.network-theme #about .source-flow-step252{background:#ffffff10;color:#f6f8ff;border-color:transparent}
+html body.journey-home.network-theme #about .source-flow-step252[aria-selected=true]{background:#2b67f6;border-color:#5088ff}
+html body.journey-home.network-theme #about .source-flow-eyebrow252{color:#6c9fff;font-size:16px;font-weight:650;margin-bottom:22px}
+html body.journey-home.network-theme #about.source-workflow252 .source-flow-heading252{font-size:clamp(36px,3.65vw,54px);line-height:1.32;font-weight:700;letter-spacing:-.05em;color:#fff}
+html body.journey-home.network-theme #about .source-flow-details252{margin-top:36px}
+html body.journey-home.network-theme #about .source-flow-detail252 h3{font-size:22px;font-weight:700;line-height:1.5;color:#f6f8ff}
+html body.journey-home.network-theme #about .source-flow-detail252 p{font-size:16px;font-weight:450;line-height:1.85;color:#b4bfd2;letter-spacing:-.025em}
+/* Existing dimensional service drawings stay, with stronger editorial hierarchy. */
+html body .engineering-services.service-portrait .workshop-inner{background:radial-gradient(ellipse at 88% 0,#305da230,transparent 58%),linear-gradient(140deg,#111d32,#142b48);border-color:#b3ceff14;box-shadow:none;border-radius:36px;padding-top:76px}
+html body.fresh-site .service-portrait .workshop-heading h2{font-size:clamp(34px,3.65vw,52px);font-weight:700;line-height:1.32;letter-spacing:-.05em;color:#fff}
+html body .service-portrait .workshop-heading h2 .motion-line:last-child .motion-text{color:#93bcff}
+html body .engineering-services.service-portrait .workshop-heading>p{font-size:16px;line-height:1.85;font-weight:450;color:#b3bfd4;margin-top:24px}
+html body .engineering-services.service-portrait .workshop-card{border-color:#bacff322;background:linear-gradient(145deg,#bcdcff0b,#ffffff03);border-radius:28px;box-shadow:none;transition:background .4s,border-color .4s,transform .4s}
+html body .service-portrait .workshop-card:before{background:linear-gradient(150deg,#2868b4,#214e85)}
+html body .engineering-services.service-portrait .workshop-card.is-playing{border-color:#9acaff77;box-shadow:0 18px 40px #020b1826}
+html body.fresh-site .service-portrait .workshop-copy h3{font-size:clamp(23px,1.9vw,28px);line-height:1.4;font-weight:700;letter-spacing:-.04em;color:#f8faff}
+html body .service-portrait .workshop-description{font-size:15px;font-weight:450;line-height:1.85;color:#bdcbe0}
+html body .service-portrait .is-playing .workshop-description{color:#f0f6ff}
+html body .service-portrait .workshop-review h4{font-size:13px;font-weight:600;color:#c7dbf4}
+html body .service-portrait .workshop-review li{font-size:13px;line-height:1.85;color:#d1def0}
+html body .service-portrait .workshop-note{color:#9eafc6;font-size:13px;line-height:1.8}
+/* Product imagery remains pale and uncluttered against the shared navy. */
+html body.equipment-gallery-page .equipment-scene-title{font-size:clamp(36px,4vw,58px);font-weight:700;letter-spacing:-.05em;color:#f5f8ff}
+html body.equipment-gallery-page .equipment-category-list{color:#b7c8e0}
+html body.equipment-gallery-page .equipment-gallery-heading h2{font-size:clamp(32px,3.35vw,48px);font-weight:700;line-height:1.3;letter-spacing:-.05em;color:#f7f9ff}
+html body.equipment-gallery-page .equipment-gallery-heading p{font-size:16px;line-height:1.85;color:#adbcd2}
+html body.equipment-gallery-page .equipment-photo-surface{background:linear-gradient(145deg,#f5f8fc,#e6eef7);border-color:#d7e7ff30;border-radius:25px;box-shadow:inset 0 1px #fff8}
+html body.equipment-gallery-page .equipment-photo-card h2{font-size:21px;font-weight:650;line-height:1.5;letter-spacing:-.035em;color:#eaf2ff;margin-top:24px}
+html body.equipment-gallery-page .equipment-adoption262 .equipment-guidance-heading h2{font-size:clamp(38px,3.6vw,54px);line-height:1.32;letter-spacing:-.05em;font-weight:700}
+html body.equipment-gallery-page .equipment-adoption262 .equipment-support-grid h3{font-weight:700;line-height:1.32;letter-spacing:-.045em}
+html body.equipment-gallery-page .equipment-adoption262 .equipment-support-grid p{color:#afb9cb;font-size:14px;line-height:1.7;font-weight:450}
+html body.equipment-gallery-page .equipment-adoption262 .equipment-support-grid .adoption-card262{background:#ffffff09}
+/* Five concise categories, the original products, and one consistent selected color. */
+html body.material-library254 .catalog-sidebar .filter-list button{font-size:15px;font-weight:550;line-height:1.55;color:#aab9cf;border-radius:14px!important}
+html body.material-library254 .catalog-sidebar .filter-list button[aria-pressed=true]{background:#285bd6;border-color:#659aff33;color:#fff;box-shadow:none;font-weight:650}
+html body.material-library254 .catalog-sidebar .filter-list button:after{color:#b9dcff}
+html body.material-library254 .material-category-hero .interior-hero-copy h1{font-size:clamp(30px,2.85vw,42px)!important;font-weight:700;line-height:1.25;letter-spacing:-.045em;color:#f7f9ff}
+html body.material-library254 .material-category-hero .material-opening-description{font-size:15px;font-weight:450;line-height:1.85;color:#b1bfd3}
+html body.material-library254 .catalog-card :is(.browse-card,.material-tile){border-radius:24px;border-color:#d9e5f0;background:#f4f7fb;box-shadow:none;transition:transform .35s,border-color .35s,box-shadow .35s}
+html body.material-library254 .catalog-card .browse-label{font-size:20px;font-weight:650;line-height:1.45;letter-spacing:-.035em;color:#172f51}
+html body.material-library254 :is(.dialog-copy,.dialog-close){color:#1d3655}
+html body.material-library254 .dialog-copy h2{font-size:32px;font-weight:700;line-height:1.35;letter-spacing:-.04em}
+html body.material-library254 .dialog-copy p{font-size:15px;line-height:1.85;color:#526780}
+/* Detail pages use a light reading surface, with the same stronger headings. */
+html body.editorial-site.page-detail{background:#f3f6fb;color:#192f4b}
+html body.editorial-site.page-detail>header{background:#f3f6fbf5!important;color:#1c3352!important}
+html body.editorial-site.page-detail>header.scrolled{background:#f3f6fbe0!important;border-color:#203d6418!important;backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important}
+html body.editorial-site.page-detail>header :is(.logo,.brand)>span{color:#306bdb!important}
+html body.editorial-site.page-detail>header :is(.nav a,.desktop-nav a)[aria-current=page]{color:#245fd1!important}
+html body.editorial-site.page-detail .product-summary h1{font-size:clamp(34px,3.6vw,52px);font-weight:700;line-height:1.28;letter-spacing:-.05em;color:#152d4d}
+html body.editorial-site.page-detail .product-summary>p{font-size:18px;line-height:1.8;color:#586e88;font-weight:450}
+html body.editorial-site.page-detail .product-media{border-radius:30px;background:linear-gradient(140deg,#e8f0fa,#f9fbfe);border-color:#d4e1f0;box-shadow:none}
+html body.editorial-site.page-detail .detail-section h2{font-size:clamp(26px,2.5vw,36px);font-weight:700;line-height:1.35;letter-spacing:-.045em;color:#1b385b}
+html body.editorial-site.page-detail .detail-section h3{font-size:21px;font-weight:650;line-height:1.5;color:#234b7a}
+html body.editorial-site.page-detail .detail-section :is(p,li,dd){font-size:16px;line-height:1.9;color:#526983}
+html body.editorial-site.page-detail .product-facts{font-size:15px;line-height:1.85}
+html body.editorial-site.page-detail .product-facts dt{color:#294b76;font-weight:600}
+html body.editorial-site.page-detail .product-jump{background:#f3f6fbeb;border-color:#d7e1ed}
+html body.editorial-site.page-detail .product-jump a{font-size:14px;font-weight:600;color:#536b87}
+html body.editorial-site.page-detail .product-jump a:is(:hover,[aria-current]){color:#2769de}
+/* Identical footer on every active page. */
+html body.editorial-site.fresh-site #contact.footer{font-family:var(--by-font)!important;background:#080f1d!important;color:#aebcd0!important;border-top:1px solid #a8c8f21c!important;padding-top:84px!important;padding-bottom:38px!important}
+html body.editorial-site.fresh-site #contact.footer:before{display:none!important}
+html body.editorial-site.fresh-site #contact.footer .logo{font-size:28px!important;font-weight:700!important;color:#f3f7ff!important;letter-spacing:-.055em!important}
+html body.editorial-site.fresh-site #contact.footer .logo span{color:#93c6ff!important}
+html body.editorial-site.fresh-site #contact.footer :is(.footer-block h2,.contact-label){font-size:13px!important;font-weight:600!important;color:#cfddf0!important}
+html body.editorial-site.fresh-site #contact.footer :is(.footer-block p,.footer-block address,.footer-block a){font-size:14px!important;line-height:1.9!important;color:#b1bfd2!important}
+html body.editorial-site.fresh-site #contact.footer .footer-copyright{font-size:11px!important;color:#7d90ad!important;letter-spacing:0!important}
+html body.editorial-site.fresh-site #contact.footer .footer-top{border:1px solid #b7ceef26!important;background:#ffffff08!important;color:#d7e8ff!important}
+/* Short transform/opacity entrances use the existing one-shot observer. */
+html body.motion-ready .motion-enter{transition:opacity .7s ease var(--enter-delay,0s),transform .8s cubic-bezier(.16,.7,.3,1) var(--enter-delay,0s)}
+html body.brand-motion .brand-heading .motion-text{transition-duration:.8s,.7s;transition-delay:calc(var(--line-order)*.1s)}
+html body.brand-motion .brand-copy{transition-duration:.75s,.8s}
+html body.brand-motion .brand-visual{clip-path:none;opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .85s cubic-bezier(.16,.7,.3,1);will-change:auto}
+html body.brand-motion .brand-visual.brand-seen{clip-path:none;opacity:1;transform:none}
+@media(hover:hover){html body.material-library254 .catalog-card :is(.browse-card,.material-tile):hover{transform:translateY(-5px);border-color:#a8c9ff;box-shadow:0 16px 30px #0109162e}html body.equipment-gallery-page .equipment-photo-card a:hover .equipment-photo-surface{border-color:#8cb9ff;box-shadow:0 14px 32px #0109162b}}
+@media(max-width:1100px){html body.editorial-site>header :is(.nav a,.desktop-nav a){font-size:14px}html body .engineering-services.service-portrait .workshop-inner{padding-inline:32px}html body .service-portrait .workshop-description{font-size:14px}html body .service-portrait .workshop-review li{font-size:12px}}
+@media(max-width:800px){html body.journey-home.network-theme #about.source-workflow252 .source-flow-heading252{font-size:clamp(32px,5.5vw,43px)}html body .engineering-services.service-portrait .workshop-inner{padding-top:54px;border-radius:30px}html body .service-portrait .workshop-heading{padding-inline:0}html body .service-portrait .workshop-review li{font-size:13px}html body.material-library254 .catalog-sidebar .filter-list button{font-size:14px}html body.editorial-site.page-detail .detail-section :is(p,li,dd){font-size:15px}html body.editorial-site.page-detail .product-summary>p{font-size:16px}}
+@media(max-width:550px){html body.journey-home.network-theme #about .source-flow-center252 strong{font-size:26px}html body.journey-home.network-theme #about.source-workflow252 .source-flow-heading252{font-size:31px;line-height:1.36}html body.journey-home.network-theme #about .source-flow-eyebrow252{font-size:13px;margin-bottom:16px}html body.journey-home.network-theme #about .source-flow-detail252 h3{font-size:20px}html body.journey-home.network-theme #about .source-flow-detail252 p{font-size:15px;line-height:1.8}html body.journey-home.network-theme #about .source-flow-details252{margin-top:28px;min-height:226px}html body .engineering-services.service-portrait .workshop-inner{width:calc(100% - 32px);padding-inline:20px}html body.fresh-site .service-portrait .workshop-heading h2{font-size:32px;line-height:1.36}html body .engineering-services.service-portrait .workshop-heading>p{font-size:14px}html body.fresh-site .service-portrait .workshop-copy h3{font-size:24px}html body .service-portrait .workshop-description{font-size:15px}html body.equipment-gallery-page .equipment-gallery-heading h2{font-size:31px}html body.equipment-gallery-page .equipment-photo-card h2{font-size:19px}html body.equipment-gallery-page .equipment-adoption262 .equipment-guidance-heading h2{font-size:34px}html body.equipment-gallery-page .equipment-adoption262 .equipment-support-grid p{font-size:13px}html body.material-library254 .catalog-sidebar .filter-list button{font-size:13px}html body.material-library254 .material-category-hero .interior-hero-copy h1{font-size:27px!important}html body.material-library254 .material-category-hero .material-opening-description{font-size:14px;line-height:1.85}html body.material-library254 .catalog-card .browse-label{font-size:20px}html body.editorial-site.page-detail .product-summary h1{font-size:33px}html body.editorial-site.page-detail .detail-section h2{font-size:28px}html body.editorial-site.fresh-site #contact.footer{padding-top:60px!important}html body.editorial-site.fresh-site #contact.footer :is(.footer-block p,.footer-block address,.footer-block a){font-size:13px!important}}
+@media(max-width:550px){html[lang=en] body.material-library254 .material-category-hero .interior-hero-copy h1{font-size:22px!important;letter-spacing:-.035em;padding-right:100px}}
+@media(max-width:370px){html body.journey-home.network-theme #about .source-flow-center252 strong{font-size:20px}html body.material-library254 .catalog-sidebar .filter-list button{font-size:12px}html body.material-library254 .material-category-hero .interior-hero-copy h1{font-size:25px!important}html[lang=en] body.material-library254 .material-category-hero .interior-hero-copy h1{font-size:22px!important}}
+@media(prefers-reduced-motion:reduce){html body.editorial-site *{scroll-behavior:auto!important}html body.material-library254 .catalog-card :is(.browse-card,.material-tile){transition:none!important;transform:none!important}html body.motion-ready .motion-enter,html body.brand-motion .brand-visual{opacity:1;transform:none;transition:none}}

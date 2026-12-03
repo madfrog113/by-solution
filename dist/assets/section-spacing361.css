@@ -1,0 +1,9 @@
+/* Give the requested transitions more space without stretching related copy. */
+html body.page-home.journey-home.network-theme #about.source-workflow252 { padding-top:clamp(240px,18vw,320px)!important;padding-bottom:clamp(144px,10vw,192px)!important; }
+html body.page-equipment.equipment-gallery-page main#home > .equipment-photo-gallery { padding-top:clamp(192px,14vw,256px)!important; }
+html body.page-equipment.equipment-gallery-page main#home .equipment-gallery-heading { margin-bottom:clamp(112px,9vw,160px)!important; }
+@media(max-width:760px) {
+ html body.page-home.journey-home.network-theme #about.source-workflow252 { padding-top:144px!important;padding-bottom:96px!important; }
+ html body.page-equipment.equipment-gallery-page main#home > .equipment-photo-gallery { padding-top:128px!important; }
+ html body.page-equipment.equipment-gallery-page main#home .equipment-gallery-heading { margin-bottom:80px!important; }
+}

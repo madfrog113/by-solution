@@ -1,0 +1,88 @@
+/* A quiet optical surface ties the product catalog to the approved glass main. */
+html body.materials301.materials303.editorial-site.page-materials.material-library254{
+ --materials-ground303:#081a26;
+ --materials-deep303:#061525;
+ --materials-accent303:#56cbd8;
+ --materials-muted303:#b5ced7;
+ background:linear-gradient(148deg,var(--materials-deep303) 0%,#0b2330 46%,var(--materials-ground303) 78%)!important;
+ color:#eef6f7;
+}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 main#home{
+ position:relative;
+ isolation:isolate;
+ background:transparent!important;
+}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 main#home:before{
+ content:"";
+ position:absolute;
+ z-index:-1;
+ inset:0 0 auto;
+ height:620px;
+ pointer-events:none;
+ background:linear-gradient(158deg,transparent 26%,#a8d5e00b 26.08%,#a8d5e003 43%,transparent 43.08%),radial-gradient(ellipse at 88% 0%,#416b7d33 0%,transparent 65%);
+}
+html body.materials301.materials303.editorial-site.page-materials.material-library254>header,
+html body.materials301.materials303.editorial-site.page-materials.material-library254>header.scrolled{
+ background:#081a26ed!important;
+ border-bottom-color:#8eb3c124!important;
+ backdrop-filter:blur(12px);
+}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog.catalog-section{
+ position:relative;
+ column-gap:64px!important;
+}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .filter-list button{
+ display:grid;
+ grid-template-columns:22px minmax(0,1fr);
+ align-items:center;
+ gap:13px;
+ padding-left:18px;
+ min-width:0;
+ color:#aec7d1!important;
+}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .filter-list button[aria-pressed=true]{
+ background:#123441!important;
+ color:#f4fafb!important;
+}
+.material-category-label303{min-width:0;overflow-wrap:anywhere}
+.material-category-icon303{display:block;width:22px;height:22px;color:#8fc0cd;transition:color .2s ease}
+.material-category-icon303 svg{display:block;width:100%;height:100%}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .filter-list button[aria-pressed=true] .material-category-icon303,
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .filter-list button:hover .material-category-icon303{color:#7fe0e7}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .filter-list button:hover{color:#eef6f7!important}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog #material-category-title{letter-spacing:-.025em}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .material-opening-description{
+ max-width:74ch;
+ color:var(--materials-muted303)!important;
+}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 .material-symbol301{color:var(--materials-accent303)}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 .catalog-count301{color:var(--materials-muted303);font-variant-numeric:tabular-nums}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 .catalog-search301{
+ background:#113240;
+ border:1px solid #416472;
+ color:#d6edf1;
+}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 .catalog-search301 input::placeholder{color:#b2cbd4}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .catalog-grid{align-items:stretch}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .material-tile{transition:background-color .2s ease;transform:none!important}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .material-tile:hover{background:#fff!important;transform:none!important}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .material-summary301{color:#526b77}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 ::selection{background:#9ce4e9;color:#082432}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 .catalog-search301 input{caret-color:#8be1e8}
+html body.materials301.materials303.editorial-site.page-materials.material-library254 .filter-list{scrollbar-color:#4b7787 transparent;scrollbar-width:thin}
+@media(max-width:1150px) and (min-width:801px){
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog.catalog-section{column-gap:34px!important}
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .filter-list button{gap:10px;padding-left:14px;padding-right:30px}
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 .filter301-arrow{right:12px}
+}
+@media(max-width:800px){
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 main#home:before{height:430px}
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .catalog-sidebar{margin-bottom:34px}
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .filter-list{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:3px;overflow:visible}
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .filter-list button{width:100%;min-height:54px;padding:12px 14px;gap:10px;white-space:normal;font-size:15px;line-height:1.45}
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 .material-category-icon303{width:21px;height:21px}
+}
+@media(prefers-reduced-motion:reduce){
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 .material-category-icon303,
+ html body.materials301.materials303.editorial-site.page-materials.material-library254 #catalog .material-tile{transition:none}
+}

@@ -1,0 +1,33 @@
+/* Categories span the top; the introduction and products use the full content width. */
+html body.page-materials.product-interior.material-library254 .catalog-section{
+ grid-template-columns:minmax(0,1fr)!important;
+ row-gap:36px;column-gap:0;padding-top:40px!important;
+}
+html body.page-materials.material-library254 .catalog-sidebar{
+ position:static;top:auto;width:100%;margin:0;padding:0 0 20px;
+ border:0;border-bottom:1px solid #77797033;border-radius:0;background:none;box-shadow:none;
+}
+html body.page-materials.material-library254 .catalog-sidebar .filter-list{
+ display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;
+ width:100%;gap:10px;overflow:visible!important;
+}
+html body.page-materials.material-library254 .catalog-sidebar .filter-list button{
+ flex:1 1 0;justify-content:center;width:auto;min-width:0;min-height:58px;
+ padding:14px 18px!important;text-align:center;white-space:normal;
+}
+html body.page-materials.material-library254 .catalog-sidebar .filter-list button:after{display:none}
+html body.page-materials.material-library254 .catalog-results{width:100%;min-width:0}
+html body.page-materials.material-library254 .material-category-hero .interior-hero-layout{
+ width:100%;max-width:none;grid-template-columns:minmax(0,1fr) minmax(260px,420px)!important;
+}
+html body.page-materials.material-library254 .material-category-hero .interior-hero-copy,
+html body.page-materials.material-library254 .material-category-hero .material-opening-description{max-width:600px}
+@media(max-width:800px){
+ html body.page-materials.product-interior.material-library254 .catalog-section{padding-top:26px!important;row-gap:28px}
+ html body.page-materials.material-library254 .catalog-sidebar .filter-list button{font-size:13px;padding:12px!important}
+}
+@media(max-width:720px){
+ html body.page-materials.material-library254 .catalog-sidebar .filter-list{gap:8px}
+ html body.page-materials.material-library254 .catalog-sidebar .filter-list button{flex:1 1 calc(50% - 8px);min-height:48px}
+ html body.page-materials.material-library254 .catalog-sidebar .filter-list button:last-child{flex-grow:0}
+}

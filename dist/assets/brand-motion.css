@@ -1,0 +1,36 @@
+/* Original scroll choreography and a spacious blue engineering showcase. */
+.engineering-services{padding:95px 0 100px;background:#f7faff}
+.engineering-services .workshop-inner{position:relative;isolation:isolate;overflow:hidden;max-width:1440px;width:92%;padding:58px 48px 44px;border-radius:44px;background:radial-gradient(ellipse at 98% 10%,#508cc852,transparent 55%),linear-gradient(135deg,#153d78,#1b4e8b 58%,#3266a0);box-shadow:0 28px 70px #385e8f12}
+.engineering-services .workshop-inner:before,.engineering-services .workshop-inner:after{content:'';position:absolute;width:710px;aspect-ratio:1;border:1px solid #ffffff0c;border-radius:50%;right:-300px;top:-330px;z-index:-1;pointer-events:none}
+.engineering-services .workshop-inner:after{width:940px;right:-405px;top:-435px;border-color:#ffffff08}
+.workshop-heading{position:relative;margin-bottom:54px}
+.fresh-site .engineering-services .workshop-heading h2{color:#fff}
+.engineering-services .workshop-heading>p{color:#d1e1f4;max-width:305px;padding-right:50px}
+.engineering-services .workshop-card{background:#fffffff7;border-color:#ffffff91;box-shadow:0 15px 34px #08255620;translate:0 var(--card-drift,0px);transition:border-color .5s,box-shadow .5s}
+.engineering-services .workshop-grid{padding-bottom:58px;gap:26px}
+.engineering-services .workshop-card.is-playing{border-color:#cceeff;box-shadow:0 17px 40px #031e452b,0 0 0 1px #e7f4ff38}
+.engineering-services .workshop-note{color:#d0e1f4;border-color:#accdec42;margin-top:0}
+.engineering-services .workshop-note svg{stroke:#b5d8f1}
+.workshop-motion-toggle{position:absolute;right:0;bottom:4px;display:grid;place-items:center;width:38px;height:38px;border:1px solid #b5d1ed7d;border-radius:50%;background:#ffffff0c;color:#e2f2ff;cursor:pointer;transition:background .2s}
+.workshop-motion-toggle svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.engineering-services .workshop-motion-toggle{color:#e2f2ff}
+.workshop-motion-toggle:hover{background:#ffffff24}.workshop-motion-toggle:focus-visible{outline:2px solid #c4eeff;outline-offset:4px}
+.engineering-services.workshop-motion .workshop-card.is-playing .workshop-art [class]{animation-duration:5.4s;animation-iteration-count:infinite;animation-delay:0s}
+.engineering-services.workshop-motion .workshop-card:not(.is-playing) .workshop-art [class]{animation:none}
+.engineering-services.workshop-is-paused .workshop-art [class]{animation-play-state:paused!important}
+.motion-line{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.07em;line-height:inherit}
+.motion-text{display:block;will-change:transform}
+.journey-home #about .section-title .motion-line,.journey-home #about .section-title .motion-text{color:inherit!important}
+.brand-motion .brand-heading .motion-text{transform:translateY(112%);opacity:.3;transition:transform 1s cubic-bezier(.16,.75,.24,1),opacity .8s;transition-delay:calc(var(--line-order)*.14s)}
+.brand-motion .brand-heading.brand-seen .motion-text{transform:translateY(0);opacity:1}
+.brand-motion .brand-copy{opacity:0;transform:translateY(18px);transition:opacity .95s var(--copy-delay,0s),transform .95s cubic-bezier(.16,.75,.24,1) var(--copy-delay,0s)}
+.brand-motion .brand-copy.brand-seen{opacity:1;transform:none}
+.brand-motion .brand-visual{clip-path:inset(0 0 100% 0 round 26px);transition:clip-path 1.15s cubic-bezier(.2,.7,.25,1);will-change:clip-path}
+.brand-motion .brand-visual.brand-seen{clip-path:inset(0 0 0 0 round 26px)}
+.brand-motion .equipment-stage,.brand-motion .thermal-stage,.brand-motion .interior-hero-art{translate:0 var(--visual-drift,0px)}
+.brand-motion .interior-hero-art img{animation:brand-product-arrive 1.4s cubic-bezier(.16,.75,.24,1) both}
+@keyframes brand-product-arrive{from{opacity:0;transform:translateY(24px) scale(1.055)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:1100px){.engineering-services .workshop-inner{width:94%;padding:48px 32px 36px}.engineering-services .workshop-grid{gap:20px}.engineering-services .workshop-heading>p{max-width:270px;font-size:14px}}
+@media(max-width:850px){.engineering-services{padding:65px 0 75px}.engineering-services .workshop-inner{width:92%;padding:40px 30px 32px;border-radius:34px}.engineering-services .workshop-grid{padding-bottom:34px;gap:28px}.engineering-services .workshop-heading>p{max-width:540px;padding-right:54px}.workshop-motion-toggle{bottom:6px}.engineering-services .workshop-card{translate:none}.brand-motion .equipment-stage,.brand-motion .thermal-stage,.brand-motion .interior-hero-art{translate:none}}
+@media(max-width:550px){.engineering-services{padding:40px 0 60px}.engineering-services .workshop-inner{width:calc(100% - 28px);padding:32px 18px 28px;border-radius:29px}.engineering-services .workshop-heading{margin-bottom:32px;padding-inline:6px}.fresh-site .engineering-services .workshop-heading h2{font-size:27px;line-height:1.55}.engineering-services .workshop-heading>p{font-size:13px;margin-top:18px;padding-right:42px}.workshop-motion-toggle{width:34px;height:34px;right:3px;bottom:4px}.engineering-services .workshop-grid{gap:22px;padding-bottom:29px}.engineering-services .workshop-copy{padding:24px 23px 26px}.engineering-services .workshop-note{font-size:12px;gap:10px}.engineering-services .workshop-note svg{width:20px;height:20px}.brand-motion .brand-heading .motion-text{transition-duration:.8s}}
+@media(prefers-reduced-motion:reduce){.brand-motion .brand-heading .motion-text,.brand-motion .brand-copy{transform:none!important;opacity:1!important;transition:none!important}.brand-motion .brand-visual{clip-path:none!important;transition:none!important}.brand-motion .interior-hero-art img{animation:none!important}.engineering-services .workshop-card{translate:none}.workshop-motion-toggle{display:none}.motion-text{will-change:auto}}

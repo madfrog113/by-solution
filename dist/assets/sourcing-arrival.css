@@ -1,0 +1,25 @@
+/* The word follows scroll position only; the surrounding water and pearls keep their arrival effects. */
+.journey-home .hero-sourcing-word,.sourcing-flyer,.journey-home .dock-word,.journey-home .dock-word-content{animation:none!important;transition:none!important}
+.sourcing-flyer[hidden]{display:none!important}
+.journey-home.network-theme .dock-word-content{display:inline-block;transform:none!important;opacity:1!important;filter:none!important;will-change:auto}
+.sourcing-impact{position:absolute;inset:14%;z-index:3;pointer-events:none;overflow:visible}
+.impact-ripple{position:absolute;left:50%;top:54%;width:82%;height:26%;border:1.5px solid #b9f6ffb3;border-radius:50%;box-shadow:0 0 10px #75dfff4d,inset 0 0 9px #8debff22;opacity:0;transform:translate(-50%,-50%) scale(.13);transform-origin:center}
+.impact-ripple:nth-child(2){width:70%;height:22%;border-color:#e8ffffb3}
+.impact-ripple:nth-child(3){width:92%;height:30%;border-width:1px}
+.sourcing-experience.is-docked .impact-ripple{animation:sourcing-impact-wave .96s ease-out .08s both}
+.sourcing-experience.is-docked .impact-ripple:nth-child(2){animation-delay:.23s}
+.sourcing-experience.is-docked .impact-ripple:nth-child(3){animation-delay:.39s}
+.impact-droplet{position:absolute;left:50%;top:54%;width:6px;height:10px;border-radius:60% 60% 55% 55%;background:radial-gradient(ellipse at 30% 20%,#fff,#a5f0ff9c 48%,#39abc43d);box-shadow:0 0 8px #a9f5ff70;opacity:0;--drop-x:-68px;--drop-y:-38px;transform:translate(-50%,-50%) scale(0)}
+.impact-droplet:nth-child(5){--drop-x:68px;--drop-y:-38px}
+.impact-droplet:nth-child(6){--drop-x:-39px;--drop-y:-62px;width:4px;height:7px}
+.impact-droplet:nth-child(7){--drop-x:39px;--drop-y:-62px;width:4px;height:7px}
+.sourcing-experience.is-docked .impact-droplet{animation:sourcing-water-drop .68s cubic-bezier(.2,.55,.4,1) .14s both}
+.journey-home.scroll-flight-enabled .sourcing-experience.is-docked .process-step{animation:water-pearl-arrive .9s cubic-bezier(.23,.68,.32,1) calc(var(--step-order)*.18s) both}
+.scroll-flight-enabled .sourcing-experience.is-docked .process-orbit-trace{animation:process-orbit-draw .72s linear both,process-orbit-settle 1.2s ease-out .72s forwards}
+.scroll-flight-enabled .sourcing-experience.is-docked .process-orbit-runner{animation:process-orbit-turn .72s linear both}
+.scroll-flight-enabled .sourcing-experience.is-docked .process-orbit-light{animation:process-orbit-light 1.06s linear both}
+.network-motion-paused .dock-word-content,.network-motion-paused .sourcing-impact *{animation-play-state:paused!important}
+@keyframes sourcing-impact-wave{0%{opacity:0;transform:translate(-50%,-50%) scale(.13)}12%{opacity:.9}48%{opacity:.55}100%{opacity:0;transform:translate(-50%,-50%) scale(1.28)}}
+@keyframes sourcing-water-drop{0%{opacity:0;transform:translate(-50%,-50%) scale(.25)}20%{opacity:.85}48%{opacity:.7;transform:translate(calc(-50% + var(--drop-x)*.7),calc(-50% + var(--drop-y))) scale(.8,1.15)}100%{opacity:0;transform:translate(calc(-50% + var(--drop-x)),calc(-50% + 8px)) scale(.25,.3)}}
+@media(max-width:550px){.impact-droplet{--drop-x:-38px;--drop-y:-25px;width:4px;height:7px}.impact-droplet:nth-child(5){--drop-x:38px;--drop-y:-25px}.impact-droplet:nth-child(6){--drop-x:-22px;--drop-y:-37px}.impact-droplet:nth-child(7){--drop-x:22px;--drop-y:-37px}}
+@media(prefers-reduced-motion:reduce){.sourcing-impact{display:none}.journey-home.network-theme .sourcing-experience.is-docked .dock-word-content,.journey-home.scroll-flight-enabled .sourcing-experience.is-docked .process-step{animation:none!important;opacity:1;transform:none;filter:none}}

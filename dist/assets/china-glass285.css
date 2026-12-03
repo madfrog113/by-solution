@@ -1,0 +1,100 @@
+/* China geography sits behind the content, with quiet glass layers above it. */
+html body.journey-home.network-theme #about.source-workflow252,
+html body.network-theme.equipment-gallery-page .equipment-sourcing-intro,
+html body.editorial-site.equipment-gallery-page .equipment-guidance-visible.equipment-adoption253.equipment-adoption262 {
+ position:relative;isolation:isolate;overflow:hidden;color:#edf2ff;
+ background:#030e23!important;
+}
+html body.journey-home.network-theme #about.source-workflow252::before,
+html body.network-theme.equipment-gallery-page .equipment-sourcing-intro::before,
+html body.editorial-site.equipment-gallery-page .equipment-adoption262::before {
+ content:"";display:block;position:absolute;inset:0;z-index:-2;pointer-events:none;
+ width:100%;height:100%;border:0;border-radius:0;transform:none;opacity:1;mask-image:none;
+ background:radial-gradient(ellipse at 52% 52%,#334e7c29,transparent 68%),url('/assets/china-atmosphere285.svg') center / min(1380px,112vw) auto no-repeat;
+}
+html body.journey-home.network-theme #about.source-workflow252::after,
+html body.network-theme.equipment-gallery-page .equipment-sourcing-intro::after,
+html body.editorial-site.equipment-gallery-page .equipment-adoption262::after {
+ content:"";display:block;position:absolute;inset:0;z-index:-1;pointer-events:none;
+ width:100%;height:100%;border-radius:0;transform:none;opacity:1;
+ background:linear-gradient(180deg,#030e2370,transparent 25%,transparent 75%,#030e23b3),radial-gradient(ellipse at 10% 50%,#506ab413,transparent 50%);
+}
+html body.journey-home.network-theme #about .source-cycle-panel252 {
+ border-radius:18px;border:1px solid #b4c5ed26;
+ background:linear-gradient(145deg,#a7bddb0b,#7189b304);
+ backdrop-filter:blur(3px);box-shadow:inset 0 1px #e3ebff08,0 24px 70px #00000012;
+}
+html body.journey-home.network-theme #about .source-flow-step252 {
+ border-radius:14px;background:linear-gradient(135deg,#b3c5e523,#99b4dc10);
+ border-color:#d0dcfc20;box-shadow:inset 0 1px #e9f0ff08;
+ backdrop-filter:blur(9px);color:#d6def2;
+}
+html body.journey-home.network-theme #about .source-flow-step252[aria-selected=true] {
+ background:linear-gradient(135deg,#8ea8f36b,#6d8cce40);border-color:#adc2ff70;
+ box-shadow:inset 0 1px #f0f5ff30,0 0 28px #6d95ff25;
+}
+html body.journey-home.network-theme #about .source-flow-step252::before {
+ background:radial-gradient(circle,#8daaff25,transparent 72%);
+}
+html body.journey-home.network-theme #about .source-flow-step252::after{border-radius:14px;border-color:#adbeff}
+html body.journey-home.network-theme #about .source-flow-copy252 {
+ padding:36px 32px;max-width:590px;border:1px solid #b4c5ed20;border-radius:16px;
+ background:linear-gradient(135deg,#9db3d50b,#9bb1d106);backdrop-filter:blur(6px);
+}
+html body.journey-home.network-theme #about .source-flow-eyebrow252{color:#9db4f4;letter-spacing:.06em}
+html body.journey-home.network-theme #about .source-flow-detail252 p{color:#b1bdd4}
+html body.journey-home.network-theme #about .workflow-country277{color:#aabde7}
+html body.journey-home.network-theme #about .workflow-ring252{stroke:#9bb2e5;stroke-opacity:.24}
+/* Equipment stays in front of a dim geographic face. */
+html body.network-theme.equipment-gallery-page .equipment-sourcing-intro::before{background:radial-gradient(ellipse at 50% 46%,#3b568b25,transparent 70%);opacity:1}
+html body.network-theme.equipment-gallery-page .equipment-intro-visual .china-sourcing-map{opacity:.85;filter:none!important}
+html body.network-theme.equipment-gallery-page .equipment-intro-visual .china-sourcing-map>path{stroke:#8ca5de;stroke-opacity:.48;fill:#34527e33}
+html body.network-theme.equipment-gallery-page .equipment-intro-visual .china-sourcing-map>path[fill="url(#china-points)"]{fill:url(#china-points);opacity:.38;stroke:none}
+html body.network-theme.equipment-gallery-page .equipment-network-rings{opacity:.25}
+html body.network-theme.equipment-gallery-page .china-equipment-map[data-network240] .equipment-photo {
+ border-radius:16px;clip-path:none;border:1px solid #bed0ff45;
+ background:linear-gradient(135deg,#b7c9e52b,#8aa7cf18);backdrop-filter:blur(12px);
+ box-shadow:inset 0 1px #edf3ff1c,0 12px 30px #00000025;
+}
+html body.network-theme.equipment-gallery-page .equipment-photo::before,
+html body.network-theme.equipment-gallery-page .equipment-photo::after{display:none}
+html body.network-theme.equipment-gallery-page .china-equipment-map[data-network240] .equipment-map-location {
+ color:#d7e0f5!important;background:#26334c91;border:1px solid #aebfe52b;
+ border-radius:6px;box-shadow:0 6px 20px #0002;backdrop-filter:blur(12px);
+}
+html body.network-theme.equipment-gallery-page .equipment-intro-visual .equipment-connector path{stroke:#9ab2f0;stroke-opacity:.42}
+html body.network-theme.equipment-gallery-page .equipment-intro-visual .equipment-connector circle{fill:#9db6fc;stroke:#cfdaff}
+html body.network-theme.equipment-gallery-page .equipment-category-list {
+ border-radius:12px;border-color:#a8bde930;background:#8199c20a;backdrop-filter:blur(12px);box-shadow:none;
+}
+html body.network-theme.equipment-gallery-page .equipment-category {border-color:#b3c6e523;background:transparent}
+html body.network-theme.equipment-gallery-page .equipment-category strong{color:#f0f3ff}
+html body.network-theme.equipment-gallery-page .equipment-category span{color:#b5c4e3}
+html body.network-theme.equipment-gallery-page .equipment-category small{color:#8d9bb8}
+html body.network-theme.equipment-gallery-page .equipment-category:hover{background:#aabff316}
+html body.network-theme.equipment-gallery-page .equipment-intro-visual .intro-motion-toggle{color:#cad8f9;background:#859dcc15;border-color:#b1c4f044}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262 .equipment-support-grid .adoption-card262 {
+ border:1px solid #afc2ea29;border-radius:14px;background:linear-gradient(135deg,#b5c7e51a,#93aed509);backdrop-filter:blur(8px);
+}
+html body.editorial-site.equipment-gallery-page .equipment-adoption262 .equipment-guidance-heading .adoption-eyebrow262{color:#9db4f4}
+html body.editorial-site.equipment-gallery-page>header,
+html body.editorial-site.equipment-gallery-page>header.scrolled {
+ background:#061126b8!important;border-bottom-color:#b2c5ed26!important;box-shadow:none!important;
+}
+html body.editorial-site.equipment-gallery-page>header :is(.logo,.nav a,.language-select,.header-home){color:#e7edff!important}
+html body.editorial-site.equipment-gallery-page>header .logo span{color:#a8bff5!important}
+html body.editorial-site.equipment-gallery-page>header .menu-toggle span{background:#dbe6ff!important}
+html body.editorial-site.equipment-gallery-page>header .site-menu{background:#0b1931f5!important;border-color:#b2c5ed26!important}
+html body.editorial-site.equipment-gallery-page>header .site-menu a{color:#e7edff!important}
+@media(max-width:900px){
+ html body.journey-home.network-theme #about .source-flow-copy252{display:contents}
+ html body.journey-home.network-theme #about .source-flow-details252{padding:24px;border:1px solid #b4c5ed26;border-radius:14px;background:#8aa4cc0b;backdrop-filter:blur(8px)}
+ html body.journey-home.network-theme #about.source-workflow252::before{background-size:1000px auto;background-position:48% 48%}
+}
+@media(max-width:550px){
+ html body.journey-home.network-theme #about .source-cycle-panel252{border-radius:14px}
+ html body.journey-home.network-theme #about .source-flow-step252{border-radius:10px}
+ html body.journey-home.network-theme #about .source-flow-details252{padding:22px 20px;min-height:230px}
+ html body.network-theme.equipment-gallery-page .china-equipment-map[data-network240] .equipment-photo{border-radius:11px}
+ html body.network-theme.equipment-gallery-page .equipment-sourcing-intro::before{background-size:850px auto}
+}

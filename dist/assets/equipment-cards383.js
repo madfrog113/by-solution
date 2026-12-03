@@ -1,0 +1,12 @@
+// The same visible-card cadence as the main service cards, on the white equipment page.
+const reduced=matchMedia('(prefers-reduced-motion:reduce)'),cleanups=[];
+for(const selector of ['.equipment-category-list','.equipment-support-grid']){
+ const group=document.querySelector(selector);if(!group)continue;const cards=[...group.children],visible=new Set();let current=0,hovered=-1,focused=-1,timer=0,entered=false;
+ group.dataset.cardCycle383='ready';
+ function select(index){current=index;cards.forEach((card,i)=>card.classList.toggle('is-playing383',i===index));group.dataset.activeCard=String(index+1);}
+ function sync(){clearTimeout(timer);timer=0;const running=visible.size>0&&!document.hidden&&document.hasFocus()&&!reduced.matches&&!document.body.classList.contains('motion-passive');group.classList.toggle('cards383-paused',!running);group.dataset.cardMotion=running?'running':'paused';if(!running)return;const held=focused>=0?focused:hovered;if(held>=0){select(held);return;}if(!visible.has(current))select([...visible].sort((a,b)=>a-b)[0]);timer=setTimeout(()=>{const choices=[...visible].sort((a,b)=>a-b);if(choices.length)select(choices[(choices.indexOf(current)+1)%choices.length]);sync();},4700);}
+ const observer=new IntersectionObserver(entries=>{for(const entry of entries){const i=cards.indexOf(entry.target);if(entry.isIntersecting&&entry.intersectionRatio>=.12)visible.add(i);else visible.delete(i);}if(!entered&&visible.size){entered=true;select([...visible].sort((a,b)=>a-b)[0]);}sync();},{threshold:[0,.12]});
+ cards.forEach((card,i)=>{observer.observe(card);if(card.tagName==='ARTICLE')card.tabIndex=0;card.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse'){hovered=i;select(i);sync();}});card.addEventListener('pointerleave',()=>{hovered=-1;sync();});card.addEventListener('focusin',()=>{focused=i;select(i);sync();});card.addEventListener('focusout',event=>{if(!card.contains(event.relatedTarget)){focused=-1;sync();}});});
+ for(const event of ['focus','blur','pageshow','site:motion-owner-change'])addEventListener(event,sync);document.addEventListener('visibilitychange',sync);reduced.addEventListener('change',sync);select(0);sync();cleanups.push(()=>{clearTimeout(timer);observer.disconnect();for(const event of ['focus','blur','pageshow','site:motion-owner-change'])removeEventListener(event,sync);document.removeEventListener('visibilitychange',sync);reduced.removeEventListener('change',sync);});
+}
+addEventListener('pagehide',event=>{if(!event.persisted)cleanups.forEach(fn=>fn());});

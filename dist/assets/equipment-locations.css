@@ -1,0 +1,7 @@
+/* The point is the supplier's listed city; the photograph is an offset callout. */
+.china-equipment-map .equipment-map-location{position:absolute;left:50%;top:calc(100% + 7px);transform:translate(-50%,3px);max-width:none;white-space:nowrap;padding:5px 9px;border:1px solid #b9d7eea6;border-radius:20px;background:#f7fcfff2;box-shadow:0 4px 14px #355f7d12;color:#305e80;font-size:11px;line-height:1.4;pointer-events:none;opacity:0;transition:opacity .2s ease,transform .2s ease}
+.china-equipment-map .equipment-map-item:hover,.china-equipment-map .equipment-map-item:focus-visible{z-index:5}
+.china-equipment-map .equipment-map-item:hover .equipment-map-location,.china-equipment-map .equipment-map-item:focus-visible .equipment-map-location{opacity:1;transform:translate(-50%,0)}
+.china-equipment-map:has(.equipment-map-item:hover) .equipment-map-item,.china-equipment-map:has(.equipment-map-item:hover) .equipment-photo,.china-equipment-map:has(.equipment-map-item:hover) .equipment-connector,.china-equipment-map:has(.equipment-map-item:hover) .equipment-network-rings i{animation-play-state:paused}
+@media(max-width:550px){.china-equipment-map .equipment-map-location{font-size:10px;padding:4px 7px}}
+@media(prefers-reduced-motion:reduce){.china-equipment-map .equipment-map-location{transition:none}}

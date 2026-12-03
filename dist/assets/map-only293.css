@@ -1,0 +1,34 @@
+/* Version 290 restored. Only the selected sourcing map is replaced. */
+.regional-visual287.map-only293{width:100%;max-width:none;margin:0;aspect-ratio:890/600;overflow:hidden;align-self:center;background:linear-gradient(115deg,#f6f8f3,#e5eee7);color:#254734;border-radius:2px}
+.regional-visual287.map-only293 .atlas{width:100%;height:auto;display:block;overflow:visible}
+.regional-visual287.map-only293 .atlas-coordinates{fill:#81988a;font-size:8px;letter-spacing:1px;opacity:.65}
+.regional-visual287.map-only293 .atlas-coordinates>path{stroke:#839c892e;stroke-width:.6;stroke-dasharray:2 6;fill:none}
+.regional-visual287.map-only293 .atlas-context{fill:#dce6db;stroke:#c1cec0;stroke-width:.8;opacity:.6}
+.regional-visual287.map-only293 .atlas-destination{fill:#ccddce;stroke:#f6faf4;stroke-width:1.5;stroke-linejoin:round}
+.regional-visual287.map-only293 .destination-sides .atlas-destination{fill:#a7bfae;stroke:#a7bfae;stroke-width:2}
+.regional-visual287.map-only293 .china-label>text{fill:#fff;font-size:28px;font-weight:600;letter-spacing:1px}
+.regional-visual287.map-only293 .china-label .china-sub{font-size:11px;fill:#d4e7d8;letter-spacing:.3px;font-weight:400}
+.regional-visual287.map-only293 .route-shadow{stroke:#fff;stroke-width:4;stroke-opacity:.75;fill:none}
+.regional-visual287.map-only293 .route-track{stroke:#4b967a;stroke-width:1.3;fill:none;stroke-opacity:.85}
+.regional-visual287.map-only293 .route-flow{stroke:#184c3a;stroke-width:2.2;stroke-dasharray:5 95;stroke-linecap:round;fill:none;animation:atlas-flow 7s linear infinite;animation-delay:var(--delay);opacity:.9}
+.regional-visual287.map-only293 .atlas-place .place-leader{stroke:#628a70;stroke-width:.9;fill:none;opacity:.75}
+.regional-visual287.map-only293 .atlas-place .place-dot{fill:#235e45;stroke:#f5faf3;stroke-width:2}
+.regional-visual287.map-only293 .atlas .place-name{fill:#254734;font-size:16px;font-weight:650;paint-order:stroke;stroke:#eff5ee;stroke-width:5;stroke-linejoin:round;letter-spacing:-.4px}
+.regional-visual287.map-only293 .atlas .place-en{fill:#637c6a;font-size:9px;letter-spacing:.3px;paint-order:stroke;stroke:#eff5ee;stroke-width:4}
+
+.regional-visual287.map-only293 .atlas{font-family:Pretendard,"Noto Sans KR",Arial,sans-serif;line-height:normal}
+.regional-visual287.map-only293 .route-flow{animation:map-flow293 7s linear infinite;animation-delay:var(--delay);animation-play-state:paused}
+.regional-running287 .regional-visual287.map-only293 .route-flow{animation-play-state:running}
+.regional-visual287.map-only293 .regional-map-caption287{color:#5b7461;bottom:9px;right:16px;font-size:7px;letter-spacing:.04em}
+.regional-visual287.map-only293 .regional-map-caption287 span{color:#386c56;padding-inline:7px}
+@keyframes map-flow293{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@media(max-width:760px){
+ .regional-visual287.map-only293{width:100%;max-width:710px;margin:0;aspect-ratio:890/600}
+ .regional-visual287.map-only293 .atlas .place-name{font-size:29px;stroke-width:5px}
+ .regional-visual287.map-only293 .place-en{display:none}
+ .regional-visual287.map-only293 .china-label>text{font-size:36px}
+ .regional-visual287.map-only293 .china-label .china-sub{font-size:14px}
+ .regional-visual287.map-only293 .atlas-coordinates{display:none}
+ .regional-visual287.map-only293 .regional-map-caption287{font-size:5px;bottom:5px;right:8px;letter-spacing:0}
+}
+@media(prefers-reduced-motion:reduce){.regional-visual287.map-only293 .route-flow{animation:none;display:none}}

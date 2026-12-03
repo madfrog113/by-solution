@@ -1,0 +1,67 @@
+/* Sky-blue sourcing pulses, inspired by the reference's illuminated active cards. */
+html body.journey-home.network-theme #about .source-flow-step252{
+ isolation:isolate;overflow:visible;background:linear-gradient(145deg,#293a54,#213149);border-color:#b6daf014;
+ box-shadow:inset 0 1px #d9eeff08;transition:background .45s,border-color .45s,box-shadow .45s,transform .45s;
+}
+html body.journey-home.network-theme #about .source-flow-step252::before{
+ content:'';position:absolute;inset:-24%;z-index:-1;pointer-events:none;border-radius:50%;
+ background:radial-gradient(circle,#35b9f54d 0,#2a9cda26 42%,transparent 72%);
+ opacity:0;transform:scale(.85);transition:opacity .5s,transform .6s;
+}
+html body.journey-home.network-theme #about .source-flow-step252::after{
+ content:'';position:absolute;inset:-1px;pointer-events:none;border-radius:50%;border:1px solid #8de7ff;opacity:0;
+}
+html body.journey-home.network-theme #about .source-flow-step252[aria-selected=true]{
+ color:#fff;background:linear-gradient(145deg,#18b9d5,#168ed8 55%,#286de4);border-color:#91e5ff8c;
+ box-shadow:inset 0 1px #e9fdff66,0 0 25px #39b6ff59,0 0 58px #208bdb29;transform:translate(-50%,-50%) scale(1.025);
+}
+html body.journey-home.network-theme #about .source-flow-step252[aria-selected=true]::before{opacity:1;transform:scale(1)}
+html body.journey-home.network-theme #about .source-flow-step252[aria-selected=true]::after{
+ animation:wf277-node-wave var(--wf270-cycle,2.6087s) ease-out infinite;animation-play-state:paused;
+}
+html body.journey-home.network-theme #about.workflow-running252 .source-flow-step252[aria-selected=true]::after{animation-play-state:running}
+html body.journey-home.network-theme #about .source-flow-step252[aria-selected=true] .workflow-icon270{color:#fff}
+html body.journey-home.network-theme #about .source-flow-step252[aria-selected=true] .workflow-label252{text-shadow:0 0 12px #c7f8ff55}
+/* A two-line identity settles in place after one short light-reveal. */
+html body.journey-home.network-theme #about .source-flow-center252 .workflow-center-title277{
+ position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;white-space:normal;line-height:1.15;
+}
+html body.journey-home.network-theme #about .workflow-country277{
+ display:block;font-size:clamp(17px,1.7vw,24px);font-weight:550;line-height:1.2;letter-spacing:.25em;padding-left:.25em;color:#a5cbe9;
+}
+html body.journey-home.network-theme #about .workflow-name277{
+ display:block;font-size:clamp(28px,3vw,42px);font-weight:750;line-height:1.15;letter-spacing:-.035em;color:#f8fcff;
+}
+html body.journey-home.network-theme #about[data-word-intro277=true] .workflow-country277{animation:wf277-country-in .72s cubic-bezier(.18,.7,.3,1) both}
+html body.journey-home.network-theme #about[data-word-intro277=true] .workflow-name277{animation:wf277-name-in .95s cubic-bezier(.18,.7,.3,1) .12s both}
+html body.journey-home.network-theme #about[data-word-intro277=true] .workflow-center-title277::after{
+ content:'';position:absolute;left:0;top:48%;height:1px;width:100%;pointer-events:none;
+ background:linear-gradient(90deg,transparent,#a9efff,transparent);transform-origin:left;
+ animation:wf277-text-signal 1.15s ease-out both;
+}
+@keyframes wf277-node-wave{0%{opacity:.48;transform:scale(.99)}60%{opacity:.12}100%{opacity:0;transform:scale(1.26)}}
+@keyframes wf277-country-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes wf277-name-in{from{opacity:0;clip-path:inset(0 100% 0 0);transform:translateX(-8px)}35%{opacity:1}to{opacity:1;clip-path:inset(0);transform:none}}
+@keyframes wf277-text-signal{0%{opacity:0;transform:scaleX(0)}35%{opacity:1;transform:scaleX(1)}100%{opacity:0;transform:scaleX(1)}}
+@media(hover:hover){html body.journey-home.network-theme #about .source-flow-step252:not([aria-selected=true]):hover{border-color:#8cdfff77;box-shadow:inset 0 1px #e9fdff22,0 0 18px #39b6ff22}}
+@media(max-width:850px){
+ html body.journey-home.network-theme #about .workflow-country277{font-size:17px}
+ html body.journey-home.network-theme #about .workflow-name277{font-size:clamp(27px,4.8vw,38px)}
+}
+@media(max-width:550px){
+ html body.journey-home.network-theme #about .source-flow-center252 .workflow-center-title277{gap:4px}
+ html body.journey-home.network-theme #about .workflow-country277{font-size:14px}
+ html body.journey-home.network-theme #about .workflow-name277{font-size:29px}
+}
+@media(max-width:370px){
+ html body.journey-home.network-theme #about .workflow-country277{font-size:12px}
+ html body.journey-home.network-theme #about .workflow-name277{font-size:24px}
+}
+@media(prefers-reduced-motion:reduce){
+ html body.journey-home.network-theme #about .source-flow-step252,
+ html body.journey-home.network-theme #about .source-flow-step252::before{transition:none}
+ html body.journey-home.network-theme #about .source-flow-step252::after,
+ html body.journey-home.network-theme #about[data-word-intro277=true] .workflow-center-title277::after{animation:none!important;opacity:0}
+ html body.journey-home.network-theme #about[data-word-intro277=true] :is(.workflow-country277,.workflow-name277){animation:none!important;opacity:1;clip-path:none;transform:none}
+}
+

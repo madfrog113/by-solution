@@ -1,0 +1,8 @@
+/* Remove only the pale middle circle; keep the outer border and dotted orbit. */
+html body.page-home.journey-home.network-theme #about.source-workflow252 .source-cycle-panel252{background:none}
+html body.page-home.journey-home.network-theme #about.source-workflow252 .source-cycle-panel252::before{content:none}
+/* A slightly stronger outward wave, at the existing size and speed. */
+html body.page-home.journey-home.network-theme #about.source-workflow252 .source-flow-step252::after{border-width:2px;border-color:#198b96}
+html body.page-home.journey-home.network-theme #about.source-workflow252 .source-flow-step252[aria-selected=true]::after{animation-name:source-node-wave297}
+@keyframes source-node-wave297{0%{opacity:.64;transform:scale(.99)}60%{opacity:.22}100%{opacity:0;transform:scale(1.26)}}
+@media(prefers-reduced-motion:reduce){html body.page-home.journey-home.network-theme #about.source-workflow252 .source-flow-step252::after{animation:none!important;opacity:0}}

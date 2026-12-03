@@ -1,0 +1,50 @@
+/* Warm neutral surfaces sampled from the supplied product photograph. */
+html body.editorial-site.page-materials.product-interior.material-library254{
+ --ink:#303531;--muted:#5d625d;--line:#787a7333;
+ --site-base259:#e0e0de;--site-blue259:#e0e0de;
+ background:#e0e0de;color:var(--ink);color-scheme:light;
+}
+html body.editorial-site.page-materials.product-interior.material-library254 main{
+ background:#e0e0de!important;
+}
+html body.editorial-site.page-materials.product-interior.material-library254>header{
+ color:#303531!important;
+}
+html body.editorial-site.page-materials.product-interior.material-library254>header.scrolled{
+ background:#e0e0dedb!important;border-bottom-color:#77797026!important;
+ box-shadow:inset 0 1px #ffffff66!important;
+}
+html body.editorial-site.page-materials.product-interior.material-library254>header :is(.logo,.brand,.nav a,.desktop-nav a,.language-select,#language,.home-link,#menu-toggle){
+ color:#303531!important;
+}
+html body.editorial-site.page-materials.product-interior.material-library254>header :is(.logo,.brand)>span,
+html body.editorial-site.page-materials.product-interior.material-library254>header :is(.nav a,.desktop-nav a)[aria-current=page]{
+ color:#28607d!important;
+}
+html body.editorial-site.page-materials.product-interior.material-library254>header :is(.site-menu,#catalog-menu){
+ background:#e7e7e3f5!important;color:#303531!important;border-color:#77797033!important;
+}
+html body.editorial-site.page-materials.product-interior.material-library254>header :is(.site-menu,#catalog-menu) a{
+ color:#303531!important;
+}
+html body.page-materials.material-library254 .material-category-hero .interior-hero-copy h1{color:#303531}
+html body.page-materials.material-library254 .material-category-hero .material-opening-description{color:#5d625d}
+html body.page-materials.material-library254 .catalog-sidebar .filter-list button{color:#555c56}
+html body.page-materials.material-library254 .catalog-sidebar .filter-list button:hover{background-color:#cbcCC64d;color:#303531}
+html body.page-materials.material-library254 .catalog-sidebar .filter-list button[aria-pressed=true]{background:#285bd6;color:#fff}
+html body.page-materials.material-library254 .catalog-sidebar .filter-list button:after{color:inherit}
+html body.page-materials.material-library254 .catalog-card :is(.browse-card,.material-tile){background:#e9e8e4;border-color:#c2c2bb;box-shadow:none}
+html body.page-materials.material-library254 .catalog-card .browse-picture{background:linear-gradient(145deg,#d6d5d1,#bebdb9)}
+html body.page-materials.material-library254 .catalog-card .browse-label{color:#353d37}
+html body.page-materials.material-library254 .browse-arrow{background:#d7d8d1;color:#46564b}
+html body.page-materials.material-library254 .catalog-search-bar .search-box{background:#eeeee94d;border-color:#77797066;box-shadow:none}
+html body.page-materials.material-library254 .catalog-search-bar .search-box :is(input,span){color:#444d45}
+html body.page-materials.material-library254 .catalog-search-bar .search-box input::placeholder{color:#626a62}
+html body.page-materials.material-library254 .material-art-toggle{background:#f0f0e9a3;border-color:#77797055;color:#3d6177}
+html body.page-materials.material-library254 :is(.catalog-guidance,.catalog-guidance summary,.guidance-content,.material-selection){color:#555e55}
+html body.page-materials.material-library254 .catalog-guidance{border-color:#77797044}
+html body.page-materials.material-library254 .catalog-guidance :is(h2,dt){color:#303b32}
+html body.page-materials.material-library254 .catalog-guidance :is(p,dd){color:#555e55}
+html body.page-materials.material-library254 .empty-state{background:#eeeee94d;border-color:#77797044;color:#555e55}
+html body.page-materials.material-library254 .empty-state button{color:#354f40;border-color:#77797066}
+@media(hover:hover){html body.page-materials.material-library254 .catalog-card :is(.browse-card,.material-tile):hover{border-color:#9caaa0;box-shadow:0 16px 30px #353b3217}}

@@ -1,0 +1,87 @@
+/* Homepage palette: porcelain, midnight blue and a shared aqua accent. */
+html body.editorial-site.page-home.journey-home.network-theme{
+ --by-blue:#50cfca;--ink:#f4f8fc;--muted:#adbfcc;--line:#91b9ce26;
+ background:#0a1423;color:#f4f8fc;
+}
+html body.editorial-site.page-home.journey-home>header,
+html body.editorial-site.page-home.journey-home>header.scrolled,
+html body.editorial-site.page-home.journey-home>header:not(.scrolled){
+ background:#f9fbfc!important;border-bottom:1px solid #dce5ea!important;
+ backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:none!important;
+}
+html body.editorial-site.page-home.journey-home>header :is(#navigation,.logo,.nav a,.language-select){color:#152b40!important}
+html body.editorial-site.page-home.journey-home>header :is(.logo,#navigation)>span{color:#168d9c!important}
+html body.editorial-site.page-home.journey-home>header .nav a:hover{color:#087f8c!important}
+html body.editorial-site.page-home.journey-home>header .language-select{color-scheme:light}
+html body.editorial-site.page-home.journey-home>header :is(.menu-toggle,#menu-toggle) span{background:#18384c!important}
+html body.editorial-site.page-home.journey-home>header .site-menu{background:#f9fbfc!important;border-color:#dce5ea!important;color-scheme:light}
+html body.editorial-site.page-home.journey-home>header :is(.site-menu,#site-menu) a{color:#152b40!important}
+html body.page-home.journey-home.network-theme main#home{background:#0a1423!important}
+body.page-home .regional-hero287{
+ --regional-base:#0a1423;--regional-accent:#70e0d6;--regional-rgb:112,224,214;
+ background:#0a1423;
+}
+body.page-home .regional-background287{
+ background:radial-gradient(ellipse at 77% 44%,#126b802e,transparent 59%),linear-gradient(90deg,#8aaac708 1px,transparent 1px),linear-gradient(#8aaac708 1px,transparent 1px);
+ background-size:auto,100px 100px,100px 100px;
+}
+body.page-home .regional-eyebrow287{color:#7ed7d4}
+body.page-home .regional-description287{color:#b1c2d0}
+body.page-home .regional-cta287{background:#70e0d6;border-color:#70e0d6;color:#102b3c!important;transition:background .18s,transform .18s}
+body.page-home .regional-cta287:hover{background:#a4f1e9;transform:translateY(-2px);color:#102b3c!important}
+body.page-home .asia-land287.asia-china287{fill:#4ebdd713;stroke:#71d7dfb8}
+body.page-home .asia-land287.asia-destination287{fill:#4ebdd709;stroke:#71d7df70}
+body.page-home .asia-route-line287{stroke:#70e0d6;stroke-opacity:.6}
+body.page-home .asia-china-label287{fill:#a3e8ed}
+body.page-home .asia-label287{fill:#e1eff5}
+body.page-home .regional-map-caption287{color:#91acbf}
+/* A lighter company introduction creates the reference's clear section contrast. */
+html body.page-home.journey-home.network-theme #about.source-workflow252{background:#f1f6f7!important;color:#18344a;scroll-margin-top:86px}
+html body.page-home.journey-home.network-theme #about.source-workflow252::before{background:radial-gradient(ellipse at 23% 48%,#c4e9e57a,transparent 61%);opacity:1}
+html body.page-home.journey-home.network-theme #about .source-cycle-panel252{background:radial-gradient(circle,#d5edeb66,transparent 70%);border-color:#208e9930;box-shadow:none}
+html body.page-home.journey-home.network-theme #about .source-cycle-panel252::before{border-color:#208e9918}
+html body.page-home.journey-home.network-theme #about .source-flow-step252{background:#e4eeef;border-color:#c2d9de;color:#254d61;box-shadow:inset 0 1px #ffffff}
+html body.page-home.journey-home.network-theme #about .source-flow-step252[aria-selected=true]{background:linear-gradient(145deg,#168fa2,#157a8a);border-color:#329eab;color:#fff;box-shadow:0 8px 24px #126b8021}
+html body.page-home.journey-home.network-theme #about .source-flow-step252:not([aria-selected=true]) .workflow-icon270{color:#326c80}
+html body.page-home.journey-home.network-theme #about .source-flow-step252::before{background:radial-gradient(circle,#40beb824,transparent 72%)}
+html body.page-home.journey-home.network-theme #about .source-flow-step252::after{border-color:#39aaa9}
+html body.page-home.journey-home.network-theme #about .workflow-ring252{stroke:#337f8f;stroke-opacity:.38}
+html body.page-home.journey-home.network-theme #about .workflow-arrow252{stroke:#288393}
+html body.page-home.journey-home.network-theme #about :is(.source-flow-eyebrow252,.workflow-country277){color:#16808d}
+html body.page-home.journey-home.network-theme #about .source-flow-eyebrow252::before{background:#16808d}
+html body.page-home.journey-home.network-theme #about :is(.source-flow-heading252,.workflow-name277,.source-flow-detail252 h3){color:#18344a}
+html body.page-home.journey-home.network-theme #about .source-flow-detail252 p{color:#506878}
+html body.page-home.journey-home.network-theme #about .source-flow-details252{border-color:#2b728c26}
+/* Three services share one surface; the active illustration gets a restrained glow. */
+html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait{background:#0d1c2e!important;scroll-margin-top:86px}
+html body.page-home.journey-home.network-theme #sourcing .workshop-inner{background:none;border-radius:0}
+html body.page-home.journey-home.network-theme #sourcing .workshop-inner::before,
+html body.page-home.journey-home.network-theme #sourcing .workshop-inner::after{display:none}
+html body.page-home.journey-home.network-theme #sourcing .workshop-heading{margin-bottom:52px}
+html body.page-home.journey-home.network-theme #sourcing .workshop-heading h2{color:#f4f8fc}
+html body.page-home.journey-home.network-theme #sourcing .workshop-heading h2 .motion-line:last-child .motion-text{color:#80dcd7}
+html body.page-home.journey-home.network-theme #sourcing .workshop-heading>p{color:#adbfcc}
+html body.page-home.journey-home.network-theme #sourcing.service-portrait .workshop-card,
+html body.page-home.journey-home.network-theme #sourcing.service-portrait .workshop-card:nth-child(2){
+ background:#142a3e;border:1px solid #8eb9cb29;border-radius:18px;box-shadow:none;margin-top:0;
+ min-height:530px;opacity:1;animation:none!important;translate:none;
+}
+html body.page-home.journey-home.network-theme #sourcing .workshop-card::before{background:linear-gradient(145deg,#174558,#16364c);transition:opacity .2s}
+html body.page-home.journey-home.network-theme #sourcing.service-portrait .workshop-card.is-playing{border-color:#5ac6c06b;box-shadow:none}
+html body.page-home.journey-home.network-theme #sourcing .workshop-card h3{color:#f4f8fc}
+html body.page-home.journey-home.network-theme #sourcing .workshop-card p{color:#b8cad7}
+html body.page-home.journey-home.network-theme #sourcing .workshop-review{border-color:#8eb9cb29}
+html body.page-home.journey-home.network-theme #sourcing .workshop-review :is(h4,li){color:#c1d4e1}
+/* Reading never waits for an observer, animation, or a focused browser tab. */
+html body.page-home.brand-motion #sourcing .brand-heading .motion-text,
+html body.page-home.brand-motion #sourcing .brand-copy{opacity:1;transform:none;transition:none}
+html body.page-home #sourcing .review-reveal{opacity:1;height:auto;overflow:visible}
+html body.page-home #about .source-flow-detail252:not([hidden]),
+html body.page-home #about :is(.workflow-country277,.workflow-name277){animation:none!important;opacity:1;transform:none;clip-path:none}
+html body.page-home.journey-home.network-theme>footer#contact.footer{background:#081321!important}
+html body.page-home.journey-home.network-theme>footer#contact.footer .logo span{color:#70d9d2!important}
+html body.page-home :is(a,button,select):focus-visible{outline:2px solid #168f9d;outline-offset:5px}
+@media(max-width:850px){
+ html body.page-home.journey-home.network-theme #sourcing.service-portrait .workshop-card{min-height:0;max-width:580px;padding:28px}
+ html body.page-home.journey-home.network-theme #sourcing .workshop-heading{margin-bottom:36px}
+}

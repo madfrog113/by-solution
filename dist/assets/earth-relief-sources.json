@@ -1,0 +1,16 @@
+{
+  "color": {
+    "source": "Natural Earth, Cross-blended Hypsometric Tints with Shaded Relief, Water, Drainages and Ocean Bottom, version3.2.0",
+    "url": "https://www.naturalearthdata.com/downloads/10m-raster-data/10m-cross-blend-hypso/",
+    "download": "https://naciscdn.org/naturalearth/10m/raster/HYP_LR_SR_OB_DR.zip",
+    "processing": "Resampled to4096x2048JPEG, quality93. Palette is adjusted in the real-time shader."
+  },
+  "coastlines": {
+    "source": "Natural Earth50m land and lake polygons",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_land.geojson",
+    "lakes": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_lakes.geojson"
+  },
+  "field": "Grayscale artistic relief field. Ocean bathymetric tints map to16–112; geographic land polygons and shaded-terrain luminance map to160–245; inland lake interiors map to60. Used for coastal bevel, surface normals and subtle parallax; this is an illustrative relief field, not a metric elevation model.",
+  "rights": "Natural Earth raster and vector data are public domain; https://www.naturalearthdata.com/about/terms-of-use/",
+  "existing": "Existing night-lights and cloud textures are retained. No animation timing, route, photograph, typography or layout data is changed."
+}

@@ -1,0 +1,6 @@
+/* The small illustration shares geometry and motion with the large opening. */
+html body.page-materials #catalog .material-menu-art372{position:relative;left:-16px;display:block;width:100%;height:164px;margin-top:88px;overflow:hidden;pointer-events:none}
+html body.page-materials #catalog .material-menu-art372 .materials-menu-scene376{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;margin:0!important;mask-image:none!important;-webkit-mask-image:none!important;pointer-events:none!important;opacity:1!important}
+html body.page-materials #catalog .material-menu-art372 .materials-menu-scene376::before{content:none!important}
+html body.page-materials #catalog .material-menu-art372 canvas{display:block;width:100%;height:100%;filter:brightness(1.18)}
+@media(max-width:800px){html body.page-materials #catalog .material-menu-art372{left:-8px;height:130px;margin-top:56px}}

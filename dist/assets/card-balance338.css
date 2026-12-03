@@ -1,0 +1,7 @@
+/* Share the section rail rather than narrowing abruptly under the company story. */
+@media(min-width:1200px) {
+ html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-grid {
+  width:100%;max-width:1312px;margin-inline:auto;grid-template-columns:repeat(3,minmax(0,352px));justify-content:space-between;column-gap:clamp(48px,4.5vw,96px);
+ }
+ html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-card { padding-inline:28px; }
+}

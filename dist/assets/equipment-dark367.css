@@ -1,0 +1,64 @@
+/* Equipment has its own navy atmosphere: quiet contour flows, no hero ribbons. */
+html body.equipment-dark367 {
+ --equipment335-paper:#071b28;--equipment335-ink:#f0f7fa;--equipment335-copy:#bdcfd9;--equipment335-muted:#91afbf;--equipment335-blue:#8adbe5;--equipment335-line:#2b4654;
+ --paper:#071b28;--ink:#f0f7fa;--muted:#bdcfd9;--rule:#2b4654;--soft:#102e3d;
+ --type324-ink:#f0f7fa;--type324-copy:#bdcfd9;--type324-gray:#91afbf;--type324-blue:#8adbe5;
+ --polish-ink:#f0f7fa;--polish-copy:#bdcfd9;
+ background:#071b28!important;color:#f0f7fa!important;color-scheme:dark;
+}
+html body.equipment-dark367 main#home { position:relative;isolation:isolate;background:transparent!important; }
+html body.equipment-dark367.equipment-light335 main#home::before,
+html body.equipment-dark367.equipment-detail-page main#home::before {
+ content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:radial-gradient(ellipse 75% 24% at 105% 8%,#25526666,transparent 74%),radial-gradient(ellipse 80% 26% at -10% 56%,#16445244,transparent 75%)!important;
+}
+html body.equipment-dark367 .hero307-equipment > .equipment-glass368 { position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden; }
+html body.equipment-dark367 .equipment-glass368 canvas { display:block;width:100%;height:100%; }
+html body.equipment-dark367 .body-atmosphere315-canvas[data-active=true] { opacity:.7!important; }
+html body.equipment-dark367 > header,
+html body.equipment-dark367 > header#hero295-header.scrolled { background:#071b28ed!important;color:#f0f7fa!important;border-bottom-color:#7daabb24!important; }
+html body.equipment-dark367 > header :is(.logo,.brand,.nav a,.desktop-nav a,.header-home,.language-select,.menu-toggle) { color:#eff7fa!important; }
+html body.equipment-dark367 > header .logo span { color:#8bd4de!important; }
+html body.equipment-dark367 > header :is(.menu-toggle span) { background:#eff7fa!important; }
+html body.equipment-dark367 > header :is(.site-menu,.language-select option) { background:#0b2737!important;color:#eff7fa!important; }
+html body.equipment-dark367 > header .site-menu a { color:#eff7fa!important; }
+html body.equipment-dark367.page-equipment.equipment-gallery-page main#home > .hero307-equipment .hero296-network.china-equipment-map[data-network240] .equipment-photo {
+ background:radial-gradient(circle at 30% 22%,#effaffa8,#9cc3d526 62%,#4e859b1a)!important;border-color:#99ccda77!important;box-shadow:inset 0 1px 1px #e4faff66,0 6px 16px #0002!important;
+}
+html body.equipment-dark367.page-equipment.equipment-gallery-page main#home > .hero307-equipment .geo299-equipment-name,
+html body.equipment-dark367.page-equipment.equipment-gallery-page main#home > .hero307-equipment .equipment-map-item .equipment-map-location { color:#d8eaf2!important;text-shadow:0 1px 3px #061725!important; }
+html body.equipment-dark367 main#home .equipment-category:hover,
+html body.equipment-dark367 main#home .equipment-support-grid .adoption-card262:hover { background:#6db6ce0c; }
+html body.equipment-dark367 main#home .equipment-photo-surface { background:linear-gradient(145deg,#dce8ec,#b8ced8)!important;border-color:transparent!important; }
+html body.equipment-dark367 main#home .equipment-photo-surface::before { background:#c8dce53d!important;border-color:#9bb9c85c!important; }
+html body.equipment-dark367.page-equipment.equipment-gallery-page main#home .adoption-keywords262 span { background:#163a4b!important;color:#c6e4eb!important; }
+/* The detail pages share the atmosphere while keeping product photography clear. */
+html body.equipment-dark367 :is(.product-summary h1,.detail-section h2,.detail-section h3,.research-block h3) { color:#f0f7fa!important; }
+html body.equipment-dark367 :is(.product-summary>p,.detail-section p,.detail-section li,.research-block p,.product-facts dd,.detail-list) { color:#bdcfd9!important; }
+html body.equipment-dark367 :is(.back-link,.product-model,.product-facts dt,.detail-section a) { color:#91d5e0!important; }
+html body.equipment-dark367 :is(.detail-section,.process-list li,.feature-list li,.research-block,.research-directions,.research-criteria,.spec-table td,.spec-table th) { border-color:#2b4654!important; }
+html body.equipment-dark367 :is(.research-block,.research-note,.research-source-link,.research-components,.research-questions,.reference-model) { background:transparent!important; }
+html body.equipment-dark367 .product-media { background:linear-gradient(145deg,#dce8ec,#b8ced8)!important; }
+html body.equipment-dark367 .spec-table th { background:#123143!important;color:#d4e7ee!important; }
+html body.equipment-dark367 .spec-table td { background:#0c2939!important;color:#c3d8e2!important; }
+html body.equipment-dark367.product-interior.page-detail main :is(h4,h5,summary) { color:#e4f2f7!important; }
+html body.equipment-dark367 .equipment-dialog { background:#0c2737;color:#e9f5f9;border-color:#3f6576; }
+html body.equipment-dark367 .equipment-dialog :is(.equipment-dialog-heading h2,.equipment-dialog-content h3,.equipment-dialog-content h4) { color:#eef8fb!important; }
+html body.equipment-dark367 .equipment-dialog :is(.equipment-dialog-lead,.equipment-dialog-content p,.equipment-dialog-content li) { color:#c1d7e2!important; }
+html body.equipment-dark367 .equipment-dialog-close { background:#163b4c;color:#e4f5fa;border-color:#6a9baa66; }
+html body.equipment-dark367.product-interior.page-detail { background:#071b28!important;color:#f0f7fa!important; }
+html body.equipment-dark367.product-interior.page-detail > header,
+html body.equipment-dark367.product-interior.page-detail > header.scrolled { background:#071b28ed!important;color:#f0f7fa!important;border-color:#7daabb24!important; }
+html body.equipment-dark367.product-interior.page-detail > header :is(.nav a,.desktop-nav a,.logo,.brand,.language-select,.menu-toggle) { color:#eff7fa!important; }
+html body.equipment-dark367.product-interior.page-detail > header :is(.logo,.brand)>span { color:#8bd4de!important; }
+html body.equipment-dark367.product-interior.page-detail .product-jump { background:#0b2737f2!important;border-color:#2b4654!important; }
+html body.equipment-dark367.product-interior.page-detail .product-jump a { color:#bad2de!important; }
+html body.equipment-dark367.product-interior.page-detail .product-jump a.is-current { color:#94e1e7!important; }
+html body.equipment-dark367.product-interior.page-detail :is(.research-directions article,.research-criteria article,.research-components article,.research-questions details,.detail-section:last-child) { background:#102e3d!important;border-color:#2b4654!important; }
+html body.equipment-dark367.product-interior.page-detail .process-list li { background:#102e3d!important;border-color:#2b4654!important; }
+html body.equipment-dark367.product-interior.page-detail .reference-model { border-color:#2b4654!important; }
+html body.equipment-dark367 footer#contact.footer.footer315[data-footer315][data-footer315-motion] { --footer315-text:#d5e7ee;--footer315-muted:#9fbac8;--footer315-line:#2b4654;--footer315-ground:#071b28!important;background:#071b28!important;border-top-color:#7daabb24!important; }
+html body.equipment-dark367 footer#contact.footer.footer315[data-footer315][data-footer315-motion] > .footer315-art { opacity:.42!important;filter:none; }
+html body.equipment-dark367 footer#contact.footer.footer315[data-footer315][data-footer315-motion] .logo { color:#e9f5f8!important; }
+html body.equipment-dark367 footer#contact.footer.footer315[data-footer315][data-footer315-motion] :is(.footer-block h2,.contact-label,.footer-copyright) { color:#9fbac8!important; }
+html body.equipment-dark367 footer#contact.footer.footer315[data-footer315][data-footer315-motion] :is(.footer-top,.footer315-motion) { color:#c1e2eb!important;background:transparent!important;border-color:#638b9b77!important; }

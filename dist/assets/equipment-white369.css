@@ -1,6 +1,6 @@
 /* Equipment returns to a clear white, with neutral point-cloud depth. */
 html body.equipment-white369{background:#fcfcfd!important;color:#181c22!important;color-scheme:light;--paper:#fcfcfd;--ink:#181c22;--muted:#626873;--rule:#dfe3e9;--soft:#edf1f5;--type324-ink:#181c22;--type324-copy:#626873;--type324-gray:#747c87;--type324-blue:#3f62c3;--polish-ink:#181c22;--polish-copy:#626873}
-html body.equipment-white369 > header,html body.equipment-white369 > header#hero295-header.scrolled{background:#fcfcfdf2!important;color:#181c22!important;border-bottom-color:#e1e6eb!important}
+html body.equipment-white369 > header#hero295-header.scrolled{background:#fcfcfdf2!important;color:#181c22!important;border-bottom-color:#e1e6eb!important}
 html body.equipment-white369 > header :is(.logo,.nav a,.language-select,.menu-toggle){color:#181c22!important}html body.equipment-white369 > header .logo span{color:#168397!important}html body.equipment-white369 > header .menu-toggle span{background:#181c22!important}html body.equipment-white369 > header :is(.site-menu,.language-select option){background:#fcfcfd!important;color:#181c22!important}
 html body.equipment-white369 main#home{background:#fcfcfd!important}html body.equipment-white369 main#home::before{content:none!important}
 html body.equipment-white369.page-equipment.equipment-gallery-page main#home a.equipment-category{border-color:#cbdde3!important;background:#fcfcfd!important;color:#173b4b!important}

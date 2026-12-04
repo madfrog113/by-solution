@@ -57,13 +57,31 @@ html body.page-home.journey-home.network-theme #about .source-flow-detail252 p {
 @media(prefers-reduced-motion:reduce) {html body main .topic429-icon,html body main .topic429-part {animation:none!important}}
 html body main .hero295-copy:has(.topic429-row) > .hero295-intro,
 html body main .hero295-copy:has(.topic429-row) > .hero295-description,
-html body main .interior-hero-copy:has(.topic429-row) > .material-opening-description {margin-left:calc(clamp(54px,4.6vw,68px) + 20px)!important}
+html body main .interior-hero-copy:has(.topic429-row) > .material-opening-description,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero295 .hero295-intro,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero295-equipment .hero295-intro,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero298-equipment .hero295-intro,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero387-restored .hero295-intro {margin-left:calc(clamp(54px,4.6vw,68px) + 20px)!important}
+html body main .hero295-copy:has(.topic429-row) > .hero295-description,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero295 .hero295-description,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero295-equipment .hero295-description,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero298-equipment .hero295-description,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero387-restored .hero295-description {margin-left:calc(clamp(54px,4.6vw,68px) + 20px)!important}
 @media(max-width:600px) {
  html body main .hero295-copy:has(.topic429-row) > .hero295-intro,
  html body main .hero295-copy:has(.topic429-row) > .hero295-description,
  html body main .interior-hero-copy:has(.topic429-row) > .material-opening-description {margin-left:calc(clamp(42px,11vw,48px) + 12px)!important}
 }
-html body main .hero295-intro,html body main .hero295-description p,html body main .material-opening-description{font-size:18px!important}
+html body main .hero295-intro,html body main .hero295-description p,html body main .material-opening-description,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero295 .hero295-intro,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero295-equipment .hero295-intro,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero298-equipment .hero295-intro,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero387-restored .hero295-intro {font-size:18px!important}
+html body main .hero295-description p,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero295 .hero295-description p,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero295-equipment .hero295-description p,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero298-equipment .hero295-description p,
+html body.equipment-white369.page-equipment.equipment-gallery-page main#home#home#home#home#home > .hero387-restored .hero295-description p {font-size:18px!important}
 /* Blue emphasis on the white equipment sections follows the dark-page accents. */
 @layer byTypography427 {
  html body.page-equipment main#home :is(#equipment-gallery-title,#equipment-guidance-title253) {color:#163648!important}

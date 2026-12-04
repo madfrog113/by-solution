@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="ko"><head><meta charset="utf-8"/><script id="equipment-startup315">(()=>{const root=document.documentElement;root.classList.add('equipment315-boot');let timer,done=false;
+<html lang="ko"><head><link rel="icon" href="/favicon.ico" sizes="48x48"/><link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192"/><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"/><meta charset="utf-8"/><script id="equipment-startup315">(()=>{const root=document.documentElement;root.classList.add('equipment315-boot');let timer,done=false;
  const finish=reason=>{if(done)return;done=true;clearTimeout(timer);window.removeEventListener('error',error,true);root.classList.remove('equipment315-boot');if(reason.endsWith('fallback'))root.classList.remove('equipment315-assembling');root.classList.add('equipment315-ready');root.dataset.equipment315Startup=reason;delete window.__equipment315Boot;};
  const error=event=>{if((event.filename||event.target?.src||'').includes('/hero307.js')){console.warn('Equipment renderer failed; restoring its fallback.');finish('error-fallback');}};
  window.__equipment315Boot={finish};window.addEventListener('error',error,true);

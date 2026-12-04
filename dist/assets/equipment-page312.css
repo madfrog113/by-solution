@@ -47,7 +47,7 @@ body.page-equipment.equipment-gallery-page main#home .equipment-guidance-heading
 body.page-equipment.equipment-gallery-page main#home .adoption-contact262{margin-top:32px;color:#a8dce6;border-color:#94cbd773;background:transparent}
 body.page-equipment.equipment-gallery-page main#home .adoption-contact262:hover{color:#071b2b;background:#a8dce6}
 body.page-equipment.equipment-gallery-page main#home .adoption-contact-dot262{background:currentColor}
-body.page-equipment.equipment-gallery-page main#home .equipment-support-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-block:1px solid var(--eq312-line);background:linear-gradient(130deg,#8cb6cb0d,#16364a26);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+body.page-equipment.equipment-gallery-page main#home .equipment-support-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-block:1px solid var(--eq312-line);background:linear-gradient(130deg,#8cb6cb0d,#16364a26);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
 body.page-equipment.equipment-gallery-page main#home .equipment-support-grid .adoption-card262{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(96px,1fr) auto;min-height:384px;padding:32px 24px;border:0;border-right:1px solid var(--eq312-line);border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none}
 body.page-equipment.equipment-gallery-page main#home .equipment-support-grid .adoption-card262:last-child{border-right:0}
 body.page-equipment.equipment-gallery-page main#home .equipment-support-grid .adoption-card262:hover{background:#9ed1e405}

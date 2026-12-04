@@ -474,11 +474,11 @@ function createEquipmentIntro315(hero,map){
  if(!map?.supportsAssembly)return null;
  document.documentElement.classList.add('equipment315-assembling');
  // Preserve the original particle trajectories and timings; only missing segments hint at BY.
- const duration=2.7,smooth=value=>{const t=Math.max(0,Math.min(1,value));return t*t*(3-2*t);};
+ const duration=4.2,smooth=value=>{const t=Math.max(0,Math.min(1,value));return t*t*(3-2*t);};
  return {
   duration,
   sample(elapsed){
-   const progress=Math.max(0,Math.min(1,elapsed/duration)),outline=smooth((elapsed-1.85)/.65),dimension=smooth((elapsed-1.0)/1.6),reveal=.08+.92*smooth(elapsed/.7),gather=smooth(elapsed/2.5);
+   const progress=Math.max(0,Math.min(1,elapsed/duration)),outline=smooth((elapsed-1.85)/.65),dimension=smooth((elapsed-2.5)/1.5),reveal=.08+.92*smooth(elapsed/.7),gather=smooth(elapsed/2.5);
    hero.dataset.mapSequence='original-particle-intro-negative-BY-406';hero.dataset.introGlyph='BY';hero.dataset.dropletFadeIn='1.5';hero.dataset.dropletFadeOut='1.8';hero.dataset.intro315Progress=progress.toFixed(4);hero.dataset.intro315State='assembling';hero.dataset.intro315Stage=gather<.98?'original-motion-indirect-BY':'map-outline';hero.dataset.intro315Outline=outline.toFixed(4);hero.dataset.intro315Depth=dimension.toFixed(4);hero.dataset.intro315Reveal=reveal.toFixed(4);
    return {progress,outline,dimension,reveal,gather};
   },

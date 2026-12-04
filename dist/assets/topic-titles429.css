@@ -55,6 +55,15 @@ html body.page-home.journey-home.network-theme #about .source-flow-detail252 p {
 @keyframes topic429-press {0%,15%,100%{translate:0 0}50%,65%{translate:0 4px}}
 @keyframes topic429-cube {0%,100%{translate:0 0;rotate:-3deg}50%{translate:0 -3px;rotate:3deg}}
 @media(prefers-reduced-motion:reduce) {html body main .topic429-icon,html body main .topic429-part {animation:none!important}}
+html body main .hero295-copy:has(.topic429-row) > .hero295-intro,
+html body main .hero295-copy:has(.topic429-row) > .hero295-description,
+html body main .interior-hero-copy:has(.topic429-row) > .material-opening-description {margin-left:calc(clamp(54px,4.6vw,68px) + 20px)!important}
+@media(max-width:600px) {
+ html body main .hero295-copy:has(.topic429-row) > .hero295-intro,
+ html body main .hero295-copy:has(.topic429-row) > .hero295-description,
+ html body main .interior-hero-copy:has(.topic429-row) > .material-opening-description {margin-left:calc(clamp(42px,11vw,48px) + 12px)!important}
+}
+html body main .hero295-intro,html body main .hero295-description p,html body main .material-opening-description{font-size:18px!important}
 /* Blue emphasis on the white equipment sections follows the dark-page accents. */
 @layer byTypography427 {
  html body.page-equipment main#home :is(#equipment-gallery-title,#equipment-guidance-title253) {color:#163648!important}

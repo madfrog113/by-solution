@@ -24,6 +24,7 @@ html body.equipment-gallery-page .equipment-adoption262 .equipment-guidance-head
 .adoption-sheet-front262{animation:adoption-sheet-front262 3.2s cubic-bezier(.42,0,.27,1.06) infinite}.adoption-sheet-back262{animation:adoption-sheet-back262 3.2s cubic-bezier(.42,0,.27,1.06) infinite}
 .adoption-module-left262{animation:adoption-module-left262 3.2s cubic-bezier(.42,0,.27,1.06) infinite}.adoption-module-right262{animation:adoption-module-right262 3.2s cubic-bezier(.42,0,.27,1.06) infinite}
 .adoption-crate-arrow262{animation:adoption-crate-arrow262 3.2s cubic-bezier(.42,0,.27,1.06) infinite}
+.adoption-review-glass262{animation:adoption-review-glass262 3.2s cubic-bezier(.42,0,.27,1.06) infinite}
 .adoption-support-machine271{animation:adoption-support-machine271 3.2s cubic-bezier(.42,0,.27,1.06) infinite}.adoption-support-wrench271{animation:adoption-support-wrench271 3.2s ease-in-out infinite}.adoption-support-power271{animation:adoption-support-power271 3.2s ease-in-out infinite}
 .motion-ready .equipment-adoption262 .adoption-card262{opacity:0;transform:translateX(-30px);transition:opacity .8s ease var(--card-delay262),transform .8s cubic-bezier(.16,.7,.3,1) var(--card-delay262),background .4s}
 .equipment-adoption262 .adoption-card262:nth-child(1){--card-delay262:.1s}.equipment-adoption262 .adoption-card262:nth-child(2){--card-delay262:.3s}.equipment-adoption262 .adoption-card262:nth-child(3){--card-delay262:.5s}.equipment-adoption262 .adoption-card262:nth-child(4){--card-delay262:.7s}
@@ -33,6 +34,7 @@ html body.equipment-gallery-page .equipment-adoption262 .equipment-guidance-head
 @keyframes adoption-module-left262{0%,100%{transform:translate(8px,5px)}50%{transform:translate(0,0)}}
 @keyframes adoption-module-right262{0%,100%{transform:translate(-8px,-5px)}50%{transform:translate(0,0)}}
 @keyframes adoption-crate-arrow262{0%,100%{transform:translateY(-6px);opacity:.5}50%{transform:translateY(2px);opacity:1}}
+@keyframes adoption-review-glass262{0%,100%{transform:translate(2px,-2px)}50%{transform:translate(-2px,2px)}}
 @keyframes adoption-support-machine271{0%,100%{transform:translate(-2px,2px)}45%,65%{transform:translate(0,-2px)}}
 @keyframes adoption-support-wrench271{0%,100%{transform:translate(5px,-5px) rotate(10deg)}42%{transform:translate(0,0) rotate(-8deg)}62%,78%{transform:translate(0,0) rotate(5deg)}}
 @keyframes adoption-support-power271{0%,20%,100%{opacity:.3;transform:scale(.8)}45%,75%{opacity:1;transform:scale(1.25)}}

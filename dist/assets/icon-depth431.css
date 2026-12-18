@@ -44,6 +44,7 @@
  @keyframes topic437-fit {0%,8%{stroke-dashoffset:548;opacity:0}18%{opacity:1}72%{stroke-dashoffset:0;opacity:1}85%,100%{stroke-dashoffset:0;opacity:0}}
  @keyframes topic437-wave {0%,100%{translate:0 0;scale:1}50%{translate:0 -8px;scale:1.03}}
  @keyframes topic437-turn {to{rotate:360deg}}
+ @keyframes topic437-turn-rev {to{rotate:-360deg}}
  @keyframes topic437-sheet {0%,15%,85%,100%{translate:0 0}40%,55%{translate:0 -12px}}
  @keyframes support435-check {0%,12%,38%,100%{translate:0 0}22%{translate:0 -2px}30%{translate:0 .5px}}
  html body.page-equipment main#home :is(.equipment-category,.adoption-card262) {--equipment433-icon:#267e9d}

@@ -21,7 +21,7 @@ html body.equipment-gallery-page .equipment-adoption262 .equipment-guidance-head
 .adoption-art262 g{transform-box:fill-box;transform-origin:center}
 .adoption-keywords262{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:-2px;min-height:26px}
 .adoption-keywords262 span{display:inline-block;padding:5px 10px;border-radius:22px;background:#d9d9d914;color:#a2adbf;font-size:11px;font-weight:500;line-height:1.3;letter-spacing:-.025em;white-space:nowrap}
-.adoption-sheet-front262{animation:adoption-sheet-front262 3.2s cubic-bezier(.42,0,.27,1.06) infinite}.adoption-sheet-back262{animation:adoption-sheet-back262 3.2s cubic-bezier(.42,0,.27,1.06) infinite}
+.adoption-scan-glass262{animation:adoption-scan-glass262 3.2s cubic-bezier(.42,0,.27,1.06) infinite}
 .adoption-module-left262{animation:adoption-module-left262 3.2s cubic-bezier(.42,0,.27,1.06) infinite}.adoption-module-right262{animation:adoption-module-right262 3.2s cubic-bezier(.42,0,.27,1.06) infinite}
 .adoption-crate-arrow262{animation:adoption-crate-arrow262 3.2s cubic-bezier(.42,0,.27,1.06) infinite}
 .adoption-review-glass262{animation:adoption-review-glass262 3.2s cubic-bezier(.42,0,.27,1.06) infinite}
@@ -29,8 +29,7 @@ html body.equipment-gallery-page .equipment-adoption262 .equipment-guidance-head
 .motion-ready .equipment-adoption262 .adoption-card262{opacity:0;transform:translateX(-30px);transition:opacity .8s ease var(--card-delay262),transform .8s cubic-bezier(.16,.7,.3,1) var(--card-delay262),background .4s}
 .equipment-adoption262 .adoption-card262:nth-child(1){--card-delay262:.1s}.equipment-adoption262 .adoption-card262:nth-child(2){--card-delay262:.3s}.equipment-adoption262 .adoption-card262:nth-child(3){--card-delay262:.5s}.equipment-adoption262 .adoption-card262:nth-child(4){--card-delay262:.7s}
 .motion-ready .equipment-adoption262 .adoption-card262.is-entered{opacity:1;transform:none}
-@keyframes adoption-sheet-front262{0%,100%{transform:translateY(11px)}50%{transform:translateY(0)}}
-@keyframes adoption-sheet-back262{0%,100%{transform:translateY(-11px)}50%{transform:translateY(0)}}
+@keyframes adoption-scan-glass262{0%,100%{transform:translateX(-4px)}50%{transform:translateX(4px)}}
 @keyframes adoption-module-left262{0%,100%{transform:translate(8px,5px)}50%{transform:translate(0,0)}}
 @keyframes adoption-module-right262{0%,100%{transform:translate(-8px,-5px)}50%{transform:translate(0,0)}}
 @keyframes adoption-crate-arrow262{0%,100%{transform:translateY(-6px);opacity:.5}50%{transform:translateY(2px);opacity:1}}

@@ -61,6 +61,6 @@
  }
  html body main .topic429-icon svg:is([data-topic437-icon="wave-a"],[data-topic437-icon="wave-b"],[data-topic437-icon="wave-c"],[data-topic437-icon="gear-six"],[data-topic437-icon="stack"]).icon431-dimensional :is(path,line,polyline,rect,circle) {stroke:url(#fit437Grad)!important}
  html body main .topic429-icon svg:is([data-topic437-icon="wave-a"],[data-topic437-icon="wave-b"],[data-topic437-icon="wave-c"],[data-topic437-icon="gear-six"],[data-topic437-icon="stack"]).icon431-dimensional :is(.topic437-accent,.topic437-accent *) {stroke:url(#fit437Grad)!important}
- html body main .topic429-icon svg:is([data-topic437-icon="wave-a"],[data-topic437-icon="wave-b"],[data-topic437-icon="wave-c"],[data-topic437-icon="gear-six"],[data-topic437-icon="stack"]).icon431-dimensional {filter:drop-shadow(0 0 8px #5dd6ffcc)!important}
+ html body main .topic429-icon svg:is([data-topic437-icon="wave-a"],[data-topic437-icon="wave-b"],[data-topic437-icon="wave-c"],[data-topic437-icon="gear-six"],[data-topic437-icon="stack"]).icon431-dimensional {filter:drop-shadow(0 0 5px #bdeeffee) drop-shadow(0 0 13px #5dd6ffcc) drop-shadow(0 0 24px #1a7fd666)!important}
  html body main .topic429-icon svg:is([data-topic437-icon="wave-a"],[data-topic437-icon="wave-b"],[data-topic437-icon="wave-c"],[data-topic437-icon="gear-six"],[data-topic437-icon="stack"]).icon431-dimensional .topic437-point {fill:url(#fit437Grad)!important}
 }

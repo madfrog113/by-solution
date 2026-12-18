@@ -34,6 +34,10 @@
  html body main svg[data-topic437-icon] .topic437-fit {stroke-dasharray:48 500;animation:topic437-fit 5.6s ease-in-out infinite;animation-play-state:inherit!important}
  html body main svg[data-topic437-icon] .topic437-gear {animation:topic437-turn 36s linear infinite;animation-play-state:inherit!important}
  html body main svg[data-topic437-icon] .topic437-gear2 {transform-box:fill-box;transform-origin:50% 50%;animation:topic437-turn-rev 16s linear infinite;animation-play-state:inherit!important}
+ html body main svg[data-topic437-icon] .topic437-gear3 {transform-box:fill-box;transform-origin:50% 50%;animation:topic437-turn 16s linear infinite;animation-play-state:inherit!important}
+ html body main svg[data-topic437-icon] .topic437-film1 {transform-box:fill-box;transform-origin:50% 50%;animation:topic437-turn 26s linear infinite;animation-play-state:inherit!important}
+ html body main svg[data-topic437-icon] .topic437-film2 {transform-box:fill-box;transform-origin:50% 50%;animation:topic437-turn-rev 20s linear infinite;animation-play-state:inherit!important}
+ html body main svg[data-topic437-icon] .topic437-film3 {transform-box:fill-box;transform-origin:50% 50%;animation:topic437-turn 16s linear infinite;animation-play-state:inherit!important}
  html body main svg[data-topic437-icon] .topic437-sheet {animation:topic437-sheet 5.6s cubic-bezier(.4,0,.2,1) infinite;animation-play-state:inherit!important}
  html body main svg[data-topic437-icon] .topic437-wave1 {animation:topic437-wave 4.2s ease-in-out infinite;animation-play-state:inherit!important}
  html body main svg[data-topic437-icon] .topic437-wave2 {animation:topic437-wave 4.2s ease-in-out infinite;animation-delay:-1.4s;animation-play-state:inherit!important}

@@ -44,37 +44,38 @@ if (homeHero431) {
   new MutationObserver(updateMainIcon).observe(homeHero431, { attributes: true, attributeFilter: ['data-copy345-index'] });
 }
 
-const materialHeading = document.querySelector('#material-category-title');
-function accentMaterial() {
-  if (!materialHeading || materialHeading.querySelector('.topic429-accent')) return;
-  const text = materialHeading.textContent;
+function accentMaterial(heading) {
+  if (!heading || heading.querySelector('.topic429-accent')) return;
+  const text = heading.textContent;
   const match = text.match(/(소싱|Sourcing|components|采购)$/i);
   if (!match) return;
   const accent = document.createElement('span');
   accent.className = 'topic429-accent';
   accent.textContent = match[0];
-  materialHeading.replaceChildren(document.createTextNode(text.slice(0, match.index)), accent);
+  heading.replaceChildren(document.createTextNode(text.slice(0, match.index)), accent);
 }
-if (materialHeading) {
-  const row = materialHeading.closest('.material-title-row301');
+function ensureMaterialSetup() {
+  const heading = document.querySelector('#material-category-title');
+  if (!heading) return;
+  const row = heading.closest('.material-title-row301');
   if (row) {
-    row.classList.add('topic429-row', 'topic429-material');
-    row.querySelector('.material-symbol301')?.classList.add('topic429-icon');
+    if (!row.classList.contains('topic429-row')) {
+      row.classList.add('topic429-row', 'topic429-material');
+      rows.push(row);
+    }
     const symbol = row.querySelector('.material-symbol301');
     if (symbol) {
-      const updateSymbol = () => {
-        if (symbol.querySelector('[data-topic437-icon="stack"]')) return;
+      symbol.classList.add('topic429-icon');
+      if (!symbol.querySelector('[data-topic437-icon="stack"]')) {
         symbol.innerHTML = materials437;
         document.dispatchEvent(new Event('topic:icon-change431'));
-      };
-      updateSymbol();
-      new MutationObserver(updateSymbol).observe(symbol, { childList: true });
+      }
     }
-    rows.push(row);
   }
-  accentMaterial();
-  new MutationObserver(accentMaterial).observe(materialHeading, { childList: true });
+  accentMaterial(heading);
 }
+ensureMaterialSetup();
+new MutationObserver(ensureMaterialSetup).observe(document.body, { childList: true, subtree: true });
 
 function paused() {
   return document.hidden || [...document.querySelectorAll('.hero295-pause,.material-art-toggle,.body-atmosphere315-toggle')].some(control => control.getAttribute('aria-pressed') === 'true');

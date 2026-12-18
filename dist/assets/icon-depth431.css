@@ -11,9 +11,9 @@
  html body main .topic429-icon:has(svg:is([data-topic437-icon="wave-a"],[data-topic437-icon="wave-b"],[data-topic437-icon="wave-c"])) {perspective:700px}
  html body main svg:is([data-topic437-icon="wave-a"],[data-topic437-icon="wave-b"],[data-topic437-icon="wave-c"]).icon431-dimensional {
   transform-box:fill-box;transform-origin:center;transform-style:flat;
-  animation:topic437-turn3d 6s ease-in-out infinite;animation-play-state:paused;
+  animation:topic437-turn3d 4.4s ease-in-out infinite alternate;animation-play-state:paused;
  }
- @keyframes topic437-turn3d {0%,100%{transform:rotateY(0deg)}25%{transform:rotateY(34deg)}75%{transform:rotateY(-34deg)}}
+ @keyframes topic437-turn3d {0%{transform:rotateY(-26deg)}100%{transform:rotateY(26deg)}}
  @media(prefers-reduced-motion:reduce) {html body main svg:is([data-topic437-icon="wave-a"],[data-topic437-icon="wave-b"],[data-topic437-icon="wave-c"]) {animation:none!important;transform:none!important}}
  html body main svg.icon431-dimensional :is(path,rect,circle,line,polyline,polygon) {
   stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;

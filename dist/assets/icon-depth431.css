@@ -48,7 +48,7 @@
   html body.page-equipment main#home .adoption-headset435 .support435-check {animation:none!important;translate:0;rotate:0deg;scale:1;opacity:1}
   html body main svg[data-topic437-icon] :is(.topic437-conveyor,.topic437-pins,.topic437-fit) {opacity:0!important}
  }
- html body main .topic429-icon svg[data-topic437-icon="puzzle-fit"].icon431-dimensional :is(path,line,polyline,rect,circle) {stroke:url(#fit437Grad)!important}
- html body main .topic429-icon svg[data-topic437-icon="puzzle-fit"].icon431-dimensional :is(.topic437-accent,.topic437-accent *) {stroke:url(#fit437Grad)!important}
- html body main .topic429-icon svg[data-topic437-icon="puzzle-fit"].icon431-dimensional {filter:drop-shadow(0 0 6px #5dd6ff99)!important}
+ html body main .topic429-icon svg[data-topic437-icon="slot-fit"].icon431-dimensional :is(path,line,polyline,rect,circle) {stroke:url(#fit437Grad)!important}
+ html body main .topic429-icon svg[data-topic437-icon="slot-fit"].icon431-dimensional :is(.topic437-accent,.topic437-accent *) {stroke:url(#fit437Grad)!important}
+ html body main .topic429-icon svg[data-topic437-icon="slot-fit"].icon431-dimensional {filter:drop-shadow(0 0 6px #5dd6ff99)!important}
 }

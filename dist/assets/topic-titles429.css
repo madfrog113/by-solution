@@ -19,7 +19,7 @@
  html body main #hero295-title .equipment335-muted,
  html body main #hero295-title .equipment335-muted *,
  html body main #material-category-title .topic429-accent {color:#5dd6ff!important}
- html body.page-home main [data-hero295="home"] .hero404-accent {color:#f5fbff!important}
+ html body.page-home main [data-hero295="home"] .hero404-accent {color:#2fb2e8!important}
  @media(max-width:600px) {
   html body main :is(#hero295-title,#source-heading252,#material-category-title),
   html body.page-home main [data-hero295="home"] :is(h1#hero295-title,h1#hero295-title .hero320-primary) {font-size:clamp(28px,7.8vw,36px)!important}

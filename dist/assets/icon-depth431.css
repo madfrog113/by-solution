@@ -33,8 +33,9 @@
  html body main svg[data-topic437-icon] .topic437-core {animation:topic437-core 2.8s ease-in-out infinite;animation-play-state:inherit!important}
  html body main svg[data-topic437-icon] .topic437-fit {stroke-dasharray:48 500;animation:topic437-fit 5.6s ease-in-out infinite;animation-play-state:inherit!important}
  html body main svg[data-topic437-icon] .topic437-gear {animation:topic437-turn 36s linear infinite;animation-play-state:inherit!important}
- html body main svg[data-topic437-icon] .topic437-gear2 {transform-box:fill-box;transform-origin:50% 50%;animation:topic437-turn-rev 20s linear infinite;animation-play-state:inherit!important}
- html body main svg[data-topic437-icon] .topic437-gear3 {transform-box:fill-box;transform-origin:50% 50%;animation:topic437-turn 11s linear infinite;animation-play-state:inherit!important}
+ html body main svg[data-topic437-icon] .topic437-gear1 {transform-box:fill-box;transform-origin:50% 50%;animation:topic437-turn 24s linear infinite;animation-play-state:inherit!important}
+ html body main svg[data-topic437-icon] .topic437-gear2 {transform-box:fill-box;transform-origin:50% 50%;animation:topic437-turn-rev 18s linear infinite;animation-play-state:inherit!important}
+ html body main svg[data-topic437-icon] .topic437-gear3 {transform-box:fill-box;transform-origin:50% 50%;animation:topic437-turn-rev 14s linear infinite;animation-play-state:inherit!important}
  html body main svg[data-topic437-icon] .topic437-film1 {transform-box:fill-box;transform-origin:50% 50%;animation:topic437-film-tilt1 5.2s ease-in-out infinite alternate;animation-play-state:inherit!important}
  html body main svg[data-topic437-icon] .topic437-film2 {transform-box:fill-box;transform-origin:50% 50%;animation:topic437-film-tilt2 4.4s ease-in-out infinite alternate;animation-play-state:inherit!important}
  html body main svg[data-topic437-icon] .topic437-film3 {transform-box:fill-box;transform-origin:50% 50%;animation:topic437-film-tilt3 6s ease-in-out infinite alternate;animation-play-state:inherit!important}
@@ -75,5 +76,5 @@
  html body main .topic429-icon svg:is([data-topic437-icon="wave-a"],[data-topic437-icon="wave-b"],[data-topic437-icon="wave-c"],[data-topic437-icon="gear-six"],[data-topic437-icon="stack"]).icon431-dimensional .topic437-gloss {fill:#eefcff!important}
  /* These icons should keep turning even when the window loses focus (only a real hidden tab or the manual pause button should stop them) — declared last in this layer so it outranks the inherit!important rules above for the same elements. */
  html body main .topic429-active:not(.topic429-paused) svg[data-topic437-icon].icon431-active:not(.icon431-paused) {animation-play-state:running!important}
- html body main .topic429-active:not(.topic429-paused) svg[data-topic437-icon].icon431-active:not(.icon431-paused) :is(.topic437-part,.topic437-gear,.topic437-gear2,.topic437-gear3,.topic437-film1,.topic437-film2,.topic437-film3,.topic437-wave1,.topic437-wave2,.topic437-wave3,.topic437-conveyor,.topic437-pins,.topic437-core,.topic437-fit,.topic437-sheet) {animation-play-state:running!important}
+ html body main .topic429-active:not(.topic429-paused) svg[data-topic437-icon].icon431-active:not(.icon431-paused) :is(.topic437-part,.topic437-gear,.topic437-gear1,.topic437-gear2,.topic437-gear3,.topic437-film1,.topic437-film2,.topic437-film3,.topic437-wave1,.topic437-wave2,.topic437-wave3,.topic437-conveyor,.topic437-pins,.topic437-core,.topic437-fit,.topic437-sheet) {animation-play-state:running!important}
 }

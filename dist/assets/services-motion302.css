@@ -30,5 +30,7 @@ html body.page-home.journey-home.network-theme #sourcing.engineering-services.se
 @media(max-width:800px){html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .workshop-stage{width:128px;height:128px;margin-bottom:22px}html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .service-motion302{width:116px;height:116px}}
 @media(prefers-reduced-motion:reduce){html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .motion-part302{animation:none!important;transform:none!important}html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .control-signal302,html body.page-home.journey-home.network-theme #sourcing.engineering-services.service-portrait.services301 .control-packet302{opacity:0!important}}
 
-html body.page-home #sourcing .service-retrofit373 .retrofit-tool373{animation-name:retrofit-tool373;animation-duration:4s;transform-origin:53px 47px}
+html body.page-home #sourcing .service-retrofit373 .retrofit-base373{animation-name:tooling-base302;opacity:.46}
+html body.page-home #sourcing .service-retrofit373 .retrofit-module373{animation-name:tooling-fixture302;opacity:.78}
+html body.page-home #sourcing .service-retrofit373 .retrofit-tool373{animation-name:retrofit-tool373;animation-duration:4s;transform-origin:92px 64px}
 @keyframes retrofit-tool373{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}

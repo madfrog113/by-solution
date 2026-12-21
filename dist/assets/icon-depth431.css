@@ -22,6 +22,7 @@
  html body main .topic429-icon svg.icon431-dimensional :is(path,rect,circle,line,polyline,polygon) {
   stroke:#edfbff!important;stroke-width:2px!important;fill:none!important;
  }
+ html body main .topic429-icon svg:is([data-topic437-icon="wave-a"],[data-topic437-icon="wave-b"],[data-topic437-icon="wave-c"]).icon431-dimensional .topic437-part path {stroke:url(#fit437Grad)!important;stroke-width:26px!important;vector-effect:none!important}
  html body main :is(.workshop-stage>svg,.workflow-art252) :is(path,rect,circle,line,polyline,polygon) {stroke:currentColor!important}
  html body main .workshop-stage>svg,html body main .workshop-stage>svg * {color:#edfbff!important}
  html body main .topic429-icon svg[data-topic437-icon].icon431-dimensional :is(.topic437-accent,.topic437-accent *) {stroke:#5dd6ff!important}

@@ -25,7 +25,7 @@
  html body main .topic429-icon svg:is([data-topic437-icon="wave-a"],[data-topic437-icon="wave-b"],[data-topic437-icon="wave-c"]).icon431-dimensional .topic437-part path {stroke:url(#fit437Grad)!important;stroke-width:26px!important;vector-effect:none!important}
  html body main .topic429-row:is(.topic429-company,.topic429-equipment,.topic429-material) .topic429-icon {display:none!important}
  html body main .hero295-copy:has(.topic429-row) > :is(.hero295-intro,.hero295-description) {margin-left:0!important}
- html body.page-equipment main .hero295-copy:has(.topic429-equipment) > :is(.hero295-intro,.hero295-description) {display:none!important}
+ html body.page-equipment main .hero295-copy:has(.topic429-equipment) > .hero295-description {display:none!important}
  html body main :has(> .topic429-material) > .material-opening-description {margin-left:0!important}
  html body main :is(.workshop-stage>svg,.workflow-art252) :is(path,rect,circle,line,polyline,polygon) {stroke:currentColor!important}
  html body main .workshop-stage>svg,html body main .workshop-stage>svg * {color:#edfbff!important}
